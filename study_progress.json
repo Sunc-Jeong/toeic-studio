@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "exportedAt": "2026-12-29T02:02:55.008Z",
+  "exportedAt": "2026-12-29T13:25:19.716Z",
   "analytics": {
     "targetScore": 850,
     "estTotal": 910,
@@ -159,13 +159,13 @@
         "date": "2026-12-29",
         "solved": 26,
         "correct": 21,
-        "vocabMastered": 22,
+        "vocabMastered": 24,
         "estScore": 910,
         "avgP5Sec": 15.5
       }
     ],
     "githubSync": {
-      "repo": "",
+      "repo": "Sunc-Jeong/toeic-studio",
       "branch": "main"
     },
     "masteredVocabIds": [
@@ -190,7 +190,9 @@
       "v25",
       "dp_init_v5",
       "dp_init_v2",
-      "v22"
+      "v22",
+      "v4",
+      "v17"
     ],
     "bookmarkedVocabIds": [],
     "srsMap": {
