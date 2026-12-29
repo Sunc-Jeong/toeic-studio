@@ -13,7 +13,7 @@ import urllib.request
 
 PACK_FILE = "daily_pack.json"
 PROGRESS_FILE = "study_progress.json"
-MODEL = os.environ.get("GEMINI_MODEL", "gemini-2.5-flash")
+MODEL = os.environ.get("GEMINI_MODEL", "gemini-4-hydrogen")
 API_KEY = os.environ.get("GEMINI_API_KEY", "").strip()
 
 
