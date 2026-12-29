@@ -84,7 +84,7 @@ Return ONLY valid JSON (no markdown, no extra text) with:
             "generationConfig": {
                 "temperature": 0.7,
                 "maxOutputTokens": 4096,
-                "thinkingConfig": {thinkingLevel": "low"},
+                "thinkingConfig": {"thinkingLevel": "low"},
             },
         }
         req = urllib.request.Request(
