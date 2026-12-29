@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "exportedAt": "2026-12-28T00:00:00Z",
+  "analytics": {
+    "targetScore": 800,
+    "estTotal": null,
+    "estLC": null,
+    "estRC": null,
+    "avgP5Sec": null,
+    "streakDays": 0,
+    "missedPart5Tags": {},
+    "weakVocab": []
+  },
+  "state": {}
+}

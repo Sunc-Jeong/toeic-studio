@@ -1,0 +1,115 @@
+{
+  "date": "2026-12-28",
+  "vocab": [
+    {
+      "id": "dp_init_v1",
+      "word": "consolidate",
+      "phonetic": "/kənˈsɑːlɪdeɪt/",
+      "pos": "동사",
+      "level": "800",
+      "meaning": "통합하다, 강화하다",
+      "synonyms": "merge, unify, combine",
+      "example": "The firm will consolidate its three regional warehouses into one hub.",
+      "exampleKo": "그 회사는 세 개의 지역 물류 창고를 하나의 허브로 통합할 것이다."
+    },
+    {
+      "id": "dp_init_v2",
+      "word": "delegate",
+      "phonetic": "/ˈdelɪɡeɪt/",
+      "pos": "동사",
+      "level": "800",
+      "meaning": "(업무·권한을) 위임하다",
+      "synonyms": "assign, entrust, hand over",
+      "example": "Effective managers know how to delegate routine tasks to their team.",
+      "exampleKo": "유능한 관리자는 일상 업무를 팀원에게 위임하는 법을 안다."
+    },
+    {
+      "id": "dp_init_v3",
+      "word": "remuneration",
+      "phonetic": "/rɪˌmjuːnəˈreɪʃn/",
+      "pos": "명사",
+      "level": "900",
+      "meaning": "보수, 급여, 보상",
+      "synonyms": "compensation, salary, pay",
+      "example": "The contract outlines the executive remuneration package in detail.",
+      "exampleKo": "계약서에는 임원 보수 패키지가 상세히 명시되어 있다."
+    },
+    {
+      "id": "dp_init_v4",
+      "word": "rectify",
+      "phonetic": "/ˈrektɪfaɪ/",
+      "pos": "동사",
+      "level": "900",
+      "meaning": "바로잡다, 시정하다",
+      "synonyms": "correct, fix, amend",
+      "example": "Engineers worked overnight to rectify the software outage.",
+      "exampleKo": "엔지니어들은 소프트웨어 장애를 시정하기 위해 밤새 작업했다."
+    },
+    {
+      "id": "dp_init_v5",
+      "word": "prospective",
+      "phonetic": "/prəˈspektɪv/",
+      "pos": "형용사",
+      "level": "800",
+      "meaning": "장래의, 예비의, 유망한",
+      "synonyms": "potential, future, likely",
+      "example": "Our sales team prepared a customized proposal for prospective clients.",
+      "exampleKo": "영업팀은 예비 고객들을 위한 맞춤형 제안서를 준비했다."
+    }
+  ],
+  "part5": [
+    {
+      "id": "dp_init_p5_1",
+      "part": "Part 5",
+      "tag": "접속사 (조건)",
+      "question": "_______ the revised budget is approved by Friday, construction on the new wing will begin next month.",
+      "xrayHtml": "<span class=\"xray-ans\">Provided that</span> <span class=\"xray-s\">the revised budget</span> <span class=\"xray-v\">is approved</span> <span class=\"xray-clue\">by Friday</span>, construction on the new wing will begin next month.",
+      "options": [
+        "Provided that",
+        "Despite",
+        "In addition to",
+        "Regarding"
+      ],
+      "answer": 0,
+      "grammarPoint": "조건 접속사 Provided that (= If)",
+      "translation": "수정된 예산이 금요일까지 승인된다면, 신관 공사가 다음 달에 시작될 것이다.",
+      "explanation": "뒤에 완전한 절(the revised budget is approved)이 오고 문맥상 조건(~한다면)을 나타내므로 접속사 Provided that이 정답입니다."
+    },
+    {
+      "id": "dp_init_p5_2",
+      "part": "Part 5",
+      "tag": "어휘 (부사)",
+      "question": "Customer satisfaction scores rose _______ after the call center introduced 24-hour live chat support.",
+      "xrayHtml": "<span class=\"xray-s\">Customer satisfaction scores</span> <span class=\"xray-v\">rose</span> <span class=\"xray-ans\">considerably</span> <span class=\"xray-clue\">after the call center introduced 24-hour live chat support</span>.",
+      "options": [
+        "considerably",
+        "hesitantly",
+        "marginally",
+        "ambiguously"
+      ],
+      "answer": 0,
+      "grammarPoint": "증가/감소 동사 수식 부사 considerably (상당히)",
+      "translation": "콜센터가 24시간 실시간 채팅 지원을 도입한 후 고객 만족도 점수가 상당히 상승했다.",
+      "explanation": "동사 rose(상승했다)와 가장 자연스럽게 어울려 큰 폭의 증가를 나타내는 부사 considerably가 정답입니다."
+    }
+  ],
+  "lc": [
+    {
+      "id": "dp_init_lc_1",
+      "part": "Part 2",
+      "partLabel": "Part 2 질의응답 (데일리 팩)",
+      "prompt": "질문을 듣고 가장 자연스러운 응답을 고르세요.",
+      "keySentence": "Has the marketing director reviewed the press release yet?",
+      "audioText": "Has the marketing director reviewed the press release yet? A. She is reading it right now. B. On the second floor. C. Yes, it was released last year.",
+      "scriptEn": "Q: Has the marketing director reviewed the press release yet?\n(A) She is reading it right now.\n(B) On the second floor.\n(C) Yes, it was released last year.",
+      "scriptKo": "질문: 마케팅 이사님이 보도자료를 벌써 검토하셨나요?\n(A) 지금 막 읽고 계세요.\n(B) 2층에 있어요.\n(C) 네, 작년에 출시되었어요.",
+      "options": [
+        "(A)",
+        "(B)",
+        "(C)"
+      ],
+      "answer": 0,
+      "explanation": "보도자료 검토 여부를 묻는 현재완료 의문문에 대해 현재 진행 상태(지금 읽고 있다)로 답한 (A)가 정답입니다."
+    }
+  ]
+}
