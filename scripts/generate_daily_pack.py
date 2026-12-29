@@ -13,7 +13,7 @@ import urllib.request
 
 PACK_FILE = "daily_pack.json"
 PROGRESS_FILE = "study_progress.json"
-MODEL = os.environ.get("GEMINI_MODEL", "gemini-4-hydrogen")
+MODEL = os.environ.get("GEMINI_MODEL", "gemini-3.8-flash")
 API_KEY = os.environ.get("GEMINI_API_KEY", "").strip()
 
 
@@ -127,7 +127,7 @@ Ensure every answer index (0-3 for Part 5, 0-2 for Part 2) matches the exact cor
         headers={"Content-Type": "application/json"},
         method="POST",
     )
-    with urllib.request.urlopen(req, timeout=60) as resp:
+    with urllib.request.urlopen(req, timeout=180) as resp:
         body = json.loads(resp.read().decode("utf-8"))
 
     text = body["candidates"][0]["content"]["parts"][0]["text"]
