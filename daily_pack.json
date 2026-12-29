@@ -1,6 +1,61 @@
 {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "vocab": [
+    {
+      "id": "v5",
+      "word": "substantial",
+      "phonetic": "/səbˈstænʃl/",
+      "pos": "형용사",
+      "level": "800",
+      "meaning": "상당한, 실질적인",
+      "synonyms": "significant, considerable, sizable",
+      "example": "The marketing team achieved a substantial increase in online sales.",
+      "exampleKo": "마케팅 팀은 온라인 매출에서 상당한 증가를 이루었습니다."
+    },
+    {
+      "id": "v4",
+      "word": "itinerary",
+      "phonetic": "/aɪˈtɪnəreri/",
+      "pos": "명사",
+      "level": "800",
+      "meaning": "여행 일정표",
+      "synonyms": "schedule, plan, timetable",
+      "example": "Please review your flight itinerary before departing for the airport.",
+      "exampleKo": "공항으로 출발하기 전에 항공 일정표를 확인해 주시기 바랍니다."
+    },
+    {
+      "id": "v3",
+      "word": "mandatory",
+      "phonetic": "/ˈmændətɔːri/",
+      "pos": "형용사",
+      "level": "800",
+      "meaning": "의무적인, 필수적인",
+      "synonyms": "compulsory, obligatory, required",
+      "example": "Attendance at the annual safety training is mandatory for all staff.",
+      "exampleKo": "연간 안전 교육 참석은 모든 직원에게 의무입니다."
+    },
+    {
+      "id": "v2",
+      "word": "reimburse",
+      "phonetic": "/ˌriːɪmˈbɜːrs/",
+      "pos": "동사",
+      "level": "800",
+      "meaning": "변제하다, 환급하다",
+      "synonyms": "repay, refund, compensate",
+      "example": "We will reimburse you for any travel expenses incurred during the trip.",
+      "exampleKo": "출장 중에 발생한 모든 여행 경비를 환급해 드리겠습니다."
+    },
+    {
+      "id": "v1",
+      "word": "implement",
+      "phonetic": "/ˈɪmplɪment/",
+      "pos": "동사",
+      "level": "800",
+      "meaning": "시행하다, 실행하다",
+      "synonyms": "execute, carry out, enforce",
+      "example": "The company will implement the new security policy next month.",
+      "exampleKo": "회사는 다음 달에 새로운 보안 정책을 시행할 것입니다."
+    },
     {
       "id": "dp_init_v1",
       "word": "consolidate",
@@ -91,6 +146,57 @@
       "grammarPoint": "증가/감소 동사 수식 부사 considerably (상당히)",
       "translation": "콜센터가 24시간 실시간 채팅 지원을 도입한 후 고객 만족도 점수가 상당히 상승했다.",
       "explanation": "동사 rose(상승했다)와 가장 자연스럽게 어울려 큰 폭의 증가를 나타내는 부사 considerably가 정답입니다."
+    },
+    {
+      "id": "p5-1",
+      "part": "Part 5",
+      "tag": "전치사 vs 접속사",
+      "question": "_______ the heavy rain, the outdoor company picnic was postponed until next Friday.",
+      "xrayHtml": "<span>_______ the heavy rain</span> (명사구), the outdoor company picnic was postponed until next Friday.",
+      "options": [
+        "Despite",
+        "Although",
+        "Even though",
+        "Whereas"
+      ],
+      "answer": 0,
+      "grammarPoint": "전치사(Despite) + 명사구 vs 접속사(Although/Even though/Whereas) + 주어+동사",
+      "translation": "폭우에도 불구하고, 야외 회사 피크닉은 다음 주 금요일로 연기되었다.",
+      "explanation": "빈칸 뒤에 동사 없이 명사구(the heavy rain)만 있으므로 전치사가 들어가야 합니다. Despite는 '~에도 불구하고'라는 뜻의 전치사이며, 나머지 보기는 모두 접속사입니다."
+    },
+    {
+      "id": "p5-2",
+      "part": "Part 5",
+      "tag": "어휘 (명사)",
+      "question": "Please submit your itemized _______ to the accounting department to be reimbursed for your business trip.",
+      "xrayHtml": "Please submit your itemized <span>_______</span> to the accounting department to be reimbursed.",
+      "options": [
+        "receipts",
+        "itineraries",
+        "agendas",
+        "warranties"
+      ],
+      "answer": 0,
+      "grammarPoint": "문맥상 경비 환급(reimbursed)을 위해 제출해야 하는 서류 명사 선택",
+      "translation": "출장 비용을 환급받으시려면 항목별 영수증을 회계 부서에 제출해 주십시오.",
+      "explanation": "출장 비용을 환급(reimbursed)받기 위해 회계 부서에 제출해야 하는 것은 '영수증(receipts)'이 가장 적절합니다. itinerary(일정표), agenda(안건), warranty(보증서)는 문맥에 맞지 않습니다."
+    },
+    {
+      "id": "p5-3",
+      "part": "Part 5",
+      "tag": "접속사 (조건)",
+      "question": "Employees are eligible for a performance bonus _______ they meet their quarterly sales targets.",
+      "xrayHtml": "Employees are eligible for a performance bonus <span>_______</span> they meet their quarterly sales targets.",
+      "options": [
+        "provided that",
+        "even if",
+        "unless",
+        "whereas"
+      ],
+      "answer": 0,
+      "grammarPoint": "조건의 부사절 접속사 provided that (~라는 조건 하에, 만약 ~라면)",
+      "translation": "직원들은 분기별 매출 목표를 달성한다는 조건 하에 성과급을 받을 자격이 있다.",
+      "explanation": "분기별 매출 목표를 달성하면 성과급을 받을 자격이 주어진다는 조건의 의미가 자연스럽습니다. provided that은 '만약 ~라면, ~라는 조건 하에'라는 뜻의 조건 접속사입니다. unless(~하지 않는 한), even if(비록 ~일지라도), whereas(반면에)는 문맥에 맞지 않습니다."
     }
   ],
   "lc": [
@@ -110,6 +216,40 @@
       ],
       "answer": 0,
       "explanation": "보도자료 검토 여부를 묻는 현재완료 의문문에 대해 현재 진행 상태(지금 읽고 있다)로 답한 (A)가 정답입니다."
+    },
+    {
+      "id": "lc-1",
+      "part": "Part 2",
+      "partLabel": "Part 2 질의응답 (맞춤 데일리)",
+      "prompt": "질문을 듣고 가장 자연스러운 응답을 고르세요.",
+      "keySentence": "When will the new software be implemented?",
+      "audioText": "When will the new software be implemented?",
+      "scriptEn": "Q: When will the new software be implemented?\n(A) By the end of this month.\n(B) Yes, it's very user-friendly.\n(C) In the main conference room.",
+      "scriptKo": "질문: 새로운 소프트웨어는 언제 시행되나요?\n(A) 이번 달 말까지요.\n(B) 네, 매우 사용자 친화적이에요.\n(C) 주 회의실에서요.",
+      "options": [
+        "(A)",
+        "(B)",
+        "(C)"
+      ],
+      "answer": 0,
+      "explanation": "When(언제)으로 시점을 묻는 의문문이므로, '이번 달 말까지(By the end of this month)'라고 시점을 답한 (A)가 정답입니다. (B)는 Yes/No 답변이라 오답이고, (C)는 장소를 답했으므로 오답입니다."
+    },
+    {
+      "id": "lc-2",
+      "part": "Part 2",
+      "partLabel": "Part 2 질의응답 (맞춤 데일리)",
+      "prompt": "질문을 듣고 가장 자연스러운 응답을 고르세요.",
+      "keySentence": "Isn't attendance at the safety workshop mandatory?",
+      "audioText": "Isn't attendance at the safety workshop mandatory?",
+      "scriptEn": "Q: Isn't attendance at the safety workshop mandatory?\n(A) I'll wear a helmet.\n(B) Yes, everyone has to go.\n(C) At 2:00 P.M. sharp.",
+      "scriptKo": "질문: 안전 워크숍 참석이 의무가 아닌가요?\n(A) 헬멧을 쓸게요.\n(B) 네, 모두가 가야 해요.\n(C) 오후 2시 정각에요.",
+      "options": [
+        "(A)",
+        "(B)",
+        "(C)"
+      ],
+      "answer": 1,
+      "explanation": "안전 워크숍 참석이 의무(mandatory)인지 묻는 부정의문문입니다. '네, 모두가 가야 해요(Yes, everyone has to go)'라고 답한 (B)가 가장 자연스러운 응답입니다."
     }
   ]
 }
