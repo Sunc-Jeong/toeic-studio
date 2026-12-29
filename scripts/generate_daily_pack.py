@@ -14,10 +14,9 @@ import urllib.request
 PACK_FILE = "daily_pack.json"
 PROGRESS_FILE = "study_progress.json"
 API_KEY = os.environ.get("GEMINI_API_KEY", "").strip()
-CANDIDATE_MODELS = [
-    "gemini-3.5-flash-lite",
-    "gemini-3.8-flash",
+CANDIDATE_MODELS = [    
     "gemini-4-hydrogen",
+    "gemini-3.8-flash",
 ]
 
 
@@ -85,6 +84,7 @@ Return ONLY valid JSON (no markdown, no extra text) with:
             "generationConfig": {
                 "temperature": 0.7,
                 "maxOutputTokens": 4096,
+                "thinkingConfig": {thinkingLevel": "low"},
             },
         }
         req = urllib.request.Request(
