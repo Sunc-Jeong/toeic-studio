@@ -1681,9 +1681,10 @@ Visit www.greenleafmarket.example to update your delivery preferences.`,
         saveState();
         refreshVocabDeck();
         updateDailyPackModalStats();
+        await autoSyncGitHubDailyPack();
         switchTab('dashboard');
-        statusEl.textContent = '복원 완료! 이전 학습 기록과 연속 스트릭을 성공적으로 불러왔습니다.';
-        showToast('GitHub에서 학습 기록을 복원했습니다!');
+        statusEl.textContent = '복원 완료! 학습 기록과 최신 데일리 팩을 모두 동기화했습니다.';
+        showToast('GitHub 학습 기록과 최신 데일리 팩을 모두 불러왔습니다!');
       } catch (e) {
         statusEl.textContent = `불러오기 실패: ${e.message}`;
         showToast('GitHub에서 기록을 불러오지 못했습니다.');
@@ -1896,6 +1897,7 @@ Visit www.greenleafmarket.example to update your delivery preferences.`,
 
       if (pack.date) state.lastPackDate = String(pack.date);
       saveState();
+      if (vAdd > 0) fcIndex = 0;
       refreshVocabDeck();
       updateHeaderBadges();
       updateDailyPackModalStats();
