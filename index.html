@@ -92,6 +92,10 @@
 
       <!-- Utility Controls: Daily Pack, Timer & D-Day -->
       <div class="flex items-center gap-1.5 sm:gap-2 shrink-0">
+        <button id="btn-copy-study-log" class="whitespace-nowrap flex items-center gap-1 px-2.5 py-1.5 rounded-lg bg-sky-50 hover:bg-sky-100 border border-sky-200 text-xs font-bold text-sky-700 transition" title="오늘 학습 로그 복사 (다음 Day 문제 생성 요청용)">
+          <i data-lucide="clipboard-copy" class="w-3.5 h-3.5"></i>
+          <span class="hidden md:inline">학습 로그 복사</span>
+        </button>
         <button id="btn-open-daily-pack" class="whitespace-nowrap flex items-center gap-1 px-2.5 py-1.5 rounded-lg bg-emerald-50 hover:bg-emerald-100 border border-emerald-200 text-xs font-bold text-emerald-700 transition" title="데일리 팩 1클릭 업데이트">
           <i data-lucide="package-plus" class="w-3.5 h-3.5"></i>
           <span class="hidden sm:inline">데일리 팩</span>
@@ -184,9 +188,6 @@
             <i data-lucide="folder-open" class="w-3.5 h-3.5"></i> 기록 불러오기
           </button>
           <input id="input-load-progress-file" type="file" accept=".json" class="hidden" />
-          <button id="btn-copy-ai-report" type="button" class="px-3 py-2 rounded-xl bg-indigo-50 hover:bg-indigo-100 border border-indigo-200 text-indigo-700 text-xs font-bold transition flex items-center gap-1.5">
-            <i data-lucide="clipboard-copy" class="w-3.5 h-3.5"></i> AI 피드백 리포트 복사
-          </button>
           <button id="btn-open-cloud-sync" type="button" class="px-3 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold transition flex items-center gap-1.5 shadow-xs">
             <i data-lucide="cloud-upload" class="w-3.5 h-3.5"></i> GitHub 동기화
           </button>
@@ -365,7 +366,10 @@
         <div class="flex flex-wrap items-center gap-2">
           <select id="vocab-level-filter" class="px-3 py-2 rounded-xl border border-slate-200 text-xs sm:text-sm font-medium bg-slate-50 focus:outline-none focus:ring-2 focus:ring-indigo-500">
             <option value="all">전체 레벨</option>
+            <option value="this_week">이번 주 추가 단어 (주말 복습)</option>
             <option value="due">지금 복습할 단어 (SRS)</option>
+            <option value="tsl_freq">TSL 1.2 핵심 빈출</option>
+            <option value="tsl_800">TSL 1.2 800+ 심화</option>
             <option value="600">600점 필수</option>
             <option value="800">800점 실전</option>
             <option value="900">900점 고득점</option>
@@ -382,13 +386,18 @@
           <button id="btn-open-add-vocab" class="px-3.5 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs sm:text-sm font-bold transition flex items-center gap-1.5">
             <i data-lucide="plus" class="w-4 h-4"></i> 단어 추가
           </button>
-          <button id="btn-export-vocab" class="p-2 rounded-xl border border-slate-200 bg-white hover:bg-slate-50 text-slate-600 transition" title="내 단어장 JSON 내보내기">
-            <i data-lucide="download" class="w-4 h-4"></i>
-          </button>
-          <button id="btn-import-vocab" class="p-2 rounded-xl border border-slate-200 bg-white hover:bg-slate-50 text-slate-600 transition" title="단어장 JSON 가져오기">
-            <i data-lucide="upload" class="w-4 h-4"></i>
-          </button>
-          <input id="input-import-vocab-file" type="file" accept=".json" class="hidden" />
+        </div>
+      </div>
+
+      <!-- TSL 1.2 Provenance & Weekday/Weekend Routine Bar -->
+      <div id="vocab-tsl-banner" class="bg-gradient-to-r from-indigo-50 via-white to-emerald-50 rounded-2xl px-4 py-3 border border-indigo-100 flex flex-col sm:flex-row sm:items-center justify-between gap-2.5 text-xs">
+        <div class="flex items-center gap-2 flex-wrap">
+          <span class="px-2 py-0.5 rounded-full bg-indigo-600 text-white font-bold">TSL 1.2 공식 코퍼스</span>
+          <span id="vocab-tsl-mode-text" class="font-semibold text-slate-700">평일(월~금) 매일 10단어 자동 추가 (빈도 5 + 800+ 심화 5) · 주말 복습</span>
+        </div>
+        <div class="flex items-center gap-2 shrink-0">
+          <span id="vocab-tsl-week-badge" class="px-2.5 py-1 rounded-lg bg-white border border-slate-200 font-bold text-slate-700">이번 주 0 / 50단어</span>
+          <button id="btn-filter-this-week" type="button" class="px-2.5 py-1 rounded-lg bg-emerald-600 hover:bg-emerald-700 text-white font-bold transition">주말 50단어 복습</button>
         </div>
       </div>
 
@@ -411,6 +420,7 @@
                 <div class="flex items-center gap-2">
                   <span id="fc-level-badge" class="px-2.5 py-1 rounded-full text-xs font-bold bg-indigo-50 text-indigo-700">800점 실전</span>
                   <span id="fc-pos-badge" class="px-2.5 py-1 rounded-full text-xs font-semibold bg-slate-100 text-slate-600">동사</span>
+                  <span id="fc-source-badge" class="hidden px-2.5 py-1 rounded-full text-xs font-bold bg-emerald-50 text-emerald-700 border border-emerald-200">TSL 1.2</span>
                 </div>
                 <div class="flex items-center gap-1.5">
                   <button id="fc-speak-btn" type="button" class="p-2 rounded-xl bg-indigo-50 hover:bg-indigo-100 text-indigo-600 transition" title="발음 듣기">
@@ -550,14 +560,40 @@
 
     <!-- ==================== VIEW 3: RC PRACTICE (20s CUT + X-RAY) ==================== -->
     <section id="view-rc" class="view-section hidden fade-in space-y-5">
+      <!-- Hierarchical RC Archive: Month -> Week -> Day / Mock -->
+      <div id="rc-hierarchy-card" class="bg-white rounded-2xl p-4 sm:p-5 border border-slate-200 shadow-sm space-y-3">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+          <div class="flex items-center gap-2 flex-wrap">
+            <span class="px-2.5 py-0.5 rounded-full bg-indigo-600 text-white text-[11px] font-bold">ETS RC 블루프린트 + TSL 1.2 연계</span>
+            <span id="rc-schedule-hint" class="text-xs font-semibold text-slate-600">평일(월~금) Part 5 10문항 + Part 7 2지문 · 토요 모의고사 · 일요 복습</span>
+          </div>
+          <div id="rc-month-tabs" class="flex items-center gap-1.5 flex-wrap"></div>
+        </div>
+        <div id="rc-week-tabs" class="flex items-center gap-1.5 flex-wrap border-t border-slate-100 pt-2.5"></div>
+        <div id="rc-day-tabs" class="flex items-center gap-1.5 flex-wrap"></div>
+      </div>
+
+      <!-- Saturday Mock Exam Timer Banner (shown only on mock sessions) -->
+      <div id="rc-mock-banner" class="hidden bg-gradient-to-r from-amber-50 via-orange-50 to-rose-50 rounded-2xl px-4 py-3 border border-amber-200 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+        <div class="flex items-center gap-2 text-xs sm:text-sm font-bold text-amber-900">
+          <i data-lucide="trophy" class="w-4 h-4 text-amber-600 shrink-0"></i>
+          <span>주말 실전 RC 모의고사 (Part 5 15문항 + Part 7 3지문 · 권장 25분)</span>
+        </div>
+        <div class="flex items-center gap-2 shrink-0">
+          <span id="rc-mock-timer-display" class="px-3 py-1 rounded-lg bg-white border border-amber-200 text-sm font-extrabold tabular-nums text-amber-800">25:00</span>
+          <button id="rc-mock-timer-toggle" type="button" class="px-3 py-1.5 rounded-lg bg-amber-600 hover:bg-amber-700 text-white text-xs font-bold transition">시작</button>
+          <button id="rc-mock-timer-reset" type="button" class="px-2.5 py-1.5 rounded-lg bg-white border border-amber-200 hover:bg-amber-50 text-amber-800 text-xs font-bold transition">초기화</button>
+        </div>
+      </div>
+
       <!-- Part Selector -->
       <div class="bg-white rounded-2xl p-4 sm:p-5 border border-slate-200 shadow-sm flex flex-col sm:flex-row sm:items-center justify-between gap-4">
         <div class="flex items-center gap-2">
-          <button data-rc-part="part5" class="rc-part-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold transition bg-indigo-600 text-white">
-            Part 5 단문 빈칸 (12문항)
+          <button id="rc-tab-part5-btn" data-rc-part="part5" class="rc-part-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold transition bg-indigo-600 text-white">
+            Part 5 단문 빈칸
           </button>
-          <button data-rc-part="part7" class="rc-part-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold transition bg-slate-100 text-slate-700 hover:bg-slate-200">
-            Part 7 지문 독해 (2세트)
+          <button id="rc-tab-part7-btn" data-rc-part="part7" class="rc-part-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold transition bg-slate-100 text-slate-700 hover:bg-slate-200">
+            Part 7 지문 독해
           </button>
         </div>
 
@@ -581,6 +617,7 @@
             <div class="flex items-center gap-2">
               <span id="p5-q-num" class="px-3 py-1 rounded-full bg-indigo-50 text-indigo-700 text-xs font-extrabold">Q1</span>
               <span id="p5-q-tag" class="px-2.5 py-1 rounded-full bg-slate-100 text-slate-600 text-xs font-semibold">품사 / 어휘</span>
+              <span id="p5-blueprint-badge" class="hidden px-2.5 py-1 rounded-full bg-emerald-50 text-emerald-700 border border-emerald-200 text-[11px] font-bold">ETS 블루프린트</span>
             </div>
 
             <div class="flex items-center gap-2">
@@ -644,16 +681,16 @@
 
       <!-- Part 7 Container -->
       <div id="rc-part7-container" class="hidden space-y-4">
-        <div class="flex items-center gap-2">
-          <button data-p7-set="0" class="p7-set-btn px-3.5 py-1.5 rounded-xl text-xs font-bold bg-indigo-600 text-white">지문 1: 사내 공지 이메일</button>
-          <button data-p7-set="1" class="p7-set-btn px-3.5 py-1.5 rounded-xl text-xs font-bold bg-white border border-slate-200 text-slate-700 hover:bg-slate-50">지문 2: 고객 배송 안내문</button>
-        </div>
+        <div id="p7-set-tabs" class="flex items-center gap-2 flex-wrap"></div>
 
         <div class="grid grid-cols-1 lg:grid-cols-2 gap-5 items-start">
           <!-- Passage Panel -->
           <div class="bg-white rounded-2xl border border-slate-200 shadow-sm p-5 sm:p-6 space-y-4">
-            <div class="flex items-center justify-between border-b border-slate-100 pb-3">
-              <span id="p7-passage-type" class="px-2.5 py-1 rounded-lg bg-amber-50 text-amber-700 text-xs font-bold">E-MAIL</span>
+            <div class="flex items-center justify-between gap-2 flex-wrap border-b border-slate-100 pb-3">
+              <div class="flex items-center gap-2 flex-wrap">
+                <span id="p7-passage-type" class="px-2.5 py-1 rounded-lg bg-amber-50 text-amber-700 text-xs font-bold">E-MAIL</span>
+                <span id="p7-blueprint-badge" class="hidden px-2.5 py-1 rounded-lg bg-emerald-50 text-emerald-700 border border-emerald-200 text-[11px] font-bold">ETS Part 7 블루프린트</span>
+              </div>
               <button id="p7-toggle-translation" class="text-xs font-bold text-indigo-600 hover:text-indigo-800 flex items-center gap-1">
                 <i data-lucide="languages" class="w-3.5 h-3.5"></i> 지문 해석 보기
               </button>
@@ -670,6 +707,32 @@
 
     <!-- ==================== VIEW 4: LC LISTENING (NOISE SIM + SHADOWING LAB) ==================== -->
     <section id="view-lc" class="view-section hidden fade-in space-y-5">
+      <!-- Hierarchical LC Archive: Month -> Week -> Day / Mock -->
+      <div id="lc-hierarchy-card" class="bg-white rounded-2xl p-4 sm:p-5 border border-slate-200 shadow-sm space-y-3">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+          <div class="flex items-center gap-2 flex-wrap">
+            <span class="px-2.5 py-0.5 rounded-full bg-violet-600 text-white text-[11px] font-bold">ETS LC 블루프린트 + TSL 1.2 연계</span>
+            <span id="lc-schedule-hint" class="text-xs font-semibold text-slate-600">평일(월~금) LC 10문항 (Part 2·3·4) · 토요 모의고사 (15문항) · 일요 복습</span>
+          </div>
+          <div id="lc-month-tabs" class="flex items-center gap-1.5 flex-wrap"></div>
+        </div>
+        <div id="lc-week-tabs" class="flex items-center gap-1.5 flex-wrap border-t border-slate-100 pt-2.5"></div>
+        <div id="lc-day-tabs" class="flex items-center gap-1.5 flex-wrap"></div>
+      </div>
+
+      <!-- Saturday LC Mock Exam Timer Banner -->
+      <div id="lc-mock-banner" class="hidden bg-gradient-to-r from-violet-50 via-indigo-50 to-sky-50 rounded-2xl px-4 py-3 border border-violet-200 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+        <div class="flex items-center gap-2 text-xs sm:text-sm font-bold text-violet-900">
+          <i data-lucide="trophy" class="w-4 h-4 text-violet-600 shrink-0"></i>
+          <span>주말 실전 LC 모의고사 (Part 2 10문항 + Part 3·4 5문항 · 권장 15분)</span>
+        </div>
+        <div class="flex items-center gap-2 shrink-0">
+          <span id="lc-mock-timer-display" class="px-3 py-1 rounded-lg bg-white border border-violet-200 text-sm font-extrabold tabular-nums text-violet-800">15:00</span>
+          <button id="lc-mock-timer-toggle" type="button" class="px-3 py-1.5 rounded-lg bg-violet-600 hover:bg-violet-700 text-white text-xs font-bold transition">시작</button>
+          <button id="lc-mock-timer-reset" type="button" class="px-2.5 py-1.5 rounded-lg bg-white border border-violet-200 hover:bg-violet-50 text-violet-800 text-xs font-bold transition">초기화</button>
+        </div>
+      </div>
+
       <!-- Audio Settings Bar -->
       <div class="bg-white rounded-2xl p-4 sm:p-5 border border-slate-200 shadow-sm space-y-4">
         <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
@@ -718,8 +781,9 @@
       <!-- LC Player & Question Card -->
       <div class="bg-white rounded-3xl border border-slate-200 shadow-sm p-6 sm:p-8 space-y-6">
         <div class="flex items-center justify-between">
-          <div class="flex items-center gap-2">
+          <div class="flex items-center gap-2 flex-wrap">
             <span id="lc-part-badge" class="px-3 py-1 rounded-full bg-violet-50 text-violet-700 text-xs font-extrabold">Part 2 질의응답</span>
+            <span id="lc-blueprint-badge" class="hidden px-2.5 py-1 rounded-full bg-emerald-50 text-emerald-700 border border-emerald-200 text-[11px] font-bold">ETS LC 블루프린트</span>
             <span id="lc-q-counter" class="text-xs font-semibold text-slate-500">1 / 6</span>
           </div>
           <button id="lc-toggle-script-btn" class="px-3 py-1.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-bold transition flex items-center gap-1.5">
@@ -996,10 +1060,7 @@
       </div>
 
       <div class="flex items-center justify-between gap-2 text-xs">
-        <span id="dp-last-updated" class="text-slate-500 font-medium">GitHub Pages 배포 시 daily_pack.json 자동 동기화 지원</span>
-        <button id="btn-dp-load-sample" type="button" class="px-2.5 py-1 rounded-lg bg-indigo-50 hover:bg-indigo-100 text-indigo-700 font-bold transition shrink-0">
-          Day 1 샘플 채우기
-        </button>
+        <span id="dp-last-updated" class="text-slate-500 font-medium">채팅에서 받은 다음 Day JSON을 아래에 붙여넣고 적용하기를 누르세요.</span>
       </div>
 
       <textarea id="dp-json-input" rows="6" placeholder='{"date":"2026-12-28","vocab":[...],"part5":[...],"lc":[...]}' class="w-full p-3 rounded-2xl border border-slate-200 bg-slate-50 text-xs font-mono focus:outline-none focus:ring-2 focus:ring-emerald-500"></textarea>
@@ -1403,19 +1464,21 @@ Visit www.greenleafmarket.example to update your delivery preferences.`,
     const STORAGE_KEY = 'toeic_master_studio_v1';
 
     function getDefaultExamDate() {
-      const d = new Date();
-      d.setDate(d.getDate() + 30);
-      return d.toISOString().split('T')[0];
+      return '2027-01-16';
     }
 
     function createInitialState() {
       return {
         activeTab: 'dashboard',
-        targetScore: 850,
+        targetScore: 800,
         examDate: getDefaultExamDate(),
         customVocab: [],
         customPart5: [],
+        customPart7: [],
         customLC: [],
+        vocabMeta: null,
+        rcMeta: null,
+        lcMeta: null,
         lastPackDate: '',
         lastSavedAt: '',
         studyLogs: [], // [{ date: 'YYYY-MM-DD', solved, correct, vocabMastered, estScore, avgP5Sec }]
@@ -1438,6 +1501,7 @@ Visit www.greenleafmarket.example to update your delivery preferences.`,
           ...createInitialState(),
           ...parsed,
           customPart5: Array.isArray(parsed.customPart5) ? parsed.customPart5 : [],
+          customPart7: Array.isArray(parsed.customPart7) ? parsed.customPart7 : [],
           customLC: Array.isArray(parsed.customLC) ? parsed.customLC : [],
           lastPackDate: parsed.lastPackDate || '',
           lastSavedAt: parsed.lastSavedAt || '',
@@ -1750,11 +1814,15 @@ Visit www.greenleafmarket.example to update your delivery preferences.`,
     // 3. HELPERS (TTS, NOISE ENGINE, TOAST, MODALS, DATA LOOKUP)
     // =========================================================================
     function getAllVocab() {
-      return [...DEFAULT_VOCAB, ...state.customVocab];
+      return [...state.customVocab, ...DEFAULT_VOCAB];
     }
 
     function getAllPart5() {
       return [...PART5_QUESTIONS, ...state.customPart5];
+    }
+
+    function getAllPart7Sets() {
+      return [...PART7_SETS, ...(state.customPart7 || [])];
     }
 
     function getAllLC() {
@@ -1762,7 +1830,7 @@ Visit www.greenleafmarket.example to update your delivery preferences.`,
     }
 
     function getAllQuestions() {
-      const p7All = PART7_SETS.flatMap(s => s.questions);
+      const p7All = getAllPart7Sets().flatMap(s => s.questions || []);
       return [...getAllPart5(), ...p7All, ...getAllLC()];
     }
 
@@ -1823,6 +1891,9 @@ Visit www.greenleafmarket.example to update your delivery preferences.`,
 
     function mergeDailyPack(pack, silent = false) {
       if (!pack || typeof pack !== 'object') throw new Error('Invalid pack');
+      if (pack.vocabMeta && typeof pack.vocabMeta === 'object') {
+        state.vocabMeta = pack.vocabMeta;
+      }
       let vAdd = 0, p5Add = 0, lcAdd = 0;
 
       if (Array.isArray(pack.vocab)) {
@@ -1838,7 +1909,12 @@ Visit www.greenleafmarket.example to update your delivery preferences.`,
               meaning: String(item.meaning).trim(),
               synonyms: item.synonyms || '',
               example: item.example || '',
-              exampleKo: item.exampleKo || ''
+              exampleKo: item.exampleKo || '',
+              source: item.source || '',
+              tslRank: typeof item.tslRank === 'number' ? item.tslRank : null,
+              track: item.track || '',
+              addedDate: item.addedDate || pack.date || '',
+              weekId: item.weekId || ''
             });
             existingWords.add(String(item.word).toLowerCase());
             vAdd++;
@@ -1855,6 +1931,10 @@ Visit www.greenleafmarket.example to update your delivery preferences.`,
               id: q.id || ('dp_p5_' + Date.now() + '_' + idx),
               part: 'Part 5',
               tag: q.tag || '데일리 실전',
+              blueprintCode: q.blueprintCode || '',
+              blueprint: q.blueprint || 'ETS Part 5 블루프린트',
+              sessionDate: q.sessionDate || pack.date || '데일리',
+              sessionType: q.sessionType || 'weekday',
               question: q.question,
               xrayHtml: q.xrayHtml || q.question,
               options: q.options,
@@ -1870,6 +1950,40 @@ Visit www.greenleafmarket.example to update your delivery preferences.`,
         });
       }
 
+      if (pack.rcMeta && typeof pack.rcMeta === 'object') {
+        state.rcMeta = pack.rcMeta;
+      }
+
+      if (Array.isArray(pack.part7)) {
+        if (!Array.isArray(state.customPart7)) state.customPart7 = [];
+        const existingP7Ids = new Set(getAllPart7Sets().map(s => s.id));
+        const existingP7Keys = new Set(getAllPart7Sets().map(s => (s.passage || '').slice(0, 80)));
+        pack.part7.forEach((s, idx) => {
+          const pKey = (s && s.passage ? String(s.passage).slice(0, 80) : '');
+          if (s && s.passage && Array.isArray(s.questions) && s.questions.length && !existingP7Ids.has(s.id) && !existingP7Keys.has(pKey)) {
+            state.customPart7.push({
+              id: s.id || ('dp_p7_' + Date.now() + '_' + idx),
+              title: s.title || `지문 ${idx + 1}`,
+              type: s.type || 'BUSINESS TEXT',
+              blueprintCode: s.blueprintCode || '',
+              blueprint: s.blueprint || 'ETS Part 7 블루프린트 + TSL 1.2 연계',
+              sessionDate: s.sessionDate || pack.date || '데일리',
+              sessionType: s.sessionType || 'weekday',
+              passage: s.passage,
+              translation: s.translation || '',
+              questions: s.questions
+            });
+            existingP7Ids.add(s.id);
+            existingP7Keys.add(pKey);
+            p5Add++;
+          }
+        });
+      }
+
+      if (pack.lcMeta && typeof pack.lcMeta === 'object') {
+        state.lcMeta = pack.lcMeta;
+      }
+
       if (Array.isArray(pack.lc)) {
         const existingIds = new Set(getAllLC().map(q => q.id));
         const existingAudio = new Set(getAllLC().map(q => q.audioText));
@@ -1879,6 +1993,10 @@ Visit www.greenleafmarket.example to update your delivery preferences.`,
               id: q.id || ('dp_lc_' + Date.now() + '_' + idx),
               part: q.part || 'Part 2',
               partLabel: q.partLabel || 'Part 2 데일리 팩',
+              blueprintCode: q.blueprintCode || '',
+              blueprint: q.blueprint || 'ETS LC 블루프린트',
+              sessionDate: q.sessionDate || pack.date || '데일리',
+              sessionType: q.sessionType || 'weekday',
               prompt: q.prompt || '질문을 듣고 가장 자연스러운 응답을 고르세요.',
               keySentence: q.keySentence || q.audioText,
               audioText: q.audioText,
@@ -1898,6 +2016,8 @@ Visit www.greenleafmarket.example to update your delivery preferences.`,
       if (pack.date) state.lastPackDate = String(pack.date);
       saveState();
       if (vAdd > 0) fcIndex = 0;
+      if (p5Add > 0) { rcSelectedSessionKey = null; p5Index = 0; p7SetIndex = 0; }
+      if (lcAdd > 0) { lcSelectedSessionKey = null; lcIndex = 0; }
       refreshVocabDeck();
       updateHeaderBadges();
       updateDailyPackModalStats();
@@ -1941,8 +2061,44 @@ Visit www.greenleafmarket.example to update your delivery preferences.`,
       return getAllVocab().filter(v => isVocabDue(v.id)).length;
     }
 
+    function getCurrentWeekId() {
+      if (state.vocabMeta && state.vocabMeta.weekId) return state.vocabMeta.weekId;
+      const now = new Date();
+      const tmp = new Date(Date.UTC(now.getFullYear(), now.getMonth(), now.getDate()));
+      const dayNum = tmp.getUTCDay() || 7;
+      tmp.setUTCDate(tmp.getUTCDate() + 4 - dayNum);
+      const yearStart = new Date(Date.UTC(tmp.getUTCFullYear(), 0, 1));
+      const weekNo = Math.ceil((((tmp - yearStart) / 86400000) + 1) / 7);
+      return `${tmp.getUTCFullYear()}-W${String(weekNo).padStart(2, '0')}`;
+    }
+
+    function updateVocabTslBanner() {
+      const modeEl = document.getElementById('vocab-tsl-mode-text');
+      const weekEl = document.getElementById('vocab-tsl-week-badge');
+      if (!modeEl || !weekEl) return;
+      const weekId = getCurrentWeekId();
+      const allTsl = getAllVocab().filter(v => v.source === 'TSL 1.2');
+      const thisWeekCnt = allTsl.filter(v => v.weekId === weekId).length;
+      const day = new Date().getDay(); // 0=Sun, 6=Sat
+      const isWeekend = (state.vocabMeta && state.vocabMeta.mode === 'weekend_review') || day === 0 || day === 6;
+      if (isWeekend) {
+        modeEl.textContent = '주말 집중 복습 모드 (토·일은 새 단어 추가 없이 이번 주 50단어 복습)';
+      } else {
+        const covered = (state.vocabMeta && state.vocabMeta.coveredTslWords) || allTsl.length;
+        modeEl.textContent = `평일(월~금) 매일 10단어 자동 추가 (빈도 5 + 800+ 심화 5) · 누적 TSL ${covered}/1,250`;
+      }
+      weekEl.textContent = `이번 주 ${thisWeekCnt} / 50단어`;
+    }
+
     function getFilteredVocab() {
+      const currentWeek = getCurrentWeekId();
       return getAllVocab().filter(v => {
+        if (vocabFilter === 'this_week') {
+          if (v.weekId) return v.weekId === currentWeek;
+          return false;
+        }
+        if (vocabFilter === 'tsl_freq') return v.source === 'TSL 1.2' && v.track === '핵심 빈출';
+        if (vocabFilter === 'tsl_800') return v.source === 'TSL 1.2' && v.track === '800+ 심화';
         if (vocabFilter === 'due' && !isVocabDue(v.id)) return false;
         if (vocabFilter === 'unmastered' && state.masteredVocabIds.includes(v.id)) return false;
         if (vocabFilter === 'bookmarked' && !state.bookmarkedVocabIds.includes(v.id)) return false;
@@ -1967,32 +2123,92 @@ Visit www.greenleafmarket.example to update your delivery preferences.`,
       }, 2400);
     }
 
+    let activeSpeechQueueId = 0;
+
+    function splitSpeechSegments(text) {
+      const cleaned = String(text || '').trim();
+      if (!cleaned) return [];
+      // Split Part 2 pauses ("...") first, then split long sentences so Chrome/mobile TTS never cuts off
+      const rough = cleaned.split(/\s*\.\.\.\s*/).filter(Boolean);
+      const segments = [];
+      rough.forEach(part => {
+        if (part.length <= 140) {
+          segments.push(part);
+        } else {
+          const sents = part.match(/[^.!?]+[.!?]*/g) || [part];
+          let buf = '';
+          sents.forEach(s => {
+            const t = s.trim();
+            if (!t) return;
+            if ((buf + ' ' + t).trim().length > 140 && buf) {
+              segments.push(buf.trim());
+              buf = t;
+            } else {
+              buf = (buf + ' ' + t).trim();
+            }
+          });
+          if (buf) segments.push(buf.trim());
+        }
+      });
+      return segments;
+    }
+
     function speakText(text, lang = 'en-US', rate = 1.0, onStartCb = null, onEndCb = null) {
       if (!('speechSynthesis' in window)) {
         showToast('이 브라우저는 음성 합성을 지원하지 않습니다.');
         return;
       }
       try {
+        activeSpeechQueueId++;
+        const myQueueId = activeSpeechQueueId;
         window.speechSynthesis.cancel();
-        const utter = new SpeechSynthesisUtterance(text);
-        utter.lang = lang;
-        utter.rate = rate;
+        const segments = splitSpeechSegments(text);
+        if (segments.length === 0) {
+          if (onEndCb) onEndCb();
+          return;
+        }
         const voices = window.speechSynthesis.getVoices();
         const exact = voices.find(v => v.lang === lang) || voices.find(v => v.lang.startsWith(lang.split('-')[0]));
-        if (exact) utter.voice = exact;
-        if (onStartCb) utter.onstart = onStartCb;
-        if (onEndCb) {
-          utter.onend = onEndCb;
-          utter.onerror = onEndCb;
-        }
-        window.speechSynthesis.speak(utter);
+
+        let idx = 0;
+        let started = false;
+        const speakNext = () => {
+          if (myQueueId !== activeSpeechQueueId) return;
+          if (idx >= segments.length) {
+            if (onEndCb) onEndCb();
+            return;
+          }
+          const utter = new SpeechSynthesisUtterance(segments[idx]);
+          utter.lang = lang;
+          utter.rate = rate;
+          if (exact) utter.voice = exact;
+          if (!started && onStartCb) {
+            utter.onstart = () => {
+              if (!started && myQueueId === activeSpeechQueueId) {
+                started = true;
+                onStartCb();
+              }
+            };
+          }
+          utter.onend = () => {
+            if (myQueueId !== activeSpeechQueueId) return;
+            idx++;
+            setTimeout(speakNext, segments.length > 1 ? 320 : 0);
+          };
+          utter.onerror = () => {
+            if (myQueueId !== activeSpeechQueueId) return;
+            if (onEndCb) onEndCb();
+          };
+          window.speechSynthesis.speak(utter);
+        };
+        speakNext();
       } catch (e) {
-        showToast('음성 재생 중 오류가 발생했습니다.');
         if (onEndCb) onEndCb();
       }
     }
 
     function stopSpeech() {
+      activeSpeechQueueId++;
       if ('speechSynthesis' in window) {
         window.speechSynthesis.cancel();
       }
@@ -2487,8 +2703,20 @@ Visit www.greenleafmarket.example to update your delivery preferences.`,
         nextEl.textContent = diffMin >= 60 ? `약 ${Math.round(diffMin / 60)}시간 후 복습` : `약 ${diffMin}분 후 복습`;
       }
 
+      updateVocabTslBanner();
       document.getElementById('fc-level-badge').textContent = `${item.level}점 목표`;
       document.getElementById('fc-pos-badge').textContent = item.pos;
+      const srcBadge = document.getElementById('fc-source-badge');
+      if (srcBadge) {
+        if (item.source === 'TSL 1.2' && item.tslRank) {
+          srcBadge.textContent = `TSL 1.2 #${item.tslRank}${item.track ? ' · ' + item.track : ''}`;
+          srcBadge.className = item.track === '800+ 심화'
+            ? 'px-2.5 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-700 border border-amber-200'
+            : 'px-2.5 py-1 rounded-full text-xs font-bold bg-emerald-50 text-emerald-700 border border-emerald-200';
+        } else {
+          srcBadge.className = 'hidden';
+        }
+      }
       document.getElementById('fc-word').textContent = item.word;
       document.getElementById('fc-phonetic').textContent = item.phonetic || '';
       document.getElementById('fc-meaning').textContent = item.meaning;
@@ -2595,6 +2823,7 @@ Visit www.greenleafmarket.example to update your delivery preferences.`,
               <span class="text-xs text-slate-400">${item.phonetic || ''}</span>
               <span class="px-2 py-0.5 rounded-md bg-slate-100 text-slate-600 text-[11px] font-semibold">${item.pos}</span>
               <span class="px-2 py-0.5 rounded-md bg-indigo-50 text-indigo-700 text-[11px] font-bold">${item.level}점</span>
+              ${item.source === 'TSL 1.2' && item.tslRank ? `<span class="px-2 py-0.5 rounded-md ${item.track === '800+ 심화' ? 'bg-amber-50 text-amber-700' : 'bg-teal-50 text-teal-700'} text-[11px] font-bold">TSL #${item.tslRank} · ${item.track || '빈출'}</span>` : ''}
               ${srs ? `<span class="px-2 py-0.5 rounded-md bg-emerald-50 text-emerald-700 text-[11px] font-bold">SRS Lv.${srs.level}</span>` : ''}
             </div>
             <p class="text-sm font-semibold text-slate-700">${item.meaning}</p>
@@ -2704,7 +2933,231 @@ Visit www.greenleafmarket.example to update your delivery preferences.`,
       }
     }
 
+    let rcSelectedMonth = 0;
+    let rcSelectedWeek = 0;
+    let rcSelectedSessionKey = null; // null -> auto-select latest session (or 'builtin')
+    let rcMockSecondsLeft = 25 * 60;
+    let rcMockTimerInterval = null;
+
+    function buildRcHierarchy() {
+      const map = new Map();
+      (state.customPart5 || []).forEach(q => {
+        const dateKey = q.sessionDate || '데일리';
+        const sType = q.sessionType || 'weekday';
+        const key = `${dateKey}__${sType}`;
+        if (!map.has(key)) map.set(key, { key, date: dateKey, type: sType, part5: [], part7: [] });
+        map.get(key).part5.push(q);
+      });
+      (state.customPart7 || []).forEach(s => {
+        const dateKey = s.sessionDate || '데일리';
+        const sType = s.sessionType || 'weekday';
+        const key = `${dateKey}__${sType}`;
+        if (!map.has(key)) map.set(key, { key, date: dateKey, type: sType, part5: [], part7: [] });
+        map.get(key).part7.push(s);
+      });
+
+      const sessions = Array.from(map.values()).sort((a, b) => a.date.localeCompare(b.date));
+      // Organize into Weeks (up to 5 weekday Days + Saturday Mock per Week), and 4 Weeks per Month
+      const weeks = [];
+      let currentWeek = { sessions: [], weekdayCount: 0 };
+      let globalDayNum = 0;
+      sessions.forEach(sess => {
+        if (sess.type === 'mock') {
+          sess.shortLabel = `🏆 토요 모의고사 (${sess.date.slice(5)})`;
+          currentWeek.sessions.push(sess);
+          weeks.push(currentWeek);
+          currentWeek = { sessions: [], weekdayCount: 0 };
+        } else {
+          if (currentWeek.weekdayCount >= 5) {
+            weeks.push(currentWeek);
+            currentWeek = { sessions: [], weekdayCount: 0 };
+          }
+          globalDayNum += 1;
+          sess.dayNum = globalDayNum;
+          const shortDate = /^\d{4}-\d{2}-\d{2}$/.test(sess.date) ? ` (${sess.date.slice(5)})` : '';
+          sess.shortLabel = `Day ${globalDayNum}${shortDate}`;
+          currentWeek.sessions.push(sess);
+          currentWeek.weekdayCount += 1;
+        }
+      });
+      if (currentWeek.sessions.length > 0) weeks.push(currentWeek);
+
+      const months = [];
+      for (let i = 0; i < weeks.length; i += 4) {
+        months.push({
+          monthNum: Math.floor(i / 4) + 1,
+          weeks: weeks.slice(i, i + 4).map((w, idx) => ({
+            weekNum: i + idx + 1,
+            sessions: w.sessions
+          }))
+        });
+      }
+
+      const builtinSession = {
+        key: 'builtin',
+        date: '기본',
+        type: 'builtin',
+        shortLabel: '기본 연습 세트',
+        part5: PART5_QUESTIONS,
+        part7: PART7_SETS
+      };
+
+      return { months, allSessions: sessions, builtinSession };
+    }
+
+    function getActiveRcSession() {
+      const { months, allSessions, builtinSession } = buildRcHierarchy();
+      if (allSessions.length === 0) {
+        rcSelectedSessionKey = 'builtin';
+        return { session: builtinSession, months, builtinSession };
+      }
+      if (!rcSelectedSessionKey) {
+        const latest = allSessions[allSessions.length - 1];
+        rcSelectedSessionKey = latest.key;
+        rcSelectedMonth = months.length - 1;
+        rcSelectedWeek = months[rcSelectedMonth].weeks.length - 1;
+      }
+      if (rcSelectedSessionKey === 'builtin') {
+        return { session: builtinSession, months, builtinSession };
+      }
+      const found = allSessions.find(s => s.key === rcSelectedSessionKey);
+      if (!found) {
+        const latest = allSessions[allSessions.length - 1];
+        rcSelectedSessionKey = latest.key;
+        return { session: latest, months, builtinSession };
+      }
+      return { session: found, months, builtinSession };
+    }
+
+    function getActiveRcPart5() {
+      const { session } = getActiveRcSession();
+      return session.part5 && session.part5.length ? session.part5 : PART5_QUESTIONS;
+    }
+
+    function getActiveRcPart7() {
+      const { session } = getActiveRcSession();
+      return session.part7 && session.part7.length ? session.part7 : PART7_SETS;
+    }
+
+    function updateMockTimerDisplay() {
+      const el = document.getElementById('rc-mock-timer-display');
+      if (!el) return;
+      const m = String(Math.floor(rcMockSecondsLeft / 60)).padStart(2, '0');
+      const s = String(rcMockSecondsLeft % 60).padStart(2, '0');
+      el.textContent = `${m}:${s}`;
+    }
+
+    function renderRcHierarchyBar() {
+      const { session, months, builtinSession } = getActiveRcSession();
+      const monthEl = document.getElementById('rc-month-tabs');
+      const weekEl = document.getElementById('rc-week-tabs');
+      const dayEl = document.getElementById('rc-day-tabs');
+      const hintEl = document.getElementById('rc-schedule-hint');
+      const mockBanner = document.getElementById('rc-mock-banner');
+      if (!monthEl || !weekEl || !dayEl) return;
+
+      if (hintEl) {
+        const isSun = (state.rcMeta && state.rcMeta.mode === 'sunday_review') || new Date().getDay() === 0;
+        hintEl.textContent = isSun
+          ? '일요일 복습 전용일 · 새 문제 추가 없이 이번 주 Day 1~5 및 토요 모의고사 오답을 복습하세요.'
+          : '평일(월~금) Part 5 10문항 + Part 7 2지문 · 토요 실전 모의고사 · 일요 복습';
+      }
+
+      if (mockBanner) {
+        mockBanner.classList.toggle('hidden', session.type !== 'mock');
+        updateMockTimerDisplay();
+      }
+
+      monthEl.innerHTML = '';
+      weekEl.innerHTML = '';
+      dayEl.innerHTML = '';
+
+      if (months.length > 0) {
+        if (rcSelectedMonth >= months.length) rcSelectedMonth = months.length - 1;
+        months.forEach((m, mIdx) => {
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          const active = mIdx === rcSelectedMonth && rcSelectedSessionKey !== 'builtin';
+          btn.className = active
+            ? 'px-3 py-1 rounded-lg text-xs font-bold bg-slate-900 text-white'
+            : 'px-3 py-1 rounded-lg text-xs font-bold bg-slate-100 text-slate-600 hover:bg-slate-200';
+          btn.textContent = `Month ${m.monthNum}`;
+          btn.addEventListener('click', () => {
+            rcSelectedMonth = mIdx;
+            rcSelectedWeek = 0;
+            rcSelectedSessionKey = m.weeks[0].sessions[0].key;
+            p5Index = 0; p7SetIndex = 0; p5XrayActive = false; p7ShowKo = false;
+            renderRC();
+          });
+          monthEl.appendChild(btn);
+        });
+
+        const curMonth = months[rcSelectedMonth];
+        if (rcSelectedWeek >= curMonth.weeks.length) rcSelectedWeek = curMonth.weeks.length - 1;
+        curMonth.weeks.forEach((w, wIdx) => {
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          const active = wIdx === rcSelectedWeek && rcSelectedSessionKey !== 'builtin';
+          btn.className = active
+            ? 'px-3 py-1 rounded-lg text-xs font-bold bg-indigo-100 text-indigo-800 border border-indigo-200'
+            : 'px-3 py-1 rounded-lg text-xs font-semibold bg-slate-50 text-slate-600 border border-slate-200 hover:bg-slate-100';
+          btn.textContent = `Week ${w.weekNum} (${w.sessions.length}일)`;
+          btn.addEventListener('click', () => {
+            rcSelectedWeek = wIdx;
+            rcSelectedSessionKey = w.sessions[0].key;
+            p5Index = 0; p7SetIndex = 0; p5XrayActive = false; p7ShowKo = false;
+            renderRC();
+          });
+          weekEl.appendChild(btn);
+        });
+
+        const curWeek = curMonth.weeks[rcSelectedWeek];
+        curWeek.sessions.forEach(s => {
+          const totalP5 = s.part5.length;
+          const solvedP5 = s.part5.filter(q => state.answers[q.id]).length;
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          const active = s.key === rcSelectedSessionKey;
+          const isMock = s.type === 'mock';
+          btn.className = active
+            ? (isMock ? 'px-3 py-1.5 rounded-xl text-xs font-extrabold bg-amber-500 text-white shadow-sm' : 'px-3 py-1.5 rounded-xl text-xs font-extrabold bg-indigo-600 text-white shadow-sm')
+            : (isMock ? 'px-3 py-1.5 rounded-xl text-xs font-bold bg-amber-50 text-amber-800 border border-amber-200 hover:bg-amber-100' : 'px-3 py-1.5 rounded-xl text-xs font-bold bg-white text-slate-700 border border-slate-200 hover:bg-slate-50');
+          btn.textContent = `${s.shortLabel} · ${solvedP5}/${totalP5}`;
+          btn.addEventListener('click', () => {
+            rcSelectedSessionKey = s.key;
+            p5Index = 0; p7SetIndex = 0; p5XrayActive = false; p7ShowKo = false;
+            renderRC();
+          });
+          dayEl.appendChild(btn);
+        });
+      }
+
+      // Always keep Built-in Practice Set accessible
+      const builtinBtn = document.createElement('button');
+      builtinBtn.type = 'button';
+      const isBuiltinActive = rcSelectedSessionKey === 'builtin';
+      builtinBtn.className = isBuiltinActive
+        ? 'px-3 py-1.5 rounded-xl text-xs font-extrabold bg-slate-800 text-white'
+        : 'px-3 py-1.5 rounded-xl text-xs font-semibold bg-slate-100 text-slate-600 hover:bg-slate-200';
+      builtinBtn.textContent = `기본 연습 세트 (${builtinSession.part5.length}문항)`;
+      builtinBtn.addEventListener('click', () => {
+        rcSelectedSessionKey = 'builtin';
+        p5Index = 0; p7SetIndex = 0; p5XrayActive = false; p7ShowKo = false;
+        renderRC();
+      });
+      dayEl.appendChild(builtinBtn);
+
+      // Update Part 5 / Part 7 tab button counts dynamically
+      const p5Count = getActiveRcPart5().length;
+      const p7Count = getActiveRcPart7().length;
+      const p5Btn = document.getElementById('rc-tab-part5-btn');
+      const p7Btn = document.getElementById('rc-tab-part7-btn');
+      if (p5Btn) p5Btn.textContent = `Part 5 단문 빈칸 (${p5Count}문항)`;
+      if (p7Btn) p7Btn.textContent = `Part 7 지문 독해 (${p7Count}세트)`;
+    }
+
     function renderRC() {
+      renderRcHierarchyBar();
       document.querySelectorAll('.rc-part-btn').forEach(btn => {
         const active = btn.dataset.rcPart === rcPart;
         btn.className = active
@@ -2724,18 +3177,18 @@ Visit www.greenleafmarket.example to update your delivery preferences.`,
     }
 
     function renderPart5() {
-      const allP5 = getAllPart5();
+      const allP5 = getActiveRcPart5();
       if (p5Index >= allP5.length) p5Index = 0;
       const q = allP5[p5Index];
       const saved = state.answers[q.id];
-      document.getElementById('rc-progress-badge').textContent = `문항 ${p5Index + 1} / ${getAllPart5().length}`;
+      document.getElementById('rc-progress-badge').textContent = `문항 ${p5Index + 1} / ${allP5.length}`;
       updatePart5AvgSpeedBadge();
       startPart5QuestionTimer(q.id);
 
       // Nav Pills
       const pillsEl = document.getElementById('p5-nav-pills');
       pillsEl.innerHTML = '';
-      getAllPart5().forEach((item, idx) => {
+      allP5.forEach((item, idx) => {
         const ans = state.answers[item.id];
         let cls = 'w-8 h-8 rounded-lg text-xs font-bold transition border ';
         if (idx === p5Index) cls += 'ring-2 ring-indigo-500 ring-offset-1 ';
@@ -2757,6 +3210,15 @@ Visit www.greenleafmarket.example to update your delivery preferences.`,
 
       document.getElementById('p5-q-num').textContent = `Q${p5Index + 1}`;
       document.getElementById('p5-q-tag').textContent = q.tag;
+      const bpBadge = document.getElementById('p5-blueprint-badge');
+      if (bpBadge) {
+        if (q.blueprint) {
+          bpBadge.textContent = q.blueprint;
+          bpBadge.classList.remove('hidden');
+        } else {
+          bpBadge.classList.add('hidden');
+        }
+      }
 
       const qTextEl = document.getElementById('p5-question-text');
       const xrayLegend = document.getElementById('p5-xray-legend');
@@ -2835,17 +3297,41 @@ Visit www.greenleafmarket.example to update your delivery preferences.`,
     }
 
     function renderPart7() {
-      const set = PART7_SETS[p7SetIndex];
-      document.getElementById('rc-progress-badge').textContent = `지문 ${p7SetIndex + 1} / ${PART7_SETS.length}`;
+      const activeSets = getActiveRcPart7();
+      if (p7SetIndex >= activeSets.length) p7SetIndex = 0;
+      const set = activeSets[p7SetIndex];
+      document.getElementById('rc-progress-badge').textContent = `지문 ${p7SetIndex + 1} / ${activeSets.length}`;
 
-      document.querySelectorAll('.p7-set-btn').forEach(btn => {
-        const active = Number(btn.dataset.p7Set) === p7SetIndex;
-        btn.className = active
-          ? 'p7-set-btn px-3.5 py-1.5 rounded-xl text-xs font-bold bg-indigo-600 text-white'
-          : 'p7-set-btn px-3.5 py-1.5 rounded-xl text-xs font-bold bg-white border border-slate-200 text-slate-700 hover:bg-slate-50';
-      });
+      const tabsEl = document.getElementById('p7-set-tabs');
+      if (tabsEl) {
+        tabsEl.innerHTML = '';
+        activeSets.forEach((s, sIdx) => {
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          const active = sIdx === p7SetIndex;
+          btn.className = active
+            ? 'p7-set-btn px-3.5 py-1.5 rounded-xl text-xs font-bold bg-indigo-600 text-white'
+            : 'p7-set-btn px-3.5 py-1.5 rounded-xl text-xs font-bold bg-white border border-slate-200 text-slate-700 hover:bg-slate-50';
+          btn.textContent = `지문 ${sIdx + 1}: ${s.title || s.type || '독해 지문'}`;
+          btn.addEventListener('click', () => {
+            p7SetIndex = sIdx;
+            p7ShowKo = false;
+            renderPart7();
+          });
+          tabsEl.appendChild(btn);
+        });
+      }
 
       document.getElementById('p7-passage-type').textContent = set.type;
+      const p7Bp = document.getElementById('p7-blueprint-badge');
+      if (p7Bp) {
+        if (set.blueprint) {
+          p7Bp.textContent = set.blueprint;
+          p7Bp.classList.remove('hidden');
+        } else {
+          p7Bp.classList.add('hidden');
+        }
+      }
       document.getElementById('p7-passage-body').textContent = set.passage;
       const koEl = document.getElementById('p7-passage-ko');
       koEl.textContent = set.translation;
@@ -2938,8 +3424,232 @@ Visit www.greenleafmarket.example to update your delivery preferences.`,
       document.getElementById('shadow-result-box').classList.remove('hidden');
     }
 
+    let lcSelectedMonth = 0;
+    let lcSelectedWeek = 0;
+    let lcSelectedSessionKey = null;
+    let lcMockSecondsLeft = 15 * 60;
+    let lcMockTimerInterval = null;
+
+    function buildSpokenLcAudio(q) {
+      if (!q) return '';
+      const raw = String(q.audioText || '').trim();
+      // Auto-repair legacy Part 2 items where audioText omitted (A)/(B)/(C) while scriptEn has them
+      if (q.part === 'Part 2' && q.scriptEn && !/(?:^|\s|\.\.\.)A[.,]|\(A\)/i.test(raw)) {
+        const lines = String(q.scriptEn).split(/\r?\n/).map(s => s.trim()).filter(Boolean);
+        const qLine = (lines.find(l => /^Q:/i.test(l)) || raw).replace(/^Q:\s*/i, '');
+        const aFound = lines.find(l => /^\(A\)/i.test(l));
+        const bFound = lines.find(l => /^\(B\)/i.test(l));
+        const cFound = lines.find(l => /^\(C\)/i.test(l));
+        if (aFound && bFound && cFound) {
+          const aLine = aFound.replace(/^\(A\)\s*/i, '');
+          const bLine = bFound.replace(/^\(B\)\s*/i, '');
+          const cLine = cFound.replace(/^\(C\)\s*/i, '');
+          return `${qLine} ... A, ${aLine} ... B, ${bLine} ... C, ${cLine}`;
+        }
+      }
+      return raw;
+    }
+
+    function buildLcHierarchy() {
+      const map = new Map();
+      (state.customLC || []).forEach(q => {
+        const dateKey = q.sessionDate || '데일리';
+        const sType = q.sessionType || 'weekday';
+        const key = `${dateKey}__${sType}`;
+        if (!map.has(key)) map.set(key, { key, date: dateKey, type: sType, items: [] });
+        map.get(key).items.push(q);
+      });
+
+      const sessions = Array.from(map.values()).sort((a, b) => a.date.localeCompare(b.date));
+      const weeks = [];
+      let currentWeek = { sessions: [], weekdayCount: 0 };
+      let globalDayNum = 0;
+      sessions.forEach(sess => {
+        if (sess.type === 'mock') {
+          sess.shortLabel = `🏆 토요 모의고사 (${sess.date.slice(5)})`;
+          currentWeek.sessions.push(sess);
+          weeks.push(currentWeek);
+          currentWeek = { sessions: [], weekdayCount: 0 };
+        } else {
+          if (currentWeek.weekdayCount >= 5) {
+            weeks.push(currentWeek);
+            currentWeek = { sessions: [], weekdayCount: 0 };
+          }
+          globalDayNum += 1;
+          sess.dayNum = globalDayNum;
+          const shortDate = /^\d{4}-\d{2}-\d{2}$/.test(sess.date) ? ` (${sess.date.slice(5)})` : '';
+          sess.shortLabel = `Day ${globalDayNum}${shortDate}`;
+          currentWeek.sessions.push(sess);
+          currentWeek.weekdayCount += 1;
+        }
+      });
+      if (currentWeek.sessions.length > 0) weeks.push(currentWeek);
+
+      const months = [];
+      for (let i = 0; i < weeks.length; i += 4) {
+        months.push({
+          monthNum: Math.floor(i / 4) + 1,
+          weeks: weeks.slice(i, i + 4).map((w, idx) => ({
+            weekNum: i + idx + 1,
+            sessions: w.sessions
+          }))
+        });
+      }
+
+      const builtinSession = {
+        key: 'builtin',
+        date: '기본',
+        type: 'builtin',
+        shortLabel: '기본 연습 세트',
+        items: LC_QUESTIONS
+      };
+      return { months, allSessions: sessions, builtinSession };
+    }
+
+    function getActiveLcSession() {
+      const { months, allSessions, builtinSession } = buildLcHierarchy();
+      if (allSessions.length === 0) {
+        lcSelectedSessionKey = 'builtin';
+        return { session: builtinSession, months, builtinSession };
+      }
+      if (!lcSelectedSessionKey) {
+        const latest = allSessions[allSessions.length - 1];
+        lcSelectedSessionKey = latest.key;
+        lcSelectedMonth = months.length - 1;
+        lcSelectedWeek = months[lcSelectedMonth].weeks.length - 1;
+      }
+      if (lcSelectedSessionKey === 'builtin') {
+        return { session: builtinSession, months, builtinSession };
+      }
+      const found = allSessions.find(s => s.key === lcSelectedSessionKey);
+      if (!found) {
+        const latest = allSessions[allSessions.length - 1];
+        lcSelectedSessionKey = latest.key;
+        return { session: latest, months, builtinSession };
+      }
+      return { session: found, months, builtinSession };
+    }
+
+    function getActiveLC() {
+      const { session } = getActiveLcSession();
+      return session.items && session.items.length ? session.items : LC_QUESTIONS;
+    }
+
+    function updateLcMockTimerDisplay() {
+      const el = document.getElementById('lc-mock-timer-display');
+      if (!el) return;
+      const m = String(Math.floor(lcMockSecondsLeft / 60)).padStart(2, '0');
+      const s = String(lcMockSecondsLeft % 60).padStart(2, '0');
+      el.textContent = `${m}:${s}`;
+    }
+
+    function renderLcHierarchyBar() {
+      const { session, months, builtinSession } = getActiveLcSession();
+      const monthEl = document.getElementById('lc-month-tabs');
+      const weekEl = document.getElementById('lc-week-tabs');
+      const dayEl = document.getElementById('lc-day-tabs');
+      const hintEl = document.getElementById('lc-schedule-hint');
+      const mockBanner = document.getElementById('lc-mock-banner');
+      if (!monthEl || !weekEl || !dayEl) return;
+
+      if (hintEl) {
+        const isSun = (state.lcMeta && state.lcMeta.mode === 'sunday_review') || new Date().getDay() === 0;
+        hintEl.textContent = isSun
+          ? '일요일 복습 전용일 · 새 문제 추가 없이 이번 주 Day 1~5 및 토요 모의고사 LC를 복습·섀도잉하세요.'
+          : '평일(월~금) LC 10문항 (Part 2·3·4) · 토요 실전 모의고사 (15문항) · 일요 복습';
+      }
+
+      if (mockBanner) {
+        mockBanner.classList.toggle('hidden', session.type !== 'mock');
+        updateLcMockTimerDisplay();
+      }
+
+      monthEl.innerHTML = '';
+      weekEl.innerHTML = '';
+      dayEl.innerHTML = '';
+
+      if (months.length > 0) {
+        if (lcSelectedMonth >= months.length) lcSelectedMonth = months.length - 1;
+        months.forEach((m, mIdx) => {
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          const active = mIdx === lcSelectedMonth && lcSelectedSessionKey !== 'builtin';
+          btn.className = active
+            ? 'px-3 py-1 rounded-lg text-xs font-bold bg-slate-900 text-white'
+            : 'px-3 py-1 rounded-lg text-xs font-bold bg-slate-100 text-slate-600 hover:bg-slate-200';
+          btn.textContent = `Month ${m.monthNum}`;
+          btn.addEventListener('click', () => {
+            stopSpeech();
+            lcSelectedMonth = mIdx;
+            lcSelectedWeek = 0;
+            lcSelectedSessionKey = m.weeks[0].sessions[0].key;
+            lcIndex = 0; lcShowScript = false;
+            renderLC();
+          });
+          monthEl.appendChild(btn);
+        });
+
+        const curMonth = months[lcSelectedMonth];
+        if (lcSelectedWeek >= curMonth.weeks.length) lcSelectedWeek = curMonth.weeks.length - 1;
+        curMonth.weeks.forEach((w, wIdx) => {
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          const active = wIdx === lcSelectedWeek && lcSelectedSessionKey !== 'builtin';
+          btn.className = active
+            ? 'px-3 py-1 rounded-lg text-xs font-bold bg-violet-100 text-violet-800 border border-violet-200'
+            : 'px-3 py-1 rounded-lg text-xs font-semibold bg-slate-50 text-slate-600 border border-slate-200 hover:bg-slate-100';
+          btn.textContent = `Week ${w.weekNum} (${w.sessions.length}일)`;
+          btn.addEventListener('click', () => {
+            stopSpeech();
+            lcSelectedWeek = wIdx;
+            lcSelectedSessionKey = w.sessions[0].key;
+            lcIndex = 0; lcShowScript = false;
+            renderLC();
+          });
+          weekEl.appendChild(btn);
+        });
+
+        const curWeek = curMonth.weeks[lcSelectedWeek];
+        curWeek.sessions.forEach(s => {
+          const total = s.items.length;
+          const solved = s.items.filter(q => state.answers[q.id]).length;
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          const active = s.key === lcSelectedSessionKey;
+          const isMock = s.type === 'mock';
+          btn.className = active
+            ? (isMock ? 'px-3 py-1.5 rounded-xl text-xs font-extrabold bg-amber-500 text-white shadow-sm' : 'px-3 py-1.5 rounded-xl text-xs font-extrabold bg-violet-600 text-white shadow-sm')
+            : (isMock ? 'px-3 py-1.5 rounded-xl text-xs font-bold bg-amber-50 text-amber-800 border border-amber-200 hover:bg-amber-100' : 'px-3 py-1.5 rounded-xl text-xs font-bold bg-white text-slate-700 border border-slate-200 hover:bg-slate-50');
+          btn.textContent = `${s.shortLabel} · ${solved}/${total}`;
+          btn.addEventListener('click', () => {
+            stopSpeech();
+            lcSelectedSessionKey = s.key;
+            lcIndex = 0; lcShowScript = false;
+            renderLC();
+          });
+          dayEl.appendChild(btn);
+        });
+      }
+
+      const builtinBtn = document.createElement('button');
+      builtinBtn.type = 'button';
+      const isBuiltinActive = lcSelectedSessionKey === 'builtin';
+      builtinBtn.className = isBuiltinActive
+        ? 'px-3 py-1.5 rounded-xl text-xs font-extrabold bg-slate-800 text-white'
+        : 'px-3 py-1.5 rounded-xl text-xs font-semibold bg-slate-100 text-slate-600 hover:bg-slate-200';
+      builtinBtn.textContent = `기본 연습 세트 (${builtinSession.items.length}문항)`;
+      builtinBtn.addEventListener('click', () => {
+        stopSpeech();
+        lcSelectedSessionKey = 'builtin';
+        lcIndex = 0; lcShowScript = false;
+        renderLC();
+      });
+      dayEl.appendChild(builtinBtn);
+    }
+
     function renderLC() {
-      const allLC = getAllLC();
+      renderLcHierarchyBar();
+      const allLC = getActiveLC();
       if (lcIndex >= allLC.length) lcIndex = 0;
       const q = allLC[lcIndex];
       const saved = state.answers[q.id];
@@ -2950,7 +3660,7 @@ Visit www.greenleafmarket.example to update your delivery preferences.`,
 
       const pillsEl = document.getElementById('lc-nav-pills');
       pillsEl.innerHTML = '';
-      getAllLC().forEach((item, idx) => {
+      allLC.forEach((item, idx) => {
         const ans = state.answers[item.id];
         let cls = 'px-3 py-1.5 rounded-lg text-xs font-bold transition border ';
         if (idx === lcIndex) cls += 'ring-2 ring-indigo-500 ring-offset-1 ';
@@ -2972,7 +3682,16 @@ Visit www.greenleafmarket.example to update your delivery preferences.`,
       });
 
       document.getElementById('lc-part-badge').textContent = q.partLabel;
-      document.getElementById('lc-q-counter').textContent = `${lcIndex + 1} / ${getAllLC().length}`;
+      const lcBp = document.getElementById('lc-blueprint-badge');
+      if (lcBp) {
+        if (q.blueprint) {
+          lcBp.textContent = q.blueprint;
+          lcBp.classList.remove('hidden');
+        } else {
+          lcBp.classList.add('hidden');
+        }
+      }
+      document.getElementById('lc-q-counter').textContent = `${lcIndex + 1} / ${allLC.length}`;
       document.getElementById('lc-prompt-text').textContent = q.prompt;
       document.getElementById('lc-audio-title').textContent = `${q.partLabel} — 문제 ${lcIndex + 1} 음원`;
       document.getElementById('lc-audio-status').textContent = '재생 버튼을 눌러 음원을 들으세요';
@@ -3193,7 +3912,20 @@ Visit www.greenleafmarket.example to update your delivery preferences.`,
         });
       });
 
-      document.getElementById('vocab-level-filter').addEventListener('change', (e) => {
+      const btnThisWeek = document.getElementById('btn-filter-this-week');
+    if (btnThisWeek) {
+      btnThisWeek.addEventListener('click', () => {
+        const sel = document.getElementById('vocab-level-filter');
+        if (sel) sel.value = 'this_week';
+        vocabFilter = 'this_week';
+        refreshVocabDeck();
+        if (vocabMode === 'flashcard') renderFlashcard();
+        if (vocabMode === 'list') renderVocabList();
+        showToast('이번 주 추가된 TSL 1.2 단어 복습 모드입니다.');
+      });
+    }
+
+    document.getElementById('vocab-level-filter').addEventListener('change', (e) => {
         vocabFilter = e.target.value;
         refreshVocabDeck();
         renderVocab();
@@ -3269,64 +4001,6 @@ Visit www.greenleafmarket.example to update your delivery preferences.`,
       });
       document.getElementById('vq-next-btn').addEventListener('click', () => loadNextVocabQuiz());
 
-      // Export & Import Vocab JSON
-      document.getElementById('btn-export-vocab').addEventListener('click', () => {
-        const dataStr = JSON.stringify(getAllVocab(), null, 2);
-        const blob = new Blob([dataStr], { type: 'application/json' });
-        const url = URL.createObjectURL(blob);
-        const a = document.createElement('a');
-        a.href = url;
-        a.download = 'toeic_master_vocab.json';
-        document.body.appendChild(a);
-        a.click();
-        a.remove();
-        URL.revokeObjectURL(url);
-        showToast('단어장 JSON 파일로 내보냈습니다.');
-      });
-
-      document.getElementById('btn-import-vocab').addEventListener('click', () => {
-        document.getElementById('input-import-vocab-file').click();
-      });
-
-      document.getElementById('input-import-vocab-file').addEventListener('change', (e) => {
-        const file = e.target.files[0];
-        if (!file) return;
-        const reader = new FileReader();
-        reader.onload = (ev) => {
-          try {
-            const arr = JSON.parse(ev.target.result);
-            if (!Array.isArray(arr)) throw new Error('Invalid');
-            let added = 0;
-            const existingWords = new Set(getAllVocab().map(v => v.word.toLowerCase()));
-            arr.forEach(item => {
-              if (item && item.word && item.meaning && !existingWords.has(String(item.word).toLowerCase())) {
-                state.customVocab.unshift({
-                  id: 'imp_' + Date.now() + '_' + added,
-                  word: String(item.word).trim(),
-                  phonetic: item.phonetic || '',
-                  pos: item.pos || '명사',
-                  level: ['600', '800', '900'].includes(String(item.level)) ? String(item.level) : '800',
-                  meaning: String(item.meaning).trim(),
-                  synonyms: item.synonyms || '',
-                  example: item.example || '',
-                  exampleKo: item.exampleKo || ''
-                });
-                existingWords.add(String(item.word).toLowerCase());
-                added++;
-              }
-            });
-            saveState();
-            refreshVocabDeck();
-            renderVocab();
-            showToast(`${added}개의 새 단어를 가져왔습니다.`);
-          } catch (err) {
-            showToast('유효한 단어장 JSON 형식이 아닙니다.');
-          }
-          e.target.value = '';
-        };
-        reader.readAsText(file);
-      });
-
       // Keyboard shortcuts for flashcards
       document.addEventListener('keydown', (e) => {
         if (state.activeTab !== 'vocab' || vocabMode !== 'flashcard') return;
@@ -3389,19 +4063,22 @@ Visit www.greenleafmarket.example to update your delivery preferences.`,
       });
 
       document.getElementById('p5-prev-btn').addEventListener('click', () => {
-        p5Index = (p5Index - 1 + getAllPart5().length) % getAllPart5().length;
+        const list = getActiveRcPart5();
+        p5Index = (p5Index - 1 + list.length) % list.length;
         p5XrayActive = false;
         renderPart5();
       });
 
       document.getElementById('p5-next-btn').addEventListener('click', () => {
-        p5Index = (p5Index + 1) % getAllPart5().length;
+        const list = getActiveRcPart5();
+        p5Index = (p5Index + 1) % list.length;
         p5XrayActive = false;
         renderPart5();
       });
 
       document.getElementById('p5-bookmark-btn').addEventListener('click', () => {
-        const qId = getAllPart5()[p5Index].id;
+        const list = getActiveRcPart5();
+        const qId = list[p5Index].id;
         if (state.bookmarkedQuestionIds.includes(qId)) {
           state.bookmarkedQuestionIds = state.bookmarkedQuestionIds.filter(x => x !== qId);
         } else {
@@ -3413,16 +4090,55 @@ Visit www.greenleafmarket.example to update your delivery preferences.`,
 
       document.getElementById('rc-reset-session').addEventListener('click', () => {
         if (rcPart === 'part5') {
-          getAllPart5().forEach(q => delete state.answers[q.id]);
+          getActiveRcPart5().forEach(q => delete state.answers[q.id]);
           p5XrayActive = false;
         } else {
-          PART7_SETS[p7SetIndex].questions.forEach(q => delete state.answers[q.id]);
+          const activeSets = getActiveRcPart7();
+          if (activeSets[p7SetIndex]) {
+            activeSets[p7SetIndex].questions.forEach(q => delete state.answers[q.id]);
+          }
         }
         saveState();
         updateHeaderBadges();
         renderRC();
-        showToast('현재 파트 풀이 기록을 초기화했습니다.');
+        showToast('현재 선택한 Day의 풀이 기록을 초기화했습니다.');
       });
+
+      const mockToggleBtn = document.getElementById('rc-mock-timer-toggle');
+      if (mockToggleBtn) {
+        mockToggleBtn.addEventListener('click', () => {
+          if (rcMockTimerInterval) {
+            clearInterval(rcMockTimerInterval);
+            rcMockTimerInterval = null;
+            mockToggleBtn.textContent = '계속';
+          } else {
+            mockToggleBtn.textContent = '일시정지';
+            rcMockTimerInterval = setInterval(() => {
+              if (rcMockSecondsLeft > 0) {
+                rcMockSecondsLeft--;
+                updateMockTimerDisplay();
+              } else {
+                clearInterval(rcMockTimerInterval);
+                rcMockTimerInterval = null;
+                mockToggleBtn.textContent = '시작';
+                showToast('모의고사 권장 25분이 종료되었습니다!');
+              }
+            }, 1000);
+          }
+        });
+      }
+      const mockResetBtn = document.getElementById('rc-mock-timer-reset');
+      if (mockResetBtn) {
+        mockResetBtn.addEventListener('click', () => {
+          if (rcMockTimerInterval) {
+            clearInterval(rcMockTimerInterval);
+            rcMockTimerInterval = null;
+          }
+          rcMockSecondsLeft = 25 * 60;
+          updateMockTimerDisplay();
+          if (mockToggleBtn) mockToggleBtn.textContent = '시작';
+        });
+      }
 
       document.querySelectorAll('.p7-set-btn').forEach(btn => {
         btn.addEventListener('click', () => {
@@ -3447,13 +4163,13 @@ Visit www.greenleafmarket.example to update your delivery preferences.`,
       });
 
       document.getElementById('lc-play-btn').addEventListener('click', () => {
-        const allLC = getAllLC();
-      if (lcIndex >= allLC.length) lcIndex = 0;
-      const q = allLC[lcIndex];
+        const allLC = getActiveLC();
+        if (lcIndex >= allLC.length) lcIndex = 0;
+        const q = allLC[lcIndex];
         const accent = document.getElementById('lc-accent-select').value;
         const rate = parseFloat(document.getElementById('lc-rate-select').value);
         speakText(
-          q.audioText, accent, rate,
+          buildSpokenLcAudio(q), accent, rate,
           () => {
             document.getElementById('lc-wave').classList.remove('hidden');
             document.getElementById('lc-wave').classList.add('flex');
@@ -3474,22 +4190,60 @@ Visit www.greenleafmarket.example to update your delivery preferences.`,
       });
       document.getElementById('lc-prev-btn').addEventListener('click', () => {
         stopSpeech();
-        lcIndex = (lcIndex - 1 + getAllLC().length) % getAllLC().length;
+        const list = getActiveLC();
+        lcIndex = (lcIndex - 1 + list.length) % list.length;
         lcShowScript = false;
         renderLC();
       });
       document.getElementById('lc-next-btn').addEventListener('click', () => {
         stopSpeech();
-        lcIndex = (lcIndex + 1) % getAllLC().length;
+        const list = getActiveLC();
+        lcIndex = (lcIndex + 1) % list.length;
         lcShowScript = false;
         renderLC();
       });
 
+      const lcMockToggle = document.getElementById('lc-mock-timer-toggle');
+      if (lcMockToggle) {
+        lcMockToggle.addEventListener('click', () => {
+          if (lcMockTimerInterval) {
+            clearInterval(lcMockTimerInterval);
+            lcMockTimerInterval = null;
+            lcMockToggle.textContent = '계속';
+          } else {
+            lcMockToggle.textContent = '일시정지';
+            lcMockTimerInterval = setInterval(() => {
+              if (lcMockSecondsLeft > 0) {
+                lcMockSecondsLeft--;
+                updateLcMockTimerDisplay();
+              } else {
+                clearInterval(lcMockTimerInterval);
+                lcMockTimerInterval = null;
+                lcMockToggle.textContent = '시작';
+                showToast('LC 모의고사 권장 15분이 종료되었습니다!');
+              }
+            }, 1000);
+          }
+        });
+      }
+      const lcMockReset = document.getElementById('lc-mock-timer-reset');
+      if (lcMockReset) {
+        lcMockReset.addEventListener('click', () => {
+          if (lcMockTimerInterval) {
+            clearInterval(lcMockTimerInterval);
+            lcMockTimerInterval = null;
+          }
+          lcMockSecondsLeft = 15 * 60;
+          updateLcMockTimerDisplay();
+          if (lcMockToggle) lcMockToggle.textContent = '시작';
+        });
+      }
+
       // Shadowing & Dictation Controls
       document.getElementById('shadow-play-key').addEventListener('click', () => {
-        const allLC = getAllLC();
-      if (lcIndex >= allLC.length) lcIndex = 0;
-      const q = allLC[lcIndex];
+        const allLC = getActiveLC();
+        if (lcIndex >= allLC.length) lcIndex = 0;
+        const q = allLC[lcIndex];
         const accent = document.getElementById('lc-accent-select').value;
         const rate = parseFloat(document.getElementById('lc-rate-select').value);
         speakText(q.keySentence, accent, rate);
@@ -3560,14 +4314,100 @@ Visit www.greenleafmarket.example to update your delivery preferences.`,
       });
 
       // Daily Pack Modal
+      function buildNextDayStudyLogReport() {
+        const today = getTodayDateStr();
+        const est = typeof computeEstimatedScore === 'function' ? computeEstimatedScore() : { lc: 0, rc: 0, total: 0 };
+        const allVocab = getAllVocab();
+        const allP5 = getAllPart5();
+        const allLC = getAllLC();
+
+        const knownWords = allVocab.map(v => v.word);
+        const weakWords = allVocab
+          .filter(v => !state.masteredVocabIds.includes(v.id) && ((state.srsMap[v.id] && state.srsMap[v.id].level <= 1) || state.bookmarkedVocabIds.includes(v.id)))
+          .slice(0, 15)
+          .map(v => `${v.word}(${v.meaning})`);
+
+        const missedTagCounts = {};
+        const missedP5Samples = [];
+        let p5TimeSum = 0, p5TimeCnt = 0, p5Solved = 0, p5Correct = 0;
+        allP5.forEach(q => {
+          const ans = state.answers[q.id];
+          if (!ans) return;
+          p5Solved++;
+          if (ans.correct) p5Correct++;
+          else {
+            const tag = q.tag || '문법/어휘';
+            missedTagCounts[tag] = (missedTagCounts[tag] || 0) + 1;
+            if (missedP5Samples.length < 5) missedP5Samples.push(`[${tag}] ${q.grammarPoint || q.question.slice(0, 50)}`);
+          }
+          if (typeof ans.timeSec === 'number') { p5TimeSum += ans.timeSec; p5TimeCnt++; }
+        });
+        const avgP5Sec = p5TimeCnt > 0 ? (p5TimeSum / p5TimeCnt).toFixed(1) : '미측정';
+        const topWeakTags = Object.entries(missedTagCounts).sort((a, b) => b[1] - a[1]).slice(0, 5).map(([k, v]) => `${k}(${v}회)`);
+
+        const missedLcParts = {};
+        let lcSolved = 0, lcCorrect = 0;
+        allLC.forEach(q => {
+          const ans = state.answers[q.id];
+          if (!ans) return;
+          lcSolved++;
+          if (ans.correct) lcCorrect++;
+          else {
+            const lbl = q.partLabel || q.part || 'LC';
+            missedLcParts[lbl] = (missedLcParts[lbl] || 0) + 1;
+          }
+        });
+        const topWeakLc = Object.entries(missedLcParts).sort((a, b) => b[1] - a[1]).slice(0, 5).map(([k, v]) => `${k}(${v}회)`);
+
+        const rcSessions = typeof buildRcHierarchy === 'function' ? buildRcHierarchy().allSessions.length : 0;
+        const lcSessions = typeof buildLcHierarchy === 'function' ? buildLcHierarchy().allSessions.length : 0;
+
+        return [
+          `[토익 마스터 학습 로그 — 다음 Day 팩 생성 요청]`,
+          `- 작성일: ${today} | 시험일: ${state.examDate} | 목표 점수: ${state.targetScore}점`,
+          `- 현재 추정 점수: 총 ${est.total || 0}점 (LC ${est.lc || 0} / RC ${est.rc || 0})`,
+          `- 누적 완료 세션: RC ${rcSessions}일차 / LC ${lcSessions}일차`,
+          `- 단어 현황: 전체 ${allVocab.length}개 중 암기 완료 ${state.masteredVocabIds.length}개`,
+          `- 취약/복습 필요 단어: ${weakWords.length ? weakWords.join(', ') : '없음'}`,
+          `- RC Part 5: ${p5Solved}문항 풀이 (정답 ${p5Correct}개, 평균 ${avgP5Sec}초)`,
+          `- RC 취약 유형 Top 5: ${topWeakTags.length ? topWeakTags.join(', ') : '없음'}`,
+          `- RC 최근 오답 포인트: ${missedP5Samples.length ? missedP5Samples.join(' / ') : '없음'}`,
+          `- LC 현황: ${lcSolved}문항 풀이 (정답 ${lcCorrect}개)`,
+          `- LC 취약 유형 Top 5: ${topWeakLc.length ? topWeakLc.join(', ') : '없음'}`,
+          `- 이미 학습한 단어(중복 제외용, ${knownWords.length}개): ${knownWords.slice(0, 120).join(', ')}`,
+          ``,
+          `위 학습 로그를 반영해 다음 Day 맞춤형 팩(TSL 1.2 단어 10개 + RC Part 5 10문항·Part 7 2지문 + LC 10문항, 토요일이면 모의고사) JSON을 만들어 줘.`
+        ].join('\n');
+      }
+
+      const copyLogBtn = document.getElementById('btn-copy-study-log');
+      if (copyLogBtn) {
+        copyLogBtn.addEventListener('click', async () => {
+          const report = buildNextDayStudyLogReport();
+          try {
+            if (navigator.clipboard && navigator.clipboard.writeText) {
+              await navigator.clipboard.writeText(report);
+              showToast('오늘 학습 로그를 복사했습니다! 채팅에 붙여넣어 다음 Day 팩을 받으세요.');
+              return;
+            }
+          } catch (e) {
+            // Fallback below
+          }
+          const ta = document.getElementById('dp-json-input');
+          if (ta) {
+            ta.value = report;
+            openModal('modal-daily-pack');
+            ta.focus();
+            ta.select();
+          }
+          showToast('학습 로그를 입력창에 표시했습니다. 전체 선택 후 복사해 주세요.');
+        });
+      }
+
       document.getElementById('btn-open-daily-pack').addEventListener('click', () => {
         updateDailyPackModalStats();
         openModal('modal-daily-pack');
         lucide.createIcons();
-      });
-      document.getElementById('btn-dp-load-sample').addEventListener('click', () => {
-        document.getElementById('dp-json-input').value = JSON.stringify(SAMPLE_DAILY_PACK, null, 2);
-        showToast('Day 1 샘플 팩을 입력창에 채웠습니다. 적용하기를 눌러보세요!');
       });
       document.getElementById('btn-dp-upload').addEventListener('click', () => {
         document.getElementById('dp-file-input').click();
@@ -3645,9 +4485,6 @@ Visit www.greenleafmarket.example to update your delivery preferences.`,
         reader.readAsText(file);
       });
 
-      document.getElementById('btn-copy-ai-report').addEventListener('click', () => {
-        copyTextSafe(buildAiFeedbackReport());
-      });
 
       document.getElementById('btn-open-cloud-sync').addEventListener('click', () => {
         document.getElementById('gh-repo-input').value = (state.githubSync && state.githubSync.repo) || '';

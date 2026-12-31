@@ -1,21 +1,73 @@
-# TOEIC Master PRO LAB — 학습 데이터 영구 저장 & 맞춤형 자동 업데이트 키트
+# TOEIC Master Studio (수동 로그 기반 맞춤형 토익 학습 앱)
 
-구글 사이트(Google Sites)나 임베드 환경에서 학습 기록이 날아가는 문제를 해결하고, **매일 쌓이는 내 학습 데이터(`study_progress.json`)를 분석해 다음 날 맞춤형 데일리 팩(`daily_pack.json`)을 자동 생성**하는 완전 자동화 키트입니다.
+> **목표**: 2027년 1월 16일 토익 시험 800점 달성  
+> **운영 방식**: GitHub Pages 무료 호스팅 + **수동 학습 로그 기반 데일리 팩 업데이트 (API 비용 0원)** + GitHub 클라우드 기기 동기화
 
-## 작동 구조 (Adaptive Loop)
+---
 
-1. **오늘 공부 끝 → 앱에서 `GitHub 동기화 → GitHub에 지금 저장` 클릭**
-   - 내 모든 학습 기록(연속 스트릭, SRS 기억도, 취약 Part 5 유형, 풀이 속도, 오답 노트)이 저장소의 `study_progress.json`에 영구 저장됩니다.
-   - 다른 기기나 브라우저에서 열어도 `GitHub에서 불러오기` 한 번이면 100% 복원됩니다.
-2. **다음 날 오전 6시(KST) → GitHub Actions 자동 실행**
-   - `scripts/generate_daily_pack.py`가 `study_progress.json`을 읽고 취약 문법·단어·속도를 분석해 Gemini API로 **나만의 맞춤형 새 문제**를 `daily_pack.json`에 추가합니다.
-3. **다음 날 앱 접속 → 자동으로 오늘의 새 문제 로드!**
+## 1. 프로그램 특징 및 출제 근거
 
-## 4단계 설정 방법
+외부 상용 문제집·기출문제를 무단 크롤링하지 않고, **공개 학술 코퍼스(TSL 1.2)**와 **ETS 공식 출제 블루프린트**를 결합해 체계적으로 학습하도록 설계되었습니다.
 
-1. **GitHub 저장소 생성 및 파일 업로드**: Public 저장소(예: `my-toeic-studio`)를 만들고 이 폴더의 모든 파일(`index.html`, `daily_pack.json`, `study_progress.json`, `scripts/`, `.github/`)을 올립니다.
-2. **무료 Gemini API 키 등록**: [Google AI Studio](https://aistudio.google.com/apikey)에서 키를 발급받아 저장소의 **Settings → Secrets and variables → Actions**에 `GEMINI_API_KEY`로 등록합니다.
-3. **GitHub Pages 켜기**: **Settings → Pages**에서 Branch를 `main` / `/ (root)`로 설정하고 저장합니다. 이제 구글 사이트 대신 `https://<본인ID>.github.io/<저장소명>/` 주소로 바로 접속하면 브라우저 초기화 없이 안정적으로 공부할 수 있습니다.
-4. **앱에서 GitHub 클라우드 동기화 연결 (선택 — 기기 간 영구 동기화 & 맞춤형 출제)**:
-   - GitHub 우측 상단 프로필 → **Settings → Developer settings → Personal access tokens → Fine-grained tokens**에서 이 저장소 1개에만 `Contents: Read and write` 권한을 준 토큰을 발급받습니다.
-   - 앱 대시보드의 **GitHub 동기화** 버튼에 `본인ID/저장소명`과 토큰을 입력하면 클릭 한 번으로 저장/복원이 됩니다.
+### ① 단어 (Vocabulary — TSL 1.2 공식 코퍼스)
+- **출처**: 응용언어학자 Charles Browne & Brent Culligan이 150만 단어 규모의 토익 코퍼스를 분석해 공개한 **TSL 1.2 (TOEIC Service List, 1,250단어 · CC BY-SA 4.0)**
+- **추출 기준 (평일 월~금 매일 10단어 = 주 50단어)**:
+  - **핵심 빈출 5개**: TSL 1.2 공식 빈도 순위 상위(#1~)부터 미학습 단어 추출
+  - **800+ 심화 5개**: 800점대 체감 난이도 구간(TSL 순위 #401~#1250)에서 미학습 단어 추출
+  - **중복 처리 규칙**: 두 구간에서 중복 단어가 발생하면 **빈도 순위를 우선 유지**하고, 중복 자리는 다음 미학습 빈도 순위 단어로 자동 대체해 항상 중복 없는 10단어를 구성합니다.
+- **주말 운영**: 토·일은 새 단어를 추가하지 않고 **주말 50단어 집중 복습 모드**로 전환합니다.
+- **앱 기능**: 에빙하우스 망각곡선 기반 4단계 SRS 기억도 체크, 미국/영국/호주 발음 듣기, 스피드 퀴즈, 카드별 `TSL 1.2 #순위 · 핵심 빈출/800+ 심화` 배지, 원클릭 `주말 50단어 복습` 필터.
+
+### ② RC (Reading Comprehension — ETS RC 블루프린트 + TSL 1.2 연계)
+- **출제 근거**: ETS 공식 Part 5(품사·시제/수일치·태·준동사·접속사/전치사·관계사·비즈니스 어휘) 및 Part 7(이메일·공지·기사·메신저) 영역별 출제 비율을 고정 슬롯으로 적용하고, 그날의 **TSL 1.2 단어**를 어휘 문항과 지문에 연계합니다.
+- **요일별 구성**:
+  - **평일 (월~금)**: Part 5 **10문항** + Part 7 **2지문**(지문당 3문항)
+  - **토요일 (실전 모의고사)**: Part 5 **15문항** + Part 7 **3지문**(총 24문항) + **25분 실전 카운트다운 타이머**
+  - **일요일 (복습 전용일)**: 새 문제 추가 없이 한 주 오답 복습
+- **계층형 아카이브 탭**: 문제가 한 줄로 섞이지 않고 **`Month → Week → Day 1~5 / 🏆 토요 모의고사`**로 자동 분화됩니다. (Week 4개마다 상위 Month 탭 자동 생성)
+- **앱 기능**: Part 5 20초 컷 페이스 타이머, 문장 구조 X-Ray 분석(`주어·동사·단서·정답` 하이라이트), Part 7 한글 해석 토글, 보기 무작위 셔플.
+
+### ③ LC (Listening Comprehension — ETS LC 블루프린트 + TSL 1.2 연계)
+- **출제 근거**: ETS 공식 Part 2(Who·When·Where·Why/How·일반/부정·선택·평서문·고득점 우회 응답), Part 3(비즈니스 대화), Part 4(사내 공지·음성메시지) 블루프린트 슬롯을 적용하고 TSL 1.2 단어를 스크립트에 연계합니다.
+- **요일별 구성**:
+  - **평일 (월~금)**: **10문항** (Part 2 8문항 + Part 3 1문항 + Part 4 1문항)
+  - **토요일 (실전 모의고사)**: **15문항** (Part 2 10문항 + Part 3 3문항 + Part 4 2문항) + **15분 실전 카운트다운 타이머**
+  - **일요일 (복습 전용일)**: 새 문제 추가 없이 섀도잉·오답 복습
+- **계층형 아카이브 탭**: RC와 동일하게 **`Month → Week → Day 1~5 / 🏆 토요 모의고사`**로 분리됩니다.
+- **앱 기능**: Part 2 질문 + (A)(B)(C) 보기 전체 자동 낭독, Part 3·4 긴 음원 끊김 방지(문장 분할 순차 재생), Web Audio API 고사장 소음 시뮬레이터(에어컨·종이/기침 잡음), 섀도잉·받아쓰기 정확도 체크.
+
+---
+
+## 2. 매일 사용하는 방법 (수동 로그 기반 4단계 루틴)
+
+유료 API 키나 GitHub Actions 자동 스케줄 없이 **비용 0원**으로 내 진도에 맞춰 매일 다음 Day 문제를 업데이트합니다.
+
+1. **오늘의 Day 학습 완료**
+   - 오전: **단어(SRS)** + **LC(듣기·섀도잉)**
+   - 저녁: **단어 재복습** + **RC(Part 5 20초 컷·X-Ray 분석 + Part 7)** + **오답노트**
+2. **학습 로그 1클릭 복사**
+   - 앱 상단 헤더의 **`학습 로그 복사`** 버튼을 누릅니다.
+   - 오늘 완료한 Day, 취약 문법 태그, Part 5 평균 속도, 헷갈린 단어, 이미 학습한 단어 목록이 자동으로 복사됩니다.
+3. **다음 Day 팩 생성 요청**
+   - 복사한 학습 로그를 AI 채팅(Gemini)에 그대로 붙여넣고 **"다음 Day 팩 JSON 만들어줘"**라고 요청합니다.
+4. **앱에 1클릭 반영 & 기기 동기화**
+   - 앱 상단의 **`데일리 팩`** 버튼 클릭 → 받은 JSON 붙여넣기 → **적용** (즉시 새로운 `Day N` 탭 생성).
+   - 대시보드의 **GitHub 동기화 → `GitHub에 지금 저장`**을 누르면 PC와 모바일 어디서나 동일한 학습 기록과 새 Day 문제를 이어서 볼 수 있습니다.
+
+---
+
+## 3. GitHub 저장소 설정 및 자동 과금 방지 안내
+
+- **GitHub Pages 호스팅**: 저장소 `Settings → Pages`에서 `main` 브랜치 루트(`/`)를 선택하면 `https://<아이디>.github.io/<저장소명>/` 주소로 바로 접속할 수 있습니다.
+- **기존 자동 워크플로우 비활성화 (필수)**: 예전에 `.github/workflows/daily_toeic_update.yml`을 올려두셨다면, 불필요한 API 호출을 막기 위해 해당 파일을 **삭제**하거나 저장소 `Actions` 탭에서 **`Disable workflow`**를 눌러 꺼두세요.
+- **파일 구성**:
+  - `index.html`: 토익 마스터 스튜디오 웹앱 (단일 파일)
+  - `daily_pack.json`: 기본 데일리 팩 데이터
+  - `study_progress.json`: GitHub 클라우드 동기화용 학습 기록 저장 파일
+  - `README.md`: 프로젝트 안내 및 사용법
+
+---
+
+## 4. 출처 및 라이선스
+- **TOEIC Service List (TSL) 1.2**: Browne, C., & Culligan, B. (2016). Retrieved from [newgeneralservicelist.com](https://www.newgeneralservicelist.com/toeic-service-list). Licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+- 본 앱의 RC·LC 문항은 ETS 공식 출제 유형 구조를 참고해 학습용으로 새롭게 창작된 연습 문항이며, ETS 공식 기출문제가 아닙니다.
