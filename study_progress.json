@@ -1,15 +1,371 @@
 {
   "version": 2,
-  "exportedAt": "2026-12-28T00:00:00Z",
+  "exportedAt": "2026-12-31T12:55:03.100Z",
   "analytics": {
     "targetScore": 800,
-    "estTotal": null,
-    "estLC": null,
-    "estRC": null,
-    "avgP5Sec": null,
-    "streakDays": 0,
+    "estTotal": 935,
+    "estLC": 440,
+    "estRC": 495,
+    "avgP5Sec": 20.3,
+    "streakDays": 1,
     "missedPart5Tags": {},
-    "weakVocab": []
+    "weakVocab": [
+      "implement",
+      "reimburse",
+      "mandatory",
+      "accommodate",
+      "eligible",
+      "substantial",
+      "itinerary",
+      "promptly",
+      "comply",
+      "discrepancy",
+      "tentative",
+      "streamline",
+      "allocate",
+      "unanimous",
+      "credentials",
+      "merchandise",
+      "fluctuate",
+      "prerequisite",
+      "complimentary",
+      "collaborate"
+    ]
   },
-  "state": {}
+  "state": {
+    "activeTab": "dashboard",
+    "targetScore": 800,
+    "examDate": "2027-01-16",
+    "customVocab": [],
+    "customPart5": [],
+    "customPart7": [],
+    "customLC": [],
+    "vocabMeta": {
+      "sourceName": "TSL 1.2 (TOEIC Service List, Browne & Culligan, CC BY-SA 4.0)",
+      "mode": "manual_ready",
+      "weeklyTarget": 50
+    },
+    "rcMeta": {
+      "sourceName": "ETS TOEIC RC Blueprint Matrix + TSL 1.2 Corpus Integration",
+      "mode": "manual_ready"
+    },
+    "lcMeta": {
+      "sourceName": "ETS TOEIC LC Blueprint Matrix + TSL 1.2 Corpus Integration",
+      "mode": "manual_ready"
+    },
+    "lastPackDate": "",
+    "lastSavedAt": "",
+    "studyLogs": [
+      {
+        "date": "2026-12-31",
+        "solved": 23,
+        "correct": 22,
+        "vocabMastered": 21,
+        "estScore": 935,
+        "avgP5Sec": 20.3
+      }
+    ],
+    "githubSync": {
+      "repo": "sunc-jeong/toeic-studio",
+      "branch": "main"
+    },
+    "masteredVocabIds": [
+      "v1",
+      "v2",
+      "v4",
+      "v5",
+      "v6",
+      "v7",
+      "v8",
+      "v9",
+      "v10",
+      "v12",
+      "v14",
+      "v15",
+      "v16",
+      "v17",
+      "v18",
+      "v20",
+      "v23",
+      "v24",
+      "v25",
+      "v28",
+      "v29"
+    ],
+    "bookmarkedVocabIds": [],
+    "srsMap": {
+      "v1": {
+        "level": 1,
+        "nextReview": 1798806909639
+      },
+      "v2": {
+        "level": 1,
+        "nextReview": 1798806922150
+      },
+      "v3": {
+        "level": 1,
+        "nextReview": 1798806931373
+      },
+      "v4": {
+        "level": 1,
+        "nextReview": 1798806936815
+      },
+      "v5": {
+        "level": 1,
+        "nextReview": 1798806943047
+      },
+      "v6": {
+        "level": 1,
+        "nextReview": 1798806946699
+      },
+      "v7": {
+        "level": 1,
+        "nextReview": 1798806952952
+      },
+      "v8": {
+        "level": 1,
+        "nextReview": 1798806956274
+      },
+      "v9": {
+        "level": 1,
+        "nextReview": 1798806960057
+      },
+      "v10": {
+        "level": 1,
+        "nextReview": 1798806966248
+      },
+      "v11": {
+        "level": 1,
+        "nextReview": 1798806974507
+      },
+      "v12": {
+        "level": 1,
+        "nextReview": 1798806979555
+      },
+      "v13": {
+        "level": 1,
+        "nextReview": 1798806987065
+      },
+      "v14": {
+        "level": 1,
+        "nextReview": 1798806993915
+      },
+      "v15": {
+        "level": 1,
+        "nextReview": 1798807000836
+      },
+      "v16": {
+        "level": 1,
+        "nextReview": 1798807005879
+      },
+      "v17": {
+        "level": 1,
+        "nextReview": 1798807014596
+      },
+      "v18": {
+        "level": 1,
+        "nextReview": 1798807026758
+      },
+      "v19": {
+        "level": 1,
+        "nextReview": 1798807033285
+      },
+      "v20": {
+        "level": 1,
+        "nextReview": 1798807039389
+      },
+      "v21": {
+        "level": 1,
+        "nextReview": 1798807045734
+      },
+      "v22": {
+        "level": 1,
+        "nextReview": 1798807056383
+      },
+      "v23": {
+        "level": 1,
+        "nextReview": 1798807061648
+      },
+      "v24": {
+        "level": 1,
+        "nextReview": 1798807069744
+      },
+      "v25": {
+        "level": 1,
+        "nextReview": 1798807075454
+      },
+      "v26": {
+        "level": 1,
+        "nextReview": 1798807096081
+      },
+      "v27": {
+        "level": 1,
+        "nextReview": 1798807100882
+      },
+      "v28": {
+        "level": 1,
+        "nextReview": 1798807106571
+      },
+      "v29": {
+        "level": 1,
+        "nextReview": 1798807111574
+      },
+      "v30": {
+        "level": 1,
+        "nextReview": 1798807118254
+      }
+    },
+    "answers": {
+      "p5_1": {
+        "selected": 1,
+        "correct": true,
+        "part": "Part 5",
+        "timeSec": 13.1
+      },
+      "p5_2": {
+        "selected": 1,
+        "correct": true,
+        "part": "Part 5",
+        "timeSec": 18.5
+      },
+      "p5_3": {
+        "selected": 2,
+        "correct": true,
+        "part": "Part 5",
+        "timeSec": 29.8
+      },
+      "p5_4": {
+        "selected": 0,
+        "correct": true,
+        "part": "Part 5",
+        "timeSec": 27.9
+      },
+      "p5_5": {
+        "selected": 2,
+        "correct": true,
+        "part": "Part 5",
+        "timeSec": 17.7
+      },
+      "p5_6": {
+        "selected": 1,
+        "correct": true,
+        "part": "Part 5",
+        "timeSec": 23.4
+      },
+      "p5_7": {
+        "selected": 0,
+        "correct": true,
+        "part": "Part 5",
+        "timeSec": 18.5
+      },
+      "p5_8": {
+        "selected": 0,
+        "correct": true,
+        "part": "Part 5",
+        "timeSec": 16.9
+      },
+      "p5_9": {
+        "selected": 2,
+        "correct": true,
+        "part": "Part 5",
+        "timeSec": 26.7
+      },
+      "p5_10": {
+        "selected": 1,
+        "correct": true,
+        "part": "Part 5",
+        "timeSec": 5.3
+      },
+      "p5_11": {
+        "selected": 1,
+        "correct": true,
+        "part": "Part 5",
+        "timeSec": 13.9
+      },
+      "p5_12": {
+        "selected": 0,
+        "correct": true,
+        "part": "Part 5",
+        "timeSec": 31.8
+      },
+      "p7_1": {
+        "selected": 1,
+        "correct": true,
+        "part": "Part 7"
+      },
+      "p7_2": {
+        "selected": 2,
+        "correct": true,
+        "part": "Part 7"
+      },
+      "p7_3": {
+        "selected": 3,
+        "correct": true,
+        "part": "Part 7"
+      },
+      "p7_4": {
+        "selected": 1,
+        "correct": true,
+        "part": "Part 7"
+      },
+      "p7_5": {
+        "selected": 2,
+        "correct": true,
+        "part": "Part 7"
+      },
+      "lc_1": {
+        "selected": 1,
+        "correct": true,
+        "part": "Part 2"
+      },
+      "lc_2": {
+        "selected": 0,
+        "correct": true,
+        "part": "Part 2"
+      },
+      "lc_3": {
+        "selected": 0,
+        "correct": false,
+        "part": "Part 2"
+      },
+      "lc_4": {
+        "selected": 0,
+        "correct": true,
+        "part": "Part 2"
+      },
+      "lc_5": {
+        "selected": 2,
+        "correct": true,
+        "part": "Part 3"
+      },
+      "lc_6": {
+        "selected": 1,
+        "correct": true,
+        "part": "Part 3"
+      }
+    },
+    "bookmarkedQuestionIds": [],
+    "routine": [
+      {
+        "id": "r1",
+        "text": "SRS 복습 단어 10개 기억도 체크하기",
+        "done": false
+      },
+      {
+        "id": "r2",
+        "text": "RC Part 5 20초 컷 도전 & X-Ray 분석하기",
+        "done": false
+      },
+      {
+        "id": "r3",
+        "text": "LC 고사장 소음 켜고 섀도잉 2문장 연습하기",
+        "done": false
+      },
+      {
+        "id": "r4",
+        "text": "오답 노트 확인하고 취약 유형 복습하기",
+        "done": false
+      }
+    ]
+  }
 }
