@@ -1,6 +1,61 @@
 {
-  "date": "2026-12-28",
+  "date": "2026-12-31",
   "vocab": [
+    {
+      "id": "v_2026-12-31_4_975",
+      "word": "consensus",
+      "phonetic": "/kənˈsensəs/",
+      "pos": "명사",
+      "level": "800",
+      "meaning": "의견 일치, 합의",
+      "synonyms": "['agreement', 'harmony', 'unanimity']",
+      "example": "After hours of negotiation, the board members finally reached a consensus on the merger.",
+      "exampleKo": "수 시간의 협상 끝에 이사회 구성원들은 마침내 합병에 대한 합의에 도달했다."
+    },
+    {
+      "id": "v_2026-12-31_3_826",
+      "word": "stringent",
+      "phonetic": "/ˈstrɪndʒənt/",
+      "pos": "형용사",
+      "level": "900",
+      "meaning": "(규정·기준 등이) 엄격한, 엄중한",
+      "synonyms": "['strict', 'rigorous', 'demanding']",
+      "example": "All pharmaceutical manufacturers must adhere to stringent safety standards set by the government.",
+      "exampleKo": "모든 제약 제조업체는 정부가 정한 엄격한 안전 기준을 준수해야 한다."
+    },
+    {
+      "id": "v_2026-12-31_2_624",
+      "word": "expedite",
+      "phonetic": "/ˈekspədaɪt/",
+      "pos": "동사",
+      "level": "800",
+      "meaning": "(일·절차 등을) 신속히 처리하다, 앞당기다",
+      "synonyms": "['accelerate', 'speed up', 'facilitate']",
+      "example": "To meet the holiday demand, the warehouse manager decided to expedite all regional shipments.",
+      "exampleKo": "연휴 수요를 맞추기 위해 창고 관리자는 모든 지역 배송을 신속히 처리하기로 결정했다."
+    },
+    {
+      "id": "v_2026-12-31_1_307",
+      "word": "discrepancy",
+      "phonetic": "/dɪˈskrepənsi/",
+      "pos": "명사",
+      "level": "800",
+      "meaning": "(서류·수치 등의) 불일치, 차이",
+      "synonyms": "['inconsistency', 'difference', 'mismatch']",
+      "example": "The accounting team noticed a minor discrepancy between the invoice and the purchase order.",
+      "exampleKo": "회계팀은 송장과 구매 주문서 사이에 사소한 불일치가 있음을 발견했다."
+    },
+    {
+      "id": "v_2026-12-31_0_116",
+      "word": "stipulate",
+      "phonetic": "/ˈstɪpjuleɪt/",
+      "pos": "동사",
+      "level": "800",
+      "meaning": "(계약·법률 등에) 규정하다, 명시하다",
+      "synonyms": "['specify', 'mandate', 'require']",
+      "example": "The revised employment contract stipulates that all employees must complete annual compliance training.",
+      "exampleKo": "개정된 고용 계약서는 모든 직원이 연간 준법 교육을 이수해야 한다고 명시하고 있다."
+    },
     {
       "id": "dp_init_v1",
       "word": "consolidate",
@@ -91,6 +146,57 @@
       "grammarPoint": "증가/감소 동사 수식 부사 considerably (상당히)",
       "translation": "콜센터가 24시간 실시간 채팅 지원을 도입한 후 고객 만족도 점수가 상당히 상승했다.",
       "explanation": "동사 rose(상승했다)와 가장 자연스럽게 어울려 큰 폭의 증가를 나타내는 부사 considerably가 정답입니다."
+    },
+    {
+      "id": "p5_2026-12-31_0_332",
+      "part": "Part 5",
+      "tag": "분사 수식 (Grammar)",
+      "question": "The marketing director reviewed the promotional materials _______ by the external agency before the product launch.",
+      "xrayHtml": "<span class=\"xray-s\">The marketing director</span> <span class=\"xray-v\">reviewed</span> <span class=\"xray-clue\">the promotional materials</span> <span class=\"xray-ans\">designed</span> by the external agency before the product launch.",
+      "options": [
+        "designing",
+        "designed",
+        "to design",
+        "design"
+      ],
+      "answer": 1,
+      "grammarPoint": "핵심 출제 포인트",
+      "translation": "",
+      "explanation": "목적어인 'the promotional materials(홍보 자료)'는 외부 대행사에 의해 '디자인되는' 대상이므로 수동의 의미를 갖는 과거분사(designed)가 뒤에서 수식해야 합니다. (A) designing은 능동 의미라 오답이며, (C) to design은 목적이나 미래의 뉘앙스로 문맥상 어색하고, (D) design은 동사원형이므로 자리에 들어갈 수 없습니다."
+    },
+    {
+      "id": "p5_2026-12-31_1_383",
+      "part": "Part 5",
+      "tag": "전치사 vs 접속사 / 접속사 (조건)",
+      "question": "_______ the shipment arrives before noon, the logistics team will be able to distribute the goods today.",
+      "xrayHtml": "<span class=\"xray-ans\">Provided that</span> <span class=\"xray-s\">the shipment</span> <span class=\"xray-v\">arrives</span> <span class=\"xray-clue\">before noon</span>, the logistics team will be able to distribute the goods today.",
+      "options": [
+        "Prior to",
+        "In case of",
+        "Provided that",
+        "Regardless of"
+      ],
+      "answer": 2,
+      "grammarPoint": "핵심 출제 포인트",
+      "translation": "",
+      "explanation": "빈칸 뒤에 'the shipment arrives(주어 + 동사)'라는 완전한 절이 왔으므로 접속사가 필요합니다. 따라서 조건을 나타내는 접속사 (A) Provided that(~라는 조건으로, 만약 ~라면)이 정답입니다. (B) In case of(~의 경우에), (C) Regardless of(~와 상관없이), (D) Prior to(~이전에)는 모두 전치사이므로 뒤에 명사(구)가 와야 합니다."
+    },
+    {
+      "id": "p5_2026-12-31_2_992",
+      "part": "Part 5",
+      "tag": "어휘 (명사)",
+      "question": "All employees are required to sign a confidentiality agreement to ensure full _______ with company data policies.",
+      "xrayHtml": "<span class=\"xray-s\">All employees</span> <span class=\"xray-v\">are required</span> to sign a confidentiality agreement to ensure <span class=\"xray-clue\">full</span> <span class=\"xray-ans\">compliance</span> <span class=\"xray-clue\">with</span> company data policies.",
+      "options": [
+        "duration",
+        "substitute",
+        "proximity",
+        "compliance"
+      ],
+      "answer": 3,
+      "grammarPoint": "핵심 출제 포인트",
+      "translation": "",
+      "explanation": "회사의 데이터 정책을 완전히 '준수'하도록 보장하기 위해 기밀유지 계약서에 서명해야 한다는 문맥입니다. 전치사 with와 자주 어울려 '~의 준수'를 뜻하는 명사 (A) compliance가 정답입니다. (B) proximity(근접성), (C) duration(지속 기간), (D) substitute(대체물)는 문맥상 어색합니다."
     }
   ],
   "lc": [
@@ -110,6 +216,40 @@
       ],
       "answer": 0,
       "explanation": "보도자료 검토 여부를 묻는 현재완료 의문문에 대해 현재 진행 상태(지금 읽고 있다)로 답한 (A)가 정답입니다."
+    },
+    {
+      "id": "lc_2026-12-31_0_286",
+      "part": "Part 2",
+      "partLabel": "Part 2 · Wh-Question",
+      "prompt": "질문을 듣고 가장 자연스러운 응답을 고르세요.",
+      "keySentence": "Where did you put the quarterly sales report?",
+      "audioText": "Where did you put the quarterly sales report? ... A, I left it on your desk this morning. ... B, Yes, the sales figures increased. ... C, The quarter ends next Friday.",
+      "scriptEn": "Q: Where did you put the quarterly sales report?\n(A) I left it on your desk this morning.\n(B) Yes, the sales figures increased.\n(C) The quarter ends next Friday.",
+      "scriptKo": "질문: 분기별 매출 보고서를 어디에 두셨나요?\n(A) 오늘 아침에 당신 책상 위에 두었어요.\n(B) 네, 매출 수치가 증가했습니다.\n(C) 분기는 다음 주 금요일에 끝납니다.",
+      "options": [
+        "(A)",
+        "(B)",
+        "(C)"
+      ],
+      "answer": 0,
+      "explanation": "장소를 묻는 의문문(Where)이므로 구체적인 장소('on your desk')를 제시한 (B)가 정답입니다. (A)는 의문사 의문문에 Yes로 답하는 전형적인 오답이며, (C)는 질문의 'quarterly'와 유사한 단어 'quarter'를 반복한 함정입니다."
+    },
+    {
+      "id": "lc_2026-12-31_1_425",
+      "part": "Part 2",
+      "partLabel": "Part 2 · Indirect Response",
+      "prompt": "질문을 듣고 가장 자연스러운 응답을 고르세요.",
+      "keySentence": "Has the catering company confirmed the menu for Thursday's banquet?",
+      "audioText": "Has the catering company confirmed the menu for Thursday's banquet? ... A, A vegetarian option is available. ... B, No, I didn't attend the banquet. ... C, You'll have to ask Ms. Gomez about that.",
+      "scriptEn": "Q: Has the catering company confirmed the menu for Thursday's banquet?\n(A) A vegetarian option is available.\n(B) No, I didn't attend the banquet.\n(C) You'll have to ask Ms. Gomez about that.",
+      "scriptKo": "질문: 출장 뷔페 업체가 목요일 연회 메뉴를 확정했나요?\n(A) 채식주의자용 옵션이 있습니다.\n(B) 아니요, 저는 연회에 참석하지 않았어요.\n(C) 그것에 대해서는 고메즈 씨에게 물어보셔야 할 거예요.",
+      "options": [
+        "(A)",
+        "(B)",
+        "(C)"
+      ],
+      "answer": 2,
+      "explanation": "메뉴 확정 여부를 묻는 질문에 대해 자신이 알지 못하므로 담당자에게 물어보라고 답하는 전형적인 우회 응답 (A)가 정답입니다. (B)는 'menu'에서 연상되는 단어를 사용한 오답이고, (C)는 'banquet'을 반복한 오답입니다."
     }
   ]
 }
