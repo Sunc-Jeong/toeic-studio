@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "exportedAt": "2027-01-01T12:10:09.915Z",
+  "exportedAt": "2027-01-01T12:13:50.729Z",
   "analytics": {
     "targetScore": 800,
     "estTotal": 835,
@@ -33,6 +33,166 @@
     "targetScore": 800,
     "examDate": "2027-01-16",
     "customVocab": [
+      {
+        "id": "tsl_955_2027-01-02_9",
+        "word": "remuneration",
+        "phonetic": "/rɪˌmjuːnəˈreɪʃən/",
+        "pos": "명사",
+        "level": "900",
+        "meaning": "보수, 급여, 보상",
+        "synonyms": "compensation, salary, payment",
+        "example": "Executive remuneration packages are reviewed annually by an independent board committee.",
+        "exampleKo": "임원 보수 패키지는 독립적인 이사회 위원회에 의해 매년 검토된다.",
+        "source": "TSL 1.2",
+        "tslRank": 955,
+        "track": "800+ 심화",
+        "addedDate": "2027-01-02",
+        "weekId": "2027-W01"
+      },
+      {
+        "id": "tsl_792_2027-01-02_8",
+        "word": "liability",
+        "phonetic": "/ˌlaɪəˈbɪləti/",
+        "pos": "명사",
+        "level": "900",
+        "meaning": "법적 책임, 부채",
+        "synonyms": "responsibility, obligation, debt",
+        "example": "The insurance policy protects the construction firm against third-party liability claims.",
+        "exampleKo": "그 보험 증권은 제3자 배상 책임 청구로부터 건설 회사를 보호한다.",
+        "source": "TSL 1.2",
+        "tslRank": 792,
+        "track": "800+ 심화",
+        "addedDate": "2027-01-02",
+        "weekId": "2027-W01"
+      },
+      {
+        "id": "tsl_689_2027-01-02_7",
+        "word": "contingency",
+        "phonetic": "/kənˈtɪndʒənsi/",
+        "pos": "명사",
+        "level": "900",
+        "meaning": "비상 사태, 우발 사건",
+        "synonyms": "emergency, backup, unforeseen event",
+        "example": "The project manager drafted a contingency plan in case the main server goes offline.",
+        "exampleKo": "프로젝트 관리자는 메인 서버가 오프라인이 될 경우를 대비해 비상 계획을 작성했다.",
+        "source": "TSL 1.2",
+        "tslRank": 689,
+        "track": "800+ 심화",
+        "addedDate": "2027-01-02",
+        "weekId": "2027-W01"
+      },
+      {
+        "id": "tsl_574_2027-01-02_6",
+        "word": "amendment",
+        "phonetic": "/əˈmendmənt/",
+        "pos": "명사",
+        "level": "900",
+        "meaning": "수정, 개정",
+        "synonyms": "revision, modification, alteration",
+        "example": "Both parties signed a written amendment to extend the commercial lease by two years.",
+        "exampleKo": "양측은 상업용 임대 계약을 2년 연장하는 서면 수정안에 서명했다.",
+        "source": "TSL 1.2",
+        "tslRank": 574,
+        "track": "800+ 심화",
+        "addedDate": "2027-01-02",
+        "weekId": "2027-W01"
+      },
+      {
+        "id": "tsl_498_2027-01-02_5",
+        "word": "merger",
+        "phonetic": "/ˈmɜːrdʒər/",
+        "pos": "명사",
+        "level": "900",
+        "meaning": "합병, 통합",
+        "synonyms": "consolidation, amalgamation, union",
+        "example": "The proposed merger between the two regional airlines still requires regulatory approval.",
+        "exampleKo": "두 지역 항공사 간의 제안된 합병은 여전히 규제 당국의 승인을 필요로 한다.",
+        "source": "TSL 1.2",
+        "tslRank": 498,
+        "track": "800+ 심화",
+        "addedDate": "2027-01-02",
+        "weekId": "2027-W01"
+      },
+      {
+        "id": "tsl_132_2027-01-02_4",
+        "word": "subsidiary",
+        "phonetic": "/səbˈsɪdieri/",
+        "pos": "명사",
+        "level": "800",
+        "meaning": "자회사, 계열사",
+        "synonyms": "affiliate, branch, division",
+        "example": "The Japanese electronics giant plans to open a new European subsidiary in Frankfurt.",
+        "exampleKo": "그 일본 전자 대기업은 프랑크푸르트에 새로운 유럽 자회사를 설립할 계획이다.",
+        "source": "TSL 1.2",
+        "tslRank": 132,
+        "track": "핵심 빈출",
+        "addedDate": "2027-01-02",
+        "weekId": "2027-W01"
+      },
+      {
+        "id": "tsl_91_2027-01-02_3",
+        "word": "quarterly",
+        "phonetic": "/ˈkwɔːrtərli/",
+        "pos": "형용사",
+        "level": "800",
+        "meaning": "분기별의, 연 4회의",
+        "synonyms": "every three months, trimonthly",
+        "example": "Shareholders received the quarterly earnings report ahead of the scheduled board meeting.",
+        "exampleKo": "주주들은 예정된 이사회 회의에 앞서 분기별 실적 보고서를 받았다.",
+        "source": "TSL 1.2",
+        "tslRank": 91,
+        "track": "핵심 빈출",
+        "addedDate": "2027-01-02",
+        "weekId": "2027-W01"
+      },
+      {
+        "id": "tsl_58_2027-01-02_2",
+        "word": "negotiate",
+        "phonetic": "/nɪˈɡoʊʃieɪt/",
+        "pos": "동사",
+        "level": "800",
+        "meaning": "협상하다, 교섭하다",
+        "synonyms": "bargain, confer, discuss terms",
+        "example": "Our legal team will negotiate more favorable shipping terms with the overseas supplier.",
+        "exampleKo": "우리 법무팀은 해외 공급업체와 더 유리한 배송 조건을 협상할 예정이다.",
+        "source": "TSL 1.2",
+        "tslRank": 58,
+        "track": "핵심 빈출",
+        "addedDate": "2027-01-02",
+        "weekId": "2027-W01"
+      },
+      {
+        "id": "tsl_34_2027-01-02_1",
+        "word": "inventory",
+        "phonetic": "/ˈɪnvəntɔːri/",
+        "pos": "명사",
+        "level": "800",
+        "meaning": "재고, 물품 목록",
+        "synonyms": "stock, supply, merchandise list",
+        "example": "The warehouse staff conducts a complete inventory check at the end of every month.",
+        "exampleKo": "창고 직원들은 매월 말 전체 재고 점검을 실시한다.",
+        "source": "TSL 1.2",
+        "tslRank": 34,
+        "track": "핵심 빈출",
+        "addedDate": "2027-01-02",
+        "weekId": "2027-W01"
+      },
+      {
+        "id": "tsl_19_2027-01-02_0",
+        "word": "budget",
+        "phonetic": "/ˈbʌdʒɪt/",
+        "pos": "명사",
+        "level": "800",
+        "meaning": "예산",
+        "synonyms": "allocation, financial plan, funds",
+        "example": "Each department must submit its proposed annual budget to the finance director by Friday.",
+        "exampleKo": "각 부서는 금요일까지 제안된 연간 예산을 재무 이사에게 제출해야 한다.",
+        "source": "TSL 1.2",
+        "tslRank": 19,
+        "track": "핵심 빈출",
+        "addedDate": "2027-01-02",
+        "weekId": "2027-W01"
+      },
       {
         "id": "tsl_920_2027-01-01_9",
         "word": "disbursement",
@@ -404,6 +564,321 @@
         "grammarPoint": "동사 reviewed를 수식하는 긍정적 의미의 부사 thoroughly(철저하게)",
         "translation": "회계 담당 직원은 최종 지급을 승인하기 전에 모든 영수증을 철저하게 검토했다.",
         "explanation": "최종 지급(final disbursement)을 승인하기 전 영수증을 '철저하게' 검토했다는 문맥이므로 thoroughly가 정답입니다. hardly/barely는 부정어(거의 ~않다), nearly는 '거의'라는 뜻입니다."
+      },
+      {
+        "id": "p5_2027-01-02_0",
+        "part": "Part 5",
+        "tag": "품사(명/형/부)",
+        "blueprintCode": "ETS-P5-POS-1",
+        "blueprint": "ETS Part 5 모의고사 · 품사(명/형/부) [취약 유형 강화]",
+        "sessionDate": "2027-01-02",
+        "sessionType": "mock",
+        "question": "The committee commended Mr. Cho for his _______ planning of the corporate merger.",
+        "xrayHtml": "<span class=\"xray-s\">The committee</span> <span class=\"xray-v\">commended</span> Mr. Cho for <span class=\"xray-clue\">his</span> <span class=\"xray-ans\">meticulous</span> <span class=\"xray-clue\">planning</span> of the corporate merger.",
+        "options": [
+          "meticulous",
+          "meticulously",
+          "meticulousness",
+          "meticle"
+        ],
+        "answer": 0,
+        "grammarPoint": "소유격(his)과 명사/동명사(planning) 사이에서 명사를 수식하는 형용사 자리",
+        "translation": "위원회는 기업 합병을 꼼꼼하게 계획한 조 씨를 칭찬했다.",
+        "explanation": "소유격 his와 명사 역할을 하는 planning 사이에는 명사를 수식하는 형용사 meticulous가 와야 합니다. 부사 meticulously는 명사를 수식할 수 없습니다."
+      },
+      {
+        "id": "p5_2027-01-02_1",
+        "part": "Part 5",
+        "tag": "품사(분사/보어)",
+        "blueprintCode": "ETS-P5-POS-2",
+        "blueprint": "ETS Part 5 모의고사 · 품사(분사/보어)",
+        "sessionDate": "2027-01-02",
+        "sessionType": "mock",
+        "question": "All _______ amendments to the employee handbook will take effect on February 1.",
+        "xrayHtml": "<span class=\"xray-s\">All <span class=\"xray-ans\">approved</span> <span class=\"xray-clue\">amendments</span></span> to the employee handbook <span class=\"xray-v\">will take effect</span> on February 1.",
+        "options": [
+          "approving",
+          "approve",
+          "approved",
+          "approval"
+        ],
+        "answer": 2,
+        "grammarPoint": "명사(amendments)를 수동 의미로 수식하는 과거분사(p.p.)",
+        "translation": "직원 안내서에 대한 모든 승인된 개정 사항은 2월 1일에 발효된다.",
+        "explanation": "개정 사항(amendments)은 '승인되는' 수동의 대상이므로 명사 앞에서 수식하는 과거분사 approved가 정답입니다."
+      },
+      {
+        "id": "p5_2027-01-02_2",
+        "part": "Part 5",
+        "tag": "동사 시제·수일치",
+        "blueprintCode": "ETS-P5-VERB-1",
+        "blueprint": "ETS Part 5 모의고사 · 동사 시제·수일치",
+        "sessionDate": "2027-01-02",
+        "sessionType": "mock",
+        "question": "The number of overseas subsidiaries operated by Vertex Group _______ tripled since 2022.",
+        "xrayHtml": "<span class=\"xray-s\"><span class=\"xray-clue\">The number of</span> overseas subsidiaries</span> operated by Vertex Group <span class=\"xray-v\"><span class=\"xray-ans\">has</span> tripled</span> <span class=\"xray-clue\">since 2022</span>.",
+        "options": [
+          "have",
+          "has",
+          "are",
+          "were"
+        ],
+        "answer": 1,
+        "grammarPoint": "The number of + 복수명사 + 단수동사 & since와 결합하는 현재완료",
+        "translation": "버텍스 그룹이 운영하는 해외 자회사의 수는 2022년 이후 세 배로 증가했다.",
+        "explanation": "'The number of + 복수명사'는 '~의 수'라는 뜻으로 단수 취급하며, 뒤에 since 2022와 과거분사 tripled가 있으므로 단수 현재완료 조동사 has가 정답입니다."
+      },
+      {
+        "id": "p5_2027-01-02_3",
+        "part": "Part 5",
+        "tag": "능동/수동태",
+        "blueprintCode": "ETS-P5-VOICE-1",
+        "blueprint": "ETS Part 5 모의고사 · 능동/수동태",
+        "sessionDate": "2027-01-02",
+        "sessionType": "mock",
+        "question": "The quarterly budget proposal _______ by the executive board before funds can be released.",
+        "xrayHtml": "<span class=\"xray-s\">The quarterly budget proposal</span> <span class=\"xray-v\"><span class=\"xray-ans\">must be reviewed</span></span> <span class=\"xray-clue\">by the executive board</span> before funds can be released.",
+        "options": [
+          "must review",
+          "has reviewed",
+          "is reviewing",
+          "must be reviewed"
+        ],
+        "answer": 3,
+        "grammarPoint": "행위자(by ~)와 목적어 부재로 확인하는 조동사 수동태",
+        "translation": "자금이 집행되기 전에 분기별 예산 제안서는 임원진에 의해 검토되어야 한다.",
+        "explanation": "주어(budget proposal)가 검토의 대상이고 뒤에 by the executive board가 이어지므로 수동태 must be reviewed가 정답입니다."
+      },
+      {
+        "id": "p5_2027-01-02_4",
+        "part": "Part 5",
+        "tag": "준동사(toV/V-ing/분사)",
+        "blueprintCode": "ETS-P5-NONFIN-1",
+        "blueprint": "ETS Part 5 모의고사 · 준동사(toV/V-ing/분사) [취약 유형 강화]",
+        "sessionDate": "2027-01-02",
+        "sessionType": "mock",
+        "question": "The logistics manager suggested _______ an external vendor to handle peak-season inventory.",
+        "xrayHtml": "<span class=\"xray-s\">The logistics manager</span> <span class=\"xray-v\"><span class=\"xray-clue\">suggested</span></span> <span class=\"xray-ans\">hiring</span> an external vendor to handle peak-season inventory.",
+        "options": [
+          "hire",
+          "to hire",
+          "hiring",
+          "hired"
+        ],
+        "answer": 2,
+        "grammarPoint": "동명사(-ing)만을 목적어로 취하는 동사 suggest",
+        "translation": "물류 관리자는 성수기 재고를 처리하기 위해 외부 업체를 고용할 것을 제안했다.",
+        "explanation": "suggest는 consider, avoid, postpone 등과 마찬가지로 목적어로 동명사(-ing)만을 취하므로 hiring이 정답입니다."
+      },
+      {
+        "id": "p5_2027-01-02_5",
+        "part": "Part 5",
+        "tag": "접속사 vs 전치사",
+        "blueprintCode": "ETS-P5-CONJ-1",
+        "blueprint": "ETS Part 5 모의고사 · 접속사 vs 전치사 [취약 유형 강화]",
+        "sessionDate": "2027-01-02",
+        "sessionType": "mock",
+        "question": "_______ the strict safety regulations, the factory maintained its highest production rate.",
+        "xrayHtml": "<span class=\"xray-ans\">Notwithstanding</span> <span class=\"xray-clue\">the strict safety regulations</span>, <span class=\"xray-s\">the factory</span> <span class=\"xray-v\">maintained</span> its highest production rate.",
+        "options": [
+          "Notwithstanding",
+          "Although",
+          "Even though",
+          "Unless"
+        ],
+        "answer": 0,
+        "grammarPoint": "명사구 앞에 쓰이는 양보 전치사 Notwithstanding(= Despite)",
+        "translation": "엄격한 안전 규정에도 불구하고, 그 공장은 최고 생산율을 유지했다.",
+        "explanation": "빈칸 뒤에 동사가 없는 명사구(the strict safety regulations)가 오므로 양보 전치사 Notwithstanding이 정답입니다. Although/Even though/Unless는 모두 접속사로 뒤에 절이 와야 합니다."
+      },
+      {
+        "id": "p5_2027-01-02_6",
+        "part": "Part 5",
+        "tag": "복합 접속사·관계사",
+        "blueprintCode": "ETS-P5-REL-1",
+        "blueprint": "ETS Part 5 모의고사 · 복합 접속사·관계사",
+        "sessionDate": "2027-01-02",
+        "sessionType": "mock",
+        "question": "Applicants _______ credentials have been verified will be invited for a final interview.",
+        "xrayHtml": "<span class=\"xray-s\"><span class=\"xray-clue\">Applicants</span></span> <span class=\"xray-ans\">whose</span> <span class=\"xray-clue\">credentials</span> have been verified <span class=\"xray-v\">will be invited</span> for a final interview.",
+        "options": [
+          "who",
+          "whom",
+          "whose",
+          "which"
+        ],
+        "answer": 2,
+        "grammarPoint": "선행사와 뒤 명사(credentials)의 소유 관계를 잇는 소유격 관계대명사 whose",
+        "translation": "자격 증명이 확인된 지원자들은 최종 면접에 초대될 것이다.",
+        "explanation": "빈칸 뒤에 관사 없는 명사(credentials)가 오고 '지원자들의 자격 증명'이라는 소유 관계가 성립하므로 소유격 관계대명사 whose가 정답입니다."
+      },
+      {
+        "id": "p5_2027-01-02_7",
+        "part": "Part 5",
+        "tag": "비즈니스 동사 어휘",
+        "blueprintCode": "ETS-P5-VOC-V",
+        "blueprint": "ETS Part 5 모의고사 · 비즈니스 동사 어휘(TSL 연계)",
+        "sessionDate": "2027-01-02",
+        "sessionType": "mock",
+        "question": "The purchasing director flew to Milan to _______ a five-year supply contract with the textile mill.",
+        "xrayHtml": "<span class=\"xray-s\">The purchasing director</span> <span class=\"xray-v\">flew</span> to Milan to <span class=\"xray-ans\">negotiate</span> <span class=\"xray-clue\">a five-year supply contract</span> with the textile mill.",
+        "options": [
+          "hesitate",
+          "negotiate",
+          "reside",
+          "fluctuate"
+        ],
+        "answer": 1,
+        "grammarPoint": "계약(contract)을 목적어로 취하는 비즈니스 동사 negotiate(협상하다)",
+        "translation": "구매 이사는 그 섬유 공장과 5년 공급 계약을 협상하기 위해 밀라노로 날아갔다.",
+        "explanation": "5년 공급 계약(a five-year supply contract)을 목적어로 취해 가장 자연스러운 동사는 negotiate(협상하다)입니다. hesitate/reside/fluctuate는 자동사입니다."
+      },
+      {
+        "id": "p5_2027-01-02_8",
+        "part": "Part 5",
+        "tag": "비즈니스 명사·형용사",
+        "blueprintCode": "ETS-P5-VOC-N",
+        "blueprint": "ETS Part 5 모의고사 · 비즈니스 명사·형용사(TSL 연계) [취약 유형 강화]",
+        "sessionDate": "2027-01-02",
+        "sessionType": "mock",
+        "question": "To minimize operational disruption, the IT team prepared a detailed _______ plan for power outages.",
+        "xrayHtml": "To <span class=\"xray-clue\">minimize operational disruption</span>, <span class=\"xray-s\">the IT team</span> <span class=\"xray-v\">prepared</span> a detailed <span class=\"xray-ans\">contingency</span> plan for <span class=\"xray-clue\">power outages</span>.",
+        "options": [
+          "hospitality",
+          "merchandise",
+          "proficiency",
+          "contingency"
+        ],
+        "answer": 3,
+        "grammarPoint": "정전(power outages) 대비 '비상 계획(contingency plan)' 연어",
+        "translation": "운영 중단을 최소화하기 위해 IT 팀은 정전에 대비한 상세한 비상 계획을 준비했다.",
+        "explanation": "정전(power outages)과 같은 돌발 상황에 대비한 계획은 contingency plan(비상 계획)이라는 고정 연어로 쓰입니다."
+      },
+      {
+        "id": "p5_2027-01-02_9",
+        "part": "Part 5",
+        "tag": "비즈니스 부사·관용표현",
+        "blueprintCode": "ETS-P5-VOC-ADV",
+        "blueprint": "ETS Part 5 모의고사 · 비즈니스 부사·관용표현 [취약 유형 강화]",
+        "sessionDate": "2027-01-02",
+        "sessionType": "mock",
+        "question": "Following the system upgrade, warehouse orders are now tracked _______ across all branches.",
+        "xrayHtml": "Following the system upgrade, <span class=\"xray-s\">warehouse orders</span> <span class=\"xray-v\">are now tracked</span> <span class=\"xray-ans\">accurately</span> <span class=\"xray-clue\">across all branches</span>.",
+        "options": [
+          "accurately",
+          "barely",
+          "scarcely",
+          "seldom"
+        ],
+        "answer": 0,
+        "grammarPoint": "수동태 동사(are tracked)를 수식하는 긍정적 의미의 부사 accurately",
+        "translation": "시스템 업그레이드 이후, 창고 주문은 이제 모든 지점에서 정확하게 추적된다.",
+        "explanation": "시스템 업그레이드의 긍정적 결과로 주문이 '정확하게' 추적된다는 문맥이므로 accurately가 정답입니다. barely/scarcely/seldom은 모두 부정 부사입니다."
+      },
+      {
+        "id": "p5_2027-01-02_10",
+        "part": "Part 5",
+        "tag": "대명사·재귀대명사",
+        "blueprintCode": "ETS-P5-PRON-1",
+        "blueprint": "ETS Part 5 모의고사 · 대명사·재귀대명사",
+        "sessionDate": "2027-01-02",
+        "sessionType": "mock",
+        "question": "The newly appointed CEO insisted on reviewing the merger documents _______ before the press briefing.",
+        "xrayHtml": "<span class=\"xray-s\"><span class=\"xray-clue\">The newly appointed CEO</span></span> <span class=\"xray-v\">insisted</span> on reviewing the merger documents <span class=\"xray-ans\">herself</span> before the press briefing.",
+        "options": [
+          "she",
+          "her",
+          "hers",
+          "herself"
+        ],
+        "answer": 3,
+        "grammarPoint": "주어(CEO)가 '직접' 행동했음을 강조하는 재귀대명사",
+        "translation": "새로 임명된 CEO는 언론 브리핑 전에 합병 서류를 직접 검토하겠다고 고집했다.",
+        "explanation": "문장이 이미 완전하므로(reviewing the merger documents) 주어를 강조하는 용법('직접')의 재귀대명사 herself가 정답입니다."
+      },
+      {
+        "id": "p5_2027-01-02_11",
+        "part": "Part 5",
+        "tag": "핵심 전치사",
+        "blueprintCode": "ETS-P5-PREP-1",
+        "blueprint": "ETS Part 5 모의고사 · 핵심 전치사",
+        "sessionDate": "2027-01-02",
+        "sessionType": "mock",
+        "question": "All expense reimbursement forms must be submitted to payroll _______ 5:00 P.M. this Friday.",
+        "xrayHtml": "<span class=\"xray-s\">All expense reimbursement forms</span> <span class=\"xray-v\"><span class=\"xray-clue\">must be submitted</span></span> to payroll <span class=\"xray-ans\">by</span> <span class=\"xray-clue\">5:00 P.M. this Friday</span>.",
+        "options": [
+          "until",
+          "by",
+          "during",
+          "among"
+        ],
+        "answer": 1,
+        "grammarPoint": "완료 시점(제출 마감)을 나타내는 전치사 by vs 상태 지속 until",
+        "translation": "모든 경비 환급 양식은 이번 주 금요일 오후 5시까지 급여팀에 제출되어야 한다.",
+        "explanation": "submit(제출하다)처럼 특정 시점까지 완료되어야 하는 일회성 동작의 마감 기한에는 전치사 by를 씁니다. until은 상태나 동작의 지속을 나타냅니다."
+      },
+      {
+        "id": "p5_2027-01-02_12",
+        "part": "Part 5",
+        "tag": "비교급·수량표현",
+        "blueprintCode": "ETS-P5-COMP-1",
+        "blueprint": "ETS Part 5 모의고사 · 비교급·수량표현",
+        "sessionDate": "2027-01-02",
+        "sessionType": "mock",
+        "question": "This year's digital marketing campaign generated _______ higher revenue than last year's print ads.",
+        "xrayHtml": "<span class=\"xray-s\">This year's digital marketing campaign</span> <span class=\"xray-v\">generated</span> <span class=\"xray-ans\">significantly</span> <span class=\"xray-clue\">higher</span> revenue <span class=\"xray-clue\">than</span> last year's print ads.",
+        "options": [
+          "significantly",
+          "very",
+          "too",
+          "so"
+        ],
+        "answer": 0,
+        "grammarPoint": "비교급(higher)을 강조하는 부사 significantly",
+        "translation": "올해의 디지털 마케팅 캠페인은 작년의 인쇄 광고보다 훨씬 더 높은 매출을 창출했다.",
+        "explanation": "비교급 higher 앞에서는 much, far, even, significantly 등이 강조 부사로 올 수 있습니다. very, too, so는 원급만 수식합니다."
+      },
+      {
+        "id": "p5_2027-01-02_13",
+        "part": "Part 5",
+        "tag": "계약·재무 어휘(800+)",
+        "blueprintCode": "ETS-P5-FIN-1",
+        "blueprint": "ETS Part 5 모의고사 · 계약·재무 어휘(800+)",
+        "sessionDate": "2027-01-02",
+        "sessionType": "mock",
+        "question": "The service contract limits the software provider's financial _______ in the event of data loss.",
+        "xrayHtml": "<span class=\"xray-s\">The service contract</span> <span class=\"xray-v\">limits</span> the software provider's <span class=\"xray-clue\">financial</span> <span class=\"xray-ans\">liability</span> <span class=\"xray-clue\">in the event of data loss</span>.",
+        "options": [
+          "itinerary",
+          "liability",
+          "hospitality",
+          "proximity"
+        ],
+        "answer": 1,
+        "grammarPoint": "계약서상 '재정적/법적 책임(financial liability)' 어휘",
+        "translation": "그 서비스 계약서는 데이터 손실 발생 시 소프트웨어 공급업체의 재정적 책임을 제한한다.",
+        "explanation": "데이터 손실(data loss) 발생 시 공급업체의 '재정적 책임'을 제한한다는 문맥이므로 liability(법적 책임, 배상 책임)가 정답입니다."
+      },
+      {
+        "id": "p5_2027-01-02_14",
+        "part": "Part 5",
+        "tag": "인사·운영 어휘(900+)",
+        "blueprintCode": "ETS-P5-HR-1",
+        "blueprint": "ETS Part 5 모의고사 · 인사·운영 어휘(900+)",
+        "sessionDate": "2027-01-02",
+        "sessionType": "mock",
+        "question": "To attract senior engineers, the firm revised its executive _______ structure to include performance bonuses.",
+        "xrayHtml": "To <span class=\"xray-clue\">attract senior engineers</span>, <span class=\"xray-s\">the firm</span> <span class=\"xray-v\">revised</span> its executive <span class=\"xray-ans\">remuneration</span> structure to <span class=\"xray-clue\">include performance bonuses</span>.",
+        "options": [
+          "discrepancy",
+          "congestion",
+          "remuneration",
+          "destination"
+        ],
+        "answer": 2,
+        "grammarPoint": "성과급(performance bonuses)과 연결되는 '보수(remuneration)' 어휘",
+        "translation": "선임 엔지니어들을 유치하기 위해, 그 회사는 성과급을 포함하도록 임원 보수 구조를 개정했다.",
+        "explanation": "성과급(performance bonuses)을 포함하도록 개정한 것은 '보수/급여' 구조이므로 remuneration이 정답입니다."
       }
     ],
     "customPart7": [
@@ -508,6 +983,162 @@
             ],
             "answer": 3,
             "explanation": "마지막 문장에서 자리를 예약하려면 인사부에 문의하라(Contact Human Resources to reserve a spot)고 안내하고 있습니다."
+          }
+        ]
+      },
+      {
+        "id": "p7set_2027-01-02_0",
+        "title": "분기별 예산 수정 및 비상 예비비 편성 안내",
+        "type": "E-MAIL",
+        "blueprintCode": "ETS-P7-EMAIL",
+        "blueprint": "ETS Part 7 모의고사 · E-MAIL + TSL 1.2 연계",
+        "sessionDate": "2027-01-02",
+        "sessionType": "mock",
+        "passage": "To: Regional Operations Managers\nFrom: David Park, Chief Financial Officer\nDate: January 2\nSubject: Q1 Budget Amendment and Contingency Fund\n\nDear Managers,\n\nFollowing last week's executive review, we are issuing a minor amendment to the first-quarter operating budget. Due to rising international freight costs, we have decided to reallocate five percent of the promotional travel allowance into a dedicated contingency fund.\n\nThis adjustment will not affect scheduled equipment upgrades or staff remuneration packages. However, any non-essential travel requests exceeding $1,500 must now be approved directly by my office at least ten days before departure.\n\nPlease update your department spreadsheets using the revised template attached to this message and return them to Accounting by Thursday, January 7. If you have questions about specific line items, feel free to join my open Q&A call on Tuesday at 10:00 A.M.\n\nBest regards,\nDavid Park\nCFO, Meridian Global",
+        "translation": "수신: 지역 운영 관리자 일동\n발신: 데이비드 박, 최고재무책임자(CFO)\n날짜: 1월 2일\n제목: 1분기 예산 수정 및 비상 예비비 편성\n\n관리자 여러분께,\n\n지난주 임원진 검토에 따라 1분기 운영 예산에 대한 소폭 수정안을 발행합니다. 국제 화물 운송비 상승으로 인해 홍보용 출장 수당의 5퍼센트를 전용 비상 예비비로 재배분하기로 결정했습니다.\n\n이번 조정은 예정된 장비 업그레이드나 직원 보수 패키지에는 영향을 미치지 않습니다. 다만, 1,500달러를 초과하는 비필수 출장 요청은 이제 출발 최소 10일 전에 저희 사무실의 직접 승인을 받아야 합니다.\n\n이 메시지에 첨부된 수정 양식을 사용하여 부서 스프레드시트를 업데이트하고 1월 7일 목요일까지 회계팀에 회신해 주시기 바랍니다. 특정 항목에 대해 질문이 있으시면 화요일 오전 10시에 열리는 공개 질의응답 통화에 참여해 주십시오.\n\n감사합니다.\n데이비드 박\n메리디언 글로벌 CFO",
+        "questions": [
+          {
+            "id": "p7_2027-01-02_0_0",
+            "part": "Part 7",
+            "question": "Why is Meridian Global creating a contingency fund?",
+            "options": [
+              "To pay for upcoming equipment upgrades",
+              "To offset higher international shipping expenses",
+              "To increase executive remuneration packages",
+              "To finance a new overseas subsidiary"
+            ],
+            "answer": 1,
+            "explanation": "첫 문단에서 국제 화물 운송비 상승(rising international freight costs) 때문에 비상 예비비를 편성한다고 명시했습니다. freight costs가 shipping expenses로 패러프레이징되었습니다."
+          },
+          {
+            "id": "p7_2027-01-02_0_1",
+            "part": "Part 7",
+            "question": "What is required for non-essential business trips costing over $1,500?",
+            "options": [
+              "Approval from the CFO's office ten days in advance",
+              "A written request from the accounting department",
+              "Cancellation of all promotional events",
+              "Attendance at Tuesday's Q&A call"
+            ],
+            "answer": 0,
+            "explanation": "두 번째 문단에서 1,500달러를 초과하는 비필수 출장은 출발 최소 10일 전에 CFO 사무실(my office)의 직접 승인을 받아야 한다고 했습니다."
+          },
+          {
+            "id": "p7_2027-01-02_0_2",
+            "part": "Part 7",
+            "question": "What is attached to the e-mail?",
+            "options": [
+              "A freight cost invoice",
+              "A list of approved airlines",
+              "An updated budget template",
+              "A staff salary schedule"
+            ],
+            "answer": 2,
+            "explanation": "마지막 문단에서 'the revised template attached to this message'라고 언급했으므로 (C)가 정답입니다."
+          }
+        ]
+      },
+      {
+        "id": "p7set_2027-01-02_1",
+        "title": "북미 물류 기업 간 전략적 합병 보도자료",
+        "type": "ARTICLE",
+        "blueprintCode": "ETS-P7-ARTICLE",
+        "blueprint": "ETS Part 7 모의고사 · ARTICLE + TSL 1.2 연계",
+        "sessionDate": "2027-01-02",
+        "sessionType": "mock",
+        "passage": "TORONTO — NorthStar Freight and Pacific Cargo Solutions announced today that they have finalized terms for a $420 million merger, creating one of the largest cold-chain logistics networks in North America. Under the agreement, Pacific Cargo will operate as a wholly owned subsidiary of NorthStar starting April 1.\n\nExecutives from both firms spent eight months negotiating the deal, which is expected to expand automated inventory tracking across thirty-five regional distribution centers. \"By combining our maritime routes with NorthStar's rail infrastructure, we can cut delivery times for perishable goods by nearly thirty percent,\" said Pacific Cargo CEO Claire Dubois.\n\nIndustry analysts note that the combined company will also benefit from stronger purchasing power when securing fleet insurance and reducing liability exposure. No layoffs are planned at this time, and all existing customer contracts will remain valid without interruption.",
+        "translation": "토론토 — 노스스타 프레이트와 퍼시픽 카고 솔루션즈는 오늘 4억 2천만 달러 규모의 합병 조건을 최종 확정하여 북미 최대 규모의 콜드체인 물류 네트워크 중 하나를 구축한다고 발표했다. 계약에 따라 퍼시픽 카고는 4월 1일부터 노스스타의 완전 자회사로 운영될 예정이다.\n\n양사 임원진은 8개월간 거래를 협상해 왔으며, 이번 합병으로 35개 지역 물류 센터 전반에 걸쳐 자동화된 재고 추적이 확대될 것으로 기대된다. 퍼시픽 카고의 클레어 뒤부아 CEO는 \"우리의 해상 노선과 노스스타의 철도 인프라를 결합함으로써 부패하기 쉬운 화물의 배송 시간을 거의 30퍼센트 단축할 수 있다\"고 말했다.\n\n업계 분석가들은 합병된 회사가 차량 보험 확보 및 배상 책임 노출 감소 측면에서도 더 강한 구매력을 누릴 것이라고 평가한다. 현재로서는 인원 감축 계획이 없으며, 기존의 모든 고객 계약은 중단 없이 유효하게 유지된다.",
+        "questions": [
+          {
+            "id": "p7_2027-01-02_1_0",
+            "part": "Part 7",
+            "question": "What is the main topic of the article?",
+            "options": [
+              "The opening of a new railway station in Toronto",
+              "A merger between two logistics companies",
+              "A decline in North American maritime trade",
+              "The retirement of Pacific Cargo's CEO"
+            ],
+            "answer": 1,
+            "explanation": "첫 문장에서 두 물류 기업(NorthStar Freight와 Pacific Cargo Solutions)의 4억 2천만 달러 규모 합병 확정 소식을 다루고 있습니다."
+          },
+          {
+            "id": "p7_2027-01-02_1_1",
+            "part": "Part 7",
+            "question": "According to Claire Dubois, what is a key benefit of the deal?",
+            "options": [
+              "Lower annual warehouse rent",
+              "A reduction in staff headcount",
+              "Faster delivery of perishable items",
+              "Direct flights to European markets"
+            ],
+            "answer": 2,
+            "explanation": "두 번째 문단 인용문에서 부패하기 쉬운 화물의 배송 시간을 거의 30% 단축할 수 있다(cut delivery times for perishable goods by nearly thirty percent)고 말했습니다."
+          },
+          {
+            "id": "p7_2027-01-02_1_2",
+            "part": "Part 7",
+            "question": "What is NOT mentioned about the combined company?",
+            "options": [
+              "It will expand automated inventory tracking.",
+              "It will keep current customer contracts active.",
+              "It will gain stronger leverage for fleet insurance.",
+              "It will close several regional distribution centers."
+            ],
+            "answer": 3,
+            "explanation": "35개 지역 물류 센터에서 자동 재고 추적을 확대한다고 했을 뿐, 물류 센터를 폐쇄한다는 내용은 언급되지 않았습니다."
+          }
+        ]
+      },
+      {
+        "id": "p7set_2027-01-02_2",
+        "title": "창고 재고 실사 및 시스템 점검 사내 메신저",
+        "type": "CHAT",
+        "blueprintCode": "ETS-P7-CHAT",
+        "blueprint": "ETS Part 7 모의고사 · CHAT + TSL 1.2 연계",
+        "sessionDate": "2027-01-02",
+        "sessionType": "mock",
+        "passage": "Hannah Lee (9:14 A.M.): Hi team, just checking in before our quarterly inventory count starts at 10:00. Are all barcode scanners charged?\nMarcus Vance (9:16 A.M.): Morning, Hannah! Twelve scanners are ready on the charging dock, but two units in Aisle 4 aren't connecting to the Wi-Fi.\nHannah Lee (9:18 A.M.): Thanks for catching that. Can you log a ticket with IT Support right away? We can't afford delays since the external auditor arrives at 1:00 P.M.\nPriya Nair (9:20 A.M.): I actually have three spare scanners locked in the supervisor's office. I'll bring them down in five minutes.\nHannah Lee (9:21 A.M.): Lifesaver! Marcus, still send the broken ones to IT, and Priya, please hand the spares to the Aisle 4 crew.",
+        "translation": "해나 리 (오전 9:14): 안녕하세요 팀원 여러분, 오전 10시에 분기별 재고 실사가 시작되기 전에 확인차 연락합니다. 바코드 스캐너가 모두 충전되었나요?\n마커스 밴스 (오전 9:16): 좋은 아침입니다, 해나! 충전 거치대에 스캐너 12대가 준비되어 있는데, 4번 통로에 있는 2대가 와이파이에 연결되지 않네요.\n해나 리 (오전 9:18): 발견해 주셔서 감사해요. 지금 바로 IT 지원팀에 접수해 주실 수 있나요? 외부 감사관이 오후 1시에 도착하기 때문에 지체할 여유가 없어요.\n프리야 나이르 (오전 9:20): 사실 관리자 사무실에 예비 스캐너 3대가 잠겨 있어요. 5분 안에 가지고 내려갈게요.\n해나 리 (오전 9:21): 정말 다행이네요! 마커스, 고장 난 기기들은 그래도 IT팀에 보내 주시고, 프리야, 예비 기기들은 4번 통로 팀에 전달해 주세요.",
+        "questions": [
+          {
+            "id": "p7_2027-01-02_2_0",
+            "part": "Part 7",
+            "question": "What problem does Marcus Vance report?",
+            "options": [
+              "Two barcode scanners have a network issue.",
+              "The external auditor canceled the visit.",
+              "The charging dock is missing power cables.",
+              "Aisle 4 is blocked by incoming deliveries."
+            ],
+            "answer": 0,
+            "explanation": "마커스가 4번 통로의 스캐너 2대가 와이파이에 연결되지 않는다(aren't connecting to the Wi-Fi)고 보고했습니다."
+          },
+          {
+            "id": "p7_2027-01-02_2_1",
+            "part": "Part 7",
+            "question": "At 9:21 A.M., what does Hannah Lee mean when she writes, \"Lifesaver!\"?",
+            "options": [
+              "She wants Priya to buy new equipment.",
+              "She is relieved that Priya solved an urgent problem.",
+              "She thinks the audit should be postponed.",
+              "She is asking Marcus to unlock the office."
+            ],
+            "answer": 1,
+            "explanation": "외부 감사관 도착 전 스캐너 부족으로 지체될 뻔한 상황에서 프리야가 예비 스캐너 3대를 가져다주겠다고 하자, 긴급한 문제를 해결해 주어 안도하고 감사한다는 의미로 'Lifesaver!'라고 말했습니다."
+          },
+          {
+            "id": "p7_2027-01-02_2_2",
+            "part": "Part 7",
+            "question": "What will Priya Nair do next?",
+            "options": [
+              "Submit a repair ticket to IT Support",
+              "Meet the external auditor at the front desk",
+              "Charge twelve scanners on the dock",
+              "Deliver spare scanners to the Aisle 4 team"
+            ],
+            "answer": 3,
+            "explanation": "마지막 메시지에서 해나가 프리야에게 예비 스캐너를 4번 통로 팀에 전달해 달라고 요청했습니다(hand the spares to the Aisle 4 crew)."
           }
         ]
       }
@@ -724,30 +1355,350 @@
         ],
         "answer": 0,
         "explanation": "회계 사무실에서 연례 감사를 앞두고 부서장들에게 금요일 오후 4시 마감 기한 전까지 경비 서류를 제출하도록 상기시키는 공지이므로 (A)가 정답입니다."
+      },
+      {
+        "id": "lc_2027-01-02_0",
+        "part": "Part 2",
+        "partLabel": "Part 2 Why/How 의문문 [취약 유형 강화]",
+        "blueprintCode": "ETS-LC-P2-WHY",
+        "blueprint": "ETS LC 모의고사 · Part 2 Why/How 의문문 + TSL 1.2 연계",
+        "sessionDate": "2027-01-02",
+        "sessionType": "mock",
+        "prompt": "질문을 듣고 가장 자연스러운 응답을 고르세요.",
+        "keySentence": "Why was the quarterly budget meeting pushed back to Thursday?",
+        "audioText": "Why was the quarterly budget meeting pushed back to Thursday? ... A, In the main boardroom. ... B, The finance director is still finalizing the numbers. ... C, Yes, it was a very productive meeting.",
+        "scriptEn": "Q: Why was the quarterly budget meeting pushed back to Thursday?\n(A) In the main boardroom.\n(B) The finance director is still finalizing the numbers.\n(C) Yes, it was a very productive meeting.",
+        "scriptKo": "질문: 분기별 예산 회의가 왜 목요일로 미뤄졌나요?\n(A) 메인 임원 회의실에서요.\n(B) 재무 이사가 아직 수치를 최종 정리하고 있어요.\n(C) 네, 아주 생산적인 회의였어요.",
+        "options": [
+          "(A)",
+          "(B)",
+          "(C)"
+        ],
+        "answer": 1,
+        "explanation": "Why 의문문에 회의가 연기된 이유(재무 이사가 아직 수치를 마무리 중)를 자연스럽게 설명한 (B)가 정답입니다."
+      },
+      {
+        "id": "lc_2027-01-02_1",
+        "part": "Part 2",
+        "partLabel": "Part 2 선택의문문 [취약 유형 강화]",
+        "blueprintCode": "ETS-LC-P2-CHOICE",
+        "blueprint": "ETS LC 모의고사 · Part 2 선택의문문 + TSL 1.2 연계",
+        "sessionDate": "2027-01-02",
+        "sessionType": "mock",
+        "prompt": "질문을 듣고 가장 자연스러운 응답을 고르세요.",
+        "keySentence": "Should we negotiate the lease amendment by phone or in person?",
+        "audioText": "Should we negotiate the lease amendment by phone or in person? ... A, Let's meet at their downtown office. ... B, Yes, I signed the lease last year. ... C, About five hundred dollars a month.",
+        "scriptEn": "Q: Should we negotiate the lease amendment by phone or in person?\n(A) Let's meet at their downtown office.\n(B) Yes, I signed the lease last year.\n(C) About five hundred dollars a month.",
+        "scriptKo": "질문: 임대 수정안을 전화로 협상할까요, 아니면 직접 만나서 할까요?\n(A) 그쪽 시내 사무실에서 만납시다.\n(B) 네, 작년에 임대 계약서에 서명했어요.\n(C) 한 달에 약 500달러요.",
+        "options": [
+          "(A)",
+          "(B)",
+          "(C)"
+        ],
+        "answer": 0,
+        "explanation": "by phone or in person 선택의문문에 '직접 만나자(in person)'를 '그쪽 시내 사무실에서 만나자'로 우회 표현한 (A)가 정답입니다. 선택의문문에서 Yes로 답한 (B)는 즉시 소거합니다."
+      },
+      {
+        "id": "lc_2027-01-02_2",
+        "part": "Part 2",
+        "partLabel": "Part 2 Who/Whose 의문문",
+        "blueprintCode": "ETS-LC-P2-WHO",
+        "blueprint": "ETS LC 모의고사 · Part 2 Who/Whose 의문문 + TSL 1.2 연계",
+        "sessionDate": "2027-01-02",
+        "sessionType": "mock",
+        "prompt": "질문을 듣고 가장 자연스러운 응답을 고르세요.",
+        "keySentence": "Who will manage the new European subsidiary in Frankfurt?",
+        "audioText": "Who will manage the new European subsidiary in Frankfurt? ... A, By the end of next quarter. ... B, No, I have never been to Germany. ... C, They haven't announced the appointment yet.",
+        "scriptEn": "Q: Who will manage the new European subsidiary in Frankfurt?\n(A) By the end of next quarter.\n(B) No, I have never been to Germany.\n(C) They haven't announced the appointment yet.",
+        "scriptKo": "질문: 프랑크푸르트에 있는 새 유럽 자회사는 누가 운영하게 되나요?\n(A) 다음 분기 말까지요.\n(B) 아니요, 독일에 가본 적이 없어요.\n(C) 아직 인사를 발표하지 않았어요.",
+        "options": [
+          "(A)",
+          "(B)",
+          "(C)"
+        ],
+        "answer": 2,
+        "explanation": "Who 의문문에 아직 임명 발표가 나지 않았다(haven't announced the appointment yet)고 답하는 고빈출 우회 정답 (C)입니다."
+      },
+      {
+        "id": "lc_2027-01-02_3",
+        "part": "Part 2",
+        "partLabel": "Part 2 When 의문문",
+        "blueprintCode": "ETS-LC-P2-WHEN",
+        "blueprint": "ETS LC 모의고사 · Part 2 When 의문문 + TSL 1.2 연계",
+        "sessionDate": "2027-01-02",
+        "sessionType": "mock",
+        "prompt": "질문을 듣고 가장 자연스러운 응답을 고르세요.",
+        "keySentence": "When will the warehouse team finish the inventory check?",
+        "audioText": "When will the warehouse team finish the inventory check? ... A, Probably right before lunch. ... B, I paid by check yesterday. ... C, On the top shelf.",
+        "scriptEn": "Q: When will the warehouse team finish the inventory check?\n(A) Probably right before lunch.\n(B) I paid by check yesterday.\n(C) On the top shelf.",
+        "scriptKo": "질문: 창고팀이 언제 재고 점검을 끝낼까요?\n(A) 아마 점심 직전일 거예요.\n(B) 어제 수표로 결제했어요.\n(C) 맨 위 선반에요.",
+        "options": [
+          "(A)",
+          "(B)",
+          "(C)"
+        ],
+        "answer": 0,
+        "explanation": "When 의문문에 시점(right before lunch)을 답한 (A)가 정답입니다. (B)는 check(점검/수표)의 동음이의어 함정입니다."
+      },
+      {
+        "id": "lc_2027-01-02_4",
+        "part": "Part 2",
+        "partLabel": "Part 2 Where 의문문",
+        "blueprintCode": "ETS-LC-P2-WHERE",
+        "blueprint": "ETS LC 모의고사 · Part 2 Where 의문문 + TSL 1.2 연계",
+        "sessionDate": "2027-01-02",
+        "sessionType": "mock",
+        "prompt": "질문을 듣고 가장 자연스러운 응답을 고르세요.",
+        "keySentence": "Where did you save the contingency plan for the server outage?",
+        "audioText": "Where did you save the contingency plan for the server outage? ... A, We saved twenty percent on costs. ... B, In the shared operations folder. ... C, Because the power went out.",
+        "scriptEn": "Q: Where did you save the contingency plan for the server outage?\n(A) We saved twenty percent on costs.\n(B) In the shared operations folder.\n(C) Because the power went out.",
+        "scriptKo": "질문: 서버 중단 비상 계획을 어디에 저장하셨나요?\n(A) 비용을 20퍼센트 절감했어요.\n(B) 공유 운영 폴더 안에요.\n(C) 정전이 되었기 때문이에요.",
+        "options": [
+          "(A)",
+          "(B)",
+          "(C)"
+        ],
+        "answer": 1,
+        "explanation": "Where 의문문에 파일 저장 위치(In the shared operations folder)를 정확히 답한 (B)가 정답입니다. (A)는 save(저장하다/절약하다) 반복 함정입니다."
+      },
+      {
+        "id": "lc_2027-01-02_5",
+        "part": "Part 2",
+        "partLabel": "Part 2 How 의문문 [취약 유형 강화]",
+        "blueprintCode": "ETS-LC-P2-HOW",
+        "blueprint": "ETS LC 모의고사 · Part 2 How 의문문 + TSL 1.2 연계",
+        "sessionDate": "2027-01-02",
+        "sessionType": "mock",
+        "prompt": "질문을 듣고 가장 자연스러운 응답을 고르세요.",
+        "keySentence": "How long did the merger negotiations take?",
+        "audioText": "How long did the merger negotiations take? ... A, Nearly eight months from start to finish. ... B, Take the elevator to the fifth floor. ... C, It's about three miles long.",
+        "scriptEn": "Q: How long did the merger negotiations take?\n(A) Nearly eight months from start to finish.\n(B) Take the elevator to the fifth floor.\n(C) It's about three miles long.",
+        "scriptKo": "질문: 합병 협상이 얼마나 오래 걸렸나요?\n(A) 시작부터 끝까지 거의 8개월이요.\n(B) 엘리베이터를 타고 5층으로 가세요.\n(C) 길이가 약 3마일이에요.",
+        "options": [
+          "(A)",
+          "(B)",
+          "(C)"
+        ],
+        "answer": 0,
+        "explanation": "소요 기간을 묻는 How long ~ take 질문에 기간(Nearly eight months)을 답한 (A)가 정답입니다. (B)는 take, (C)는 long을 반복한 함정입니다."
+      },
+      {
+        "id": "lc_2027-01-02_6",
+        "part": "Part 2",
+        "partLabel": "Part 2 선택의문문 [취약 유형 강화]",
+        "blueprintCode": "ETS-LC-P2-CHOICE-2",
+        "blueprint": "ETS LC 모의고사 · Part 2 선택의문문 + TSL 1.2 연계",
+        "sessionDate": "2027-01-02",
+        "sessionType": "mock",
+        "prompt": "질문을 듣고 가장 자연스러운 응답을 고르세요.",
+        "keySentence": "Would you prefer to review the liability clause today or tomorrow morning?",
+        "audioText": "Would you prefer to review the liability clause today or tomorrow morning? ... A, Yes, I reviewed it thoroughly. ... B, Tomorrow works much better for my schedule. ... C, The legal team drafted the clause.",
+        "scriptEn": "Q: Would you prefer to review the liability clause today or tomorrow morning?\n(A) Yes, I reviewed it thoroughly.\n(B) Tomorrow works much better for my schedule.\n(C) The legal team drafted the clause.",
+        "scriptKo": "질문: 배상 책임 조항을 오늘 검토하시겠어요, 아니면 내일 아침에 하시겠어요?\n(A) 네, 철저하게 검토했어요.\n(B) 제 일정에는 내일이 훨씬 더 좋아요.\n(C) 법무팀이 그 조항을 작성했어요.",
+        "options": [
+          "(A)",
+          "(B)",
+          "(C)"
+        ],
+        "answer": 1,
+        "explanation": "today or tomorrow morning 중 하나인 Tomorrow를 선택하며 이유를 덧붙인 (B)가 정답입니다."
+      },
+      {
+        "id": "lc_2027-01-02_7",
+        "part": "Part 2",
+        "partLabel": "Part 2 일반·부정의문문",
+        "blueprintCode": "ETS-LC-P2-YN",
+        "blueprint": "ETS LC 모의고사 · Part 2 일반·부정의문문 + TSL 1.2 연계",
+        "sessionDate": "2027-01-02",
+        "sessionType": "mock",
+        "prompt": "질문을 듣고 가장 자연스러운 응답을 고르세요.",
+        "keySentence": "Has the board approved the new remuneration package yet?",
+        "audioText": "Has the board approved the new remuneration package yet? ... A, The package arrived this morning. ... B, In the human resources office. ... C, They are voting on it this afternoon.",
+        "scriptEn": "Q: Has the board approved the new remuneration package yet?\n(A) The package arrived this morning.\n(B) In the human resources office.\n(C) They are voting on it this afternoon.",
+        "scriptKo": "질문: 이사회가 새 보수 패키지를 이미 승인했나요?\n(A) 소포가 오늘 아침에 도착했어요.\n(B) 인사부 사무실에요.\n(C) 오늘 오후에 그 안건으로 표결할 예정이에요.",
+        "options": [
+          "(A)",
+          "(B)",
+          "(C)"
+        ],
+        "answer": 2,
+        "explanation": "아직 승인되지 않았고 오늘 오후에 표결할 예정이라고 우회 응답한 (C)가 정답입니다. (A)는 package(보수 패키지/소포) 함정입니다."
+      },
+      {
+        "id": "lc_2027-01-02_8",
+        "part": "Part 2",
+        "partLabel": "Part 2 평서문",
+        "blueprintCode": "ETS-LC-P2-STMT",
+        "blueprint": "ETS LC 모의고사 · Part 2 평서문 + TSL 1.2 연계",
+        "sessionDate": "2027-01-02",
+        "sessionType": "mock",
+        "prompt": "질문을 듣고 가장 자연스러운 응답을 고르세요.",
+        "keySentence": "Our shipping expenses are way over budget this quarter.",
+        "audioText": "Our shipping expenses are way over budget this quarter. ... A, Let's compare quotes from other carriers. ... B, The ship leaves the harbor at six. ... C, A quarter past three.",
+        "scriptEn": "Q: Our shipping expenses are way over budget this quarter.\n(A) Let's compare quotes from other carriers.\n(B) The ship leaves the harbor at six.\n(C) A quarter past three.",
+        "scriptKo": "평서문: 이번 분기 우리 배송비가 예산을 훨씬 초과했어요.\n(A) 다른 운송업체들의 견적을 비교해 봅시다.\n(B) 배는 6시에 항구를 떠나요.\n(C) 3시 15분이에요.",
+        "options": [
+          "(A)",
+          "(B)",
+          "(C)"
+        ],
+        "answer": 0,
+        "explanation": "배송비 예산 초과라는 문제 제기에 다른 운송업체 견적을 비교해 보자는 해결책을 제시한 (A)가 정답입니다. (B) ship, (C) quarter는 유사/동일 어휘 함정입니다."
+      },
+      {
+        "id": "lc_2027-01-02_9",
+        "part": "Part 2",
+        "partLabel": "Part 2 고득점 우회 응답",
+        "blueprintCode": "ETS-LC-P2-IND",
+        "blueprint": "ETS LC 모의고사 · Part 2 고득점 우회 응답 + TSL 1.2 연계",
+        "sessionDate": "2027-01-02",
+        "sessionType": "mock",
+        "prompt": "질문을 듣고 가장 자연스러운 응답을 고르세요.",
+        "keySentence": "Could you send me the amended contract before three o'clock?",
+        "audioText": "Could you send me the amended contract before three o'clock? ... A, No, I don't have a watch. ... B, Three people attended the workshop. ... C, I'm still waiting for legal to sign off on it.",
+        "scriptEn": "Q: Could you send me the amended contract before three o'clock?\n(A) No, I don't have a watch.\n(B) Three people attended the workshop.\n(C) I'm still waiting for legal to sign off on it.",
+        "scriptKo": "질문: 3시 전까지 수정된 계약서를 저에게 보내 주실 수 있나요?\n(A) 아니요, 시계가 없어요.\n(B) 세 명이 워크숍에 참석했어요.\n(C) 아직 법무팀의 최종 승인을 기다리고 있어요.",
+        "options": [
+          "(A)",
+          "(B)",
+          "(C)"
+        ],
+        "answer": 2,
+        "explanation": "요청에 대해 '아직 법무팀 승인을 기다리는 중'이라며 바로 보내기 어렵다는 상황을 우회적으로 전달한 (C)가 정답입니다."
+      },
+      {
+        "id": "lc_2027-01-02_10",
+        "part": "Part 3",
+        "partLabel": "Part 3 짧은 비즈니스 대화 [취약 유형 강화]",
+        "blueprintCode": "ETS-LC-P3-CONV-1",
+        "blueprint": "ETS LC 모의고사 · Part 3 짧은 비즈니스 대화 + TSL 1.2 연계",
+        "sessionDate": "2027-01-02",
+        "sessionType": "mock",
+        "prompt": "대화를 듣고 남자가 걱정하는 이유로 가장 적절한 것을 고르세요.",
+        "keySentence": "We might exceed our quarterly budget if air freight rates keep climbing.",
+        "audioText": "M: Sarah, have you seen the latest shipping quotes from our logistics vendor? ... W: Not yet. Did they raise their prices again? ... M: Yes, by fifteen percent. We might exceed our quarterly budget if air freight rates keep climbing. ... W: In that case, let's switch our non-urgent inventory to ground shipping starting next Monday.",
+        "scriptEn": "M: Sarah, have you seen the latest shipping quotes from our logistics vendor?\nW: Not yet. Did they raise their prices again?\nM: Yes, by fifteen percent. We might exceed our quarterly budget if air freight rates keep climbing.\nW: In that case, let's switch our non-urgent inventory to ground shipping starting next Monday.",
+        "scriptKo": "남: 사라 씨, 우리 물류 공급업체에서 온 최신 배송 견적 보셨나요?\n여: 아직요. 가격을 또 올렸나요?\n남: 네, 15퍼센트나요. 항공 화물 요금이 계속 오르면 분기별 예산을 초과할 수도 있어요.\n여: 그렇다면 다음 주 월요일부터 긴급하지 않은 재고는 육상 배송으로 전환합시다.",
+        "options": [
+          "(A) A vendor failed to deliver urgent inventory.",
+          "(B) Rising shipping costs could push them over budget.",
+          "(C) Ground shipping takes too long for all orders.",
+          "(D) The accounting software needs an upgrade."
+        ],
+        "answer": 1,
+        "explanation": "남자의 'exceed our quarterly budget if air freight rates keep climbing'이 보기 (B)의 'Rising shipping costs could push them over budget'으로 패러프레이징되었습니다."
+      },
+      {
+        "id": "lc_2027-01-02_11",
+        "part": "Part 3",
+        "partLabel": "Part 3 짧은 비즈니스 대화 [취약 유형 강화]",
+        "blueprintCode": "ETS-LC-P3-CONV-2",
+        "blueprint": "ETS LC 모의고사 · Part 3 짧은 비즈니스 대화 + TSL 1.2 연계",
+        "sessionDate": "2027-01-02",
+        "sessionType": "mock",
+        "prompt": "대화를 듣고 여자가 제안한 해결책으로 가장 적절한 것을 고르세요.",
+        "keySentence": "I'll draft an amendment to clarify the liability terms before we sign.",
+        "audioText": "M: I just finished reading the draft agreement for our new subsidiary's warehouse lease. ... W: Great. Is everything ready for the CEO's signature? ... M: Almost, except the section on property damage liability is a bit vague. ... W: Good catch. I'll draft an amendment to clarify the liability terms before we sign.",
+        "scriptEn": "M: I just finished reading the draft agreement for our new subsidiary's warehouse lease.\nW: Great. Is everything ready for the CEO's signature?\nM: Almost, except the section on property damage liability is a bit vague.\nW: Good catch. I'll draft an amendment to clarify the liability terms before we sign.",
+        "scriptKo": "남: 새 자회사 창고 임대 계약서 초안을 방금 다 읽었어요.\n여: 좋아요. CEO 서명을 받을 준비가 다 되었나요?\n남: 거의 다 됐는데, 재산 피해 배상 책임 조항이 좀 모호하네요.\n여: 잘 보셨어요. 서명하기 전에 책임 조건을 명확히 하는 수정안을 작성할게요.",
+        "options": [
+          "(A) Postponing the subsidiary opening",
+          "(B) Finding a different warehouse location",
+          "(C) Writing a revision to specify responsibility",
+          "(D) Asking the CEO to negotiate directly"
+        ],
+        "answer": 2,
+        "explanation": "여자의 'draft an amendment to clarify the liability terms'가 (C) 'Writing a revision to specify responsibility'로 패러프레이징되었습니다."
+      },
+      {
+        "id": "lc_2027-01-02_12",
+        "part": "Part 3",
+        "partLabel": "Part 3 짧은 비즈니스 대화 [취약 유형 강화]",
+        "blueprintCode": "ETS-LC-P3-CONV-3",
+        "blueprint": "ETS LC 모의고사 · Part 3 짧은 비즈니스 대화 + TSL 1.2 연계",
+        "sessionDate": "2027-01-02",
+        "sessionType": "mock",
+        "prompt": "대화를 듣고 두 사람이 논의하고 있는 주제로 가장 적절한 것을 고르세요.",
+        "keySentence": "We need a solid contingency plan in case the merger delays our software rollout.",
+        "audioText": "W: Kevin, HR just confirmed that the merger will officially close at the end of March. ... M: That's right around the same time our IT team is launching the new payroll system. ... W: Exactly. We need a solid contingency plan in case the merger delays our software rollout. ... M: Agreed. Let's schedule a meeting with the IT lead tomorrow morning to map out backup dates.",
+        "scriptEn": "W: Kevin, HR just confirmed that the merger will officially close at the end of March.\nM: That's right around the same time our IT team is launching the new payroll system.\nW: Exactly. We need a solid contingency plan in case the merger delays our software rollout.\nM: Agreed. Let's schedule a meeting with the IT lead tomorrow morning to map out backup dates.",
+        "scriptKo": "여: 케빈, 인사부가 합병이 3월 말에 공식 마무리된다고 방금 확인해 줬어요.\n남: 마침 우리 IT 팀이 새 급여 시스템을 출시하는 시기와 딱 겹치네요.\n여: 맞아요. 합병 때문에 소프트웨어 출시가 지연될 경우를 대비해 탄탄한 비상 계획이 필요해요.\n남: 동의합니다. 내일 아침 IT 팀장과 회의를 잡아 대체 일정을 세워 봅시다.",
+        "options": [
+          "(A) Hiring additional payroll specialists",
+          "(B) Preparing a backup schedule for a system launch",
+          "(C) Canceling a corporate merger",
+          "(D) Reviewing employee remuneration rates"
+        ],
+        "answer": 1,
+        "explanation": "합병으로 인해 급여 시스템 출시가 지연될 경우를 대비해 비상 계획(contingency plan)과 대체 일정(backup dates)을 세우는 내용이므로 (B)가 정답입니다."
+      },
+      {
+        "id": "lc_2027-01-02_13",
+        "part": "Part 4",
+        "partLabel": "Part 4 사내 공지·음성메시지",
+        "blueprintCode": "ETS-LC-P4-TALK-1",
+        "blueprint": "ETS LC 모의고사 · Part 4 사내 공지·음성메시지 + TSL 1.2 연계",
+        "sessionDate": "2027-01-02",
+        "sessionType": "mock",
+        "prompt": "음성 메시지를 듣고 발신자가 청자에게 요청한 행동으로 가장 적절한 것을 고르세요.",
+        "keySentence": "Please e-mail me your updated inventory figures before the quarterly review begins.",
+        "audioText": "Hi Daniel, this is Mei from the regional office. I'm calling about tomorrow's quarterly review with the executive board. Our CFO asked us to include the latest warehouse stock numbers alongside the budget forecast. Please e-mail me your updated inventory figures before the quarterly review begins at nine A.M. Let me know if you run into any issues with the reporting software.",
+        "scriptEn": "Hi Daniel, this is Mei from the regional office. I'm calling about tomorrow's quarterly review with the executive board. Our CFO asked us to include the latest warehouse stock numbers alongside the budget forecast. Please e-mail me your updated inventory figures before the quarterly review begins at nine A.M. Let me know if you run into any issues with the reporting software.",
+        "scriptKo": "안녕하세요 다니엘 씨, 지역 사무실의 메이입니다. 내일 임원진과의 분기별 검토 회의 때문에 전화드렸습니다. CFO님께서 예산 전망치와 함께 최신 창고 재고 수치를 포함해 달라고 요청하셨어요. 오전 9시에 분기별 검토 회의가 시작되기 전에 업데이트된 재고 수치를 이메일로 보내 주세요. 보고 소프트웨어에 문제가 생기면 알려 주세요.",
+        "options": [
+          "(A) Reschedule the executive board meeting",
+          "(B) Call the CFO about a software bug",
+          "(C) Visit the regional warehouse at nine A.M.",
+          "(D) Send revised stock data electronically"
+        ],
+        "answer": 3,
+        "explanation": "'e-mail me your updated inventory figures'가 보기 (D)의 'Send revised stock data electronically'로 패러프레이징되었습니다."
+      },
+      {
+        "id": "lc_2027-01-02_14",
+        "part": "Part 4",
+        "partLabel": "Part 4 사내 공지·안내방송",
+        "blueprintCode": "ETS-LC-P4-TALK-2",
+        "blueprint": "ETS LC 모의고사 · Part 4 사내 공지·안내방송 + TSL 1.2 연계",
+        "sessionDate": "2027-01-02",
+        "sessionType": "mock",
+        "prompt": "사내 안내 방송을 듣고 직원들이 1월 15일까지 해야 할 일로 가장 적절한 것을 고르세요.",
+        "keySentence": "All full-time staff must log into the portal to confirm their revised remuneration benefits.",
+        "audioText": "Good afternoon, everyone. This is an announcement from Human Resources regarding our 2027 compensation update. Following our recent corporate merger, we have standardized health insurance and bonus tiers across all subsidiaries. All full-time staff must log into the portal to confirm their revised remuneration benefits by January fifteenth. Paper brochures explaining the changes are also available at the reception desk.",
+        "scriptEn": "Good afternoon, everyone. This is an announcement from Human Resources regarding our 2027 compensation update. Following our recent corporate merger, we have standardized health insurance and bonus tiers across all subsidiaries. All full-time staff must log into the portal to confirm their revised remuneration benefits by January fifteenth. Paper brochures explaining the changes are also available at the reception desk.",
+        "scriptKo": "안녕하세요 여러분. 2027년 보상 체계 업데이트와 관련하여 인사부에서 안내 말씀드립니다. 최근 기업 합병에 따라 모든 자회사의 건강 보험과 보너스 등급을 표준화했습니다. 모든 정규직 직원은 1월 15일까지 포털에 로그인하여 개정된 보수 혜택을 확인해야 합니다. 변경 사항을 설명하는 인쇄 브로슈어도 안내 데스크에 비치되어 있습니다.",
+        "options": [
+          "(A) Verify their updated benefits online",
+          "(B) Pick up a paper brochure at reception",
+          "(C) Transfer to a newly merged subsidiary",
+          "(D) Attend a mandatory HR workshop"
+        ],
+        "answer": 0,
+        "explanation": "'log into the portal to confirm their revised remuneration benefits'가 (A) 'Verify their updated benefits online'으로 패러프레이징되었습니다."
       }
     ],
     "vocabMeta": {
       "sourceName": "TSL 1.2 (TOEIC Service List, Browne & Culligan, CC BY-SA 4.0)",
-      "mode": "weekday_add",
-      "weekdayLabel": "금요일",
+      "mode": "saturday_mock",
+      "weekdayLabel": "토요일",
       "weekId": "2027-W01",
       "addedToday": 10,
       "weeklyTarget": 50
     },
     "rcMeta": {
       "sourceName": "ETS TOEIC RC Blueprint Matrix + TSL 1.2 Corpus Integration",
-      "mode": "weekday",
-      "weekdayLabel": "금요일",
-      "addedPart5Today": 10,
-      "addedPart7SetsToday": 2
+      "mode": "saturday_mock",
+      "weekdayLabel": "토요일",
+      "addedPart5Today": 15,
+      "addedPart7SetsToday": 3
     },
     "lcMeta": {
       "sourceName": "ETS TOEIC LC Blueprint Matrix + TSL 1.2 Corpus Integration",
-      "mode": "weekday",
-      "weekdayLabel": "금요일",
-      "addedLcToday": 10
+      "mode": "saturday_mock",
+      "weekdayLabel": "토요일",
+      "addedLcToday": 15
     },
-    "lastPackDate": "2027-01-01",
+    "lastPackDate": "2027-01-02",
     "lastSavedAt": "오후 09:10",
     "studyLogs": [
       {
