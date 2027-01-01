@@ -1,35 +1,31 @@
 {
   "version": 2,
-  "exportedAt": "2027-01-01T11:42:12.207Z",
+  "exportedAt": "2027-01-01T12:10:09.915Z",
   "analytics": {
     "targetScore": 800,
-    "estTotal": 935,
-    "estLC": 440,
-    "estRC": 495,
-    "avgP5Sec": 20.3,
+    "estTotal": 835,
+    "estLC": 405,
+    "estRC": 430,
+    "avgP5Sec": 21.9,
     "streakDays": 2,
-    "missedPart5Tags": {},
+    "missedPart5Tags": {
+      "품사(명/형/부)": 1,
+      "준동사(toV/V-ing/분사)": 1,
+      "접속사 vs 전치사": 1,
+      "비즈니스 명사·형용사": 1,
+      "비즈니스 부사·관용표현": 1
+    },
     "weakVocab": [
-      "implement",
-      "reimburse",
-      "mandatory",
-      "accommodate",
-      "eligible",
-      "substantial",
-      "itinerary",
-      "promptly",
-      "comply",
-      "discrepancy",
-      "tentative",
-      "streamline",
-      "allocate",
-      "unanimous",
-      "credentials",
-      "merchandise",
-      "fluctuate",
-      "prerequisite",
-      "complimentary",
-      "collaborate"
+      "disbursement",
+      "stipulate",
+      "audit",
+      "consolidate",
+      "procurement",
+      "renew",
+      "deadline",
+      "vendor",
+      "revenue",
+      "invoice"
     ]
   },
   "state": {
@@ -752,15 +748,15 @@
       "addedLcToday": 10
     },
     "lastPackDate": "2027-01-01",
-    "lastSavedAt": "",
+    "lastSavedAt": "오후 09:10",
     "studyLogs": [
       {
         "date": "2027-01-01",
-        "solved": 23,
-        "correct": 22,
-        "vocabMastered": 21,
-        "estScore": 935,
-        "avgP5Sec": 20.3
+        "solved": 49,
+        "correct": 39,
+        "vocabMastered": 25,
+        "estScore": 835,
+        "avgP5Sec": 21.9
       },
       {
         "date": "2026-12-31",
@@ -796,129 +792,173 @@
       "v24",
       "v25",
       "v28",
-      "v29"
+      "v29",
+      "tsl_62_2027-01-01_3",
+      "v3",
+      "v19",
+      "v22"
     ],
     "bookmarkedVocabIds": [],
     "srsMap": {
       "v1": {
-        "level": 1,
-        "nextReview": 1798806909639
+        "level": 2,
+        "nextReview": 1798890268746
       },
       "v2": {
-        "level": 1,
-        "nextReview": 1798806922150
+        "level": 2,
+        "nextReview": 1798890272824
       },
       "v3": {
-        "level": 1,
-        "nextReview": 1798806931373
+        "level": 2,
+        "nextReview": 1798891744504
       },
       "v4": {
-        "level": 1,
-        "nextReview": 1798806936815
+        "level": 2,
+        "nextReview": 1798890285330
       },
       "v5": {
-        "level": 1,
-        "nextReview": 1798806943047
+        "level": 2,
+        "nextReview": 1798890288994
       },
       "v6": {
-        "level": 1,
-        "nextReview": 1798806946699
+        "level": 2,
+        "nextReview": 1798890292241
       },
       "v7": {
-        "level": 1,
-        "nextReview": 1798806952952
+        "level": 2,
+        "nextReview": 1798890296261
       },
       "v8": {
-        "level": 1,
-        "nextReview": 1798806956274
+        "level": 2,
+        "nextReview": 1798890300263
       },
       "v9": {
-        "level": 1,
-        "nextReview": 1798806960057
+        "level": 2,
+        "nextReview": 1798890302918
       },
       "v10": {
-        "level": 1,
-        "nextReview": 1798806966248
+        "level": 2,
+        "nextReview": 1798890306344
       },
       "v11": {
-        "level": 1,
-        "nextReview": 1798806974507
+        "level": 2,
+        "nextReview": 1798891749503
       },
       "v12": {
-        "level": 1,
-        "nextReview": 1798806979555
+        "level": 2,
+        "nextReview": 1798890320885
       },
       "v13": {
-        "level": 1,
-        "nextReview": 1798806987065
+        "level": 2,
+        "nextReview": 1798891754000
       },
       "v14": {
-        "level": 1,
-        "nextReview": 1798806993915
+        "level": 2,
+        "nextReview": 1798890332827
       },
       "v15": {
-        "level": 1,
-        "nextReview": 1798807000836
+        "level": 2,
+        "nextReview": 1798890337289
       },
       "v16": {
-        "level": 1,
-        "nextReview": 1798807005879
+        "level": 2,
+        "nextReview": 1798890339909
       },
       "v17": {
-        "level": 1,
-        "nextReview": 1798807014596
+        "level": 2,
+        "nextReview": 1798890345498
       },
       "v18": {
-        "level": 1,
-        "nextReview": 1798807026758
+        "level": 2,
+        "nextReview": 1798890353777
       },
       "v19": {
-        "level": 1,
-        "nextReview": 1798807033285
+        "level": 2,
+        "nextReview": 1798891760760
       },
       "v20": {
-        "level": 1,
-        "nextReview": 1798807039389
+        "level": 2,
+        "nextReview": 1798890366591
       },
       "v21": {
-        "level": 1,
-        "nextReview": 1798807045734
+        "level": 2,
+        "nextReview": 1798891765802
       },
       "v22": {
-        "level": 1,
-        "nextReview": 1798807056383
+        "level": 2,
+        "nextReview": 1798891772549
       },
       "v23": {
-        "level": 1,
-        "nextReview": 1798807061648
+        "level": 2,
+        "nextReview": 1798890385376
       },
       "v24": {
-        "level": 1,
-        "nextReview": 1798807069744
+        "level": 2,
+        "nextReview": 1798890388928
       },
       "v25": {
-        "level": 1,
-        "nextReview": 1798807075454
+        "level": 2,
+        "nextReview": 1798890392426
       },
       "v26": {
-        "level": 1,
-        "nextReview": 1798807096081
+        "level": 2,
+        "nextReview": 1798891776677
       },
       "v27": {
-        "level": 1,
-        "nextReview": 1798807100882
+        "level": 2,
+        "nextReview": 1798891782474
       },
       "v28": {
-        "level": 1,
-        "nextReview": 1798807106571
+        "level": 2,
+        "nextReview": 1798890412932
       },
       "v29": {
-        "level": 1,
-        "nextReview": 1798807111574
+        "level": 2,
+        "nextReview": 1798890416121
       },
       "v30": {
+        "level": 2,
+        "nextReview": 1798891785468
+      },
+      "tsl_920_2027-01-01_9": {
         "level": 1,
-        "nextReview": 1798807118254
+        "nextReview": 1798891704679
+      },
+      "tsl_785_2027-01-01_8": {
+        "level": 1,
+        "nextReview": 1798891708147
+      },
+      "tsl_615_2027-01-01_7": {
+        "level": 1,
+        "nextReview": 1798891712199
+      },
+      "tsl_540_2027-01-01_6": {
+        "level": 1,
+        "nextReview": 1798891715458
+      },
+      "tsl_482_2027-01-01_5": {
+        "level": 1,
+        "nextReview": 1798891718907
+      },
+      "tsl_118_2027-01-01_4": {
+        "level": 1,
+        "nextReview": 1798891721574
+      },
+      "tsl_62_2027-01-01_3": {
+        "level": 1,
+        "nextReview": 1798891729233
+      },
+      "tsl_45_2027-01-01_2": {
+        "level": 1,
+        "nextReview": 1798891732374
+      },
+      "tsl_28_2027-01-01_1": {
+        "level": 1,
+        "nextReview": 1798891735209
+      },
+      "tsl_14_2027-01-01_0": {
+        "level": 1,
+        "nextReview": 1798891738630
       }
     },
     "answers": {
@@ -1048,6 +1088,146 @@
         "selected": 1,
         "correct": true,
         "part": "Part 3"
+      },
+      "p5_2027-01-01_0": {
+        "selected": 0,
+        "correct": false,
+        "part": "Part 5",
+        "timeSec": 15.3
+      },
+      "p5_2027-01-01_1": {
+        "selected": 0,
+        "correct": true,
+        "part": "Part 5",
+        "timeSec": 15.1
+      },
+      "p5_2027-01-01_2": {
+        "selected": 3,
+        "correct": true,
+        "part": "Part 5",
+        "timeSec": 34.9
+      },
+      "p5_2027-01-01_3": {
+        "selected": 1,
+        "correct": true,
+        "part": "Part 5",
+        "timeSec": 19
+      },
+      "p5_2027-01-01_4": {
+        "selected": 3,
+        "correct": false,
+        "part": "Part 5",
+        "timeSec": 16.9
+      },
+      "p5_2027-01-01_5": {
+        "selected": 2,
+        "correct": false,
+        "part": "Part 5",
+        "timeSec": 28.6
+      },
+      "p5_2027-01-01_6": {
+        "selected": 0,
+        "correct": true,
+        "part": "Part 5",
+        "timeSec": 22.1
+      },
+      "p5_2027-01-01_7": {
+        "selected": 3,
+        "correct": true,
+        "part": "Part 5",
+        "timeSec": 19.7
+      },
+      "p5_2027-01-01_8": {
+        "selected": 1,
+        "correct": false,
+        "part": "Part 5",
+        "timeSec": 35.9
+      },
+      "p5_2027-01-01_9": {
+        "selected": 1,
+        "correct": false,
+        "part": "Part 5",
+        "timeSec": 31.9
+      },
+      "p7_2027-01-01_0_0": {
+        "selected": 1,
+        "correct": true,
+        "part": "Part 7"
+      },
+      "p7_2027-01-01_0_1": {
+        "selected": 3,
+        "correct": true,
+        "part": "Part 7"
+      },
+      "p7_2027-01-01_0_2": {
+        "selected": 0,
+        "correct": true,
+        "part": "Part 7"
+      },
+      "p7_2027-01-01_1_0": {
+        "selected": 2,
+        "correct": true,
+        "part": "Part 7"
+      },
+      "p7_2027-01-01_1_1": {
+        "selected": 0,
+        "correct": false,
+        "part": "Part 7"
+      },
+      "p7_2027-01-01_1_2": {
+        "selected": 3,
+        "correct": true,
+        "part": "Part 7"
+      },
+      "lc_2027-01-01_0": {
+        "selected": 2,
+        "correct": true,
+        "part": "Part 2"
+      },
+      "lc_2027-01-01_1": {
+        "selected": 0,
+        "correct": true,
+        "part": "Part 2"
+      },
+      "lc_2027-01-01_2": {
+        "selected": 1,
+        "correct": true,
+        "part": "Part 2"
+      },
+      "lc_2027-01-01_3": {
+        "selected": 0,
+        "correct": false,
+        "part": "Part 2"
+      },
+      "lc_2027-01-01_4": {
+        "selected": 0,
+        "correct": true,
+        "part": "Part 2"
+      },
+      "lc_2027-01-01_5": {
+        "selected": 0,
+        "correct": false,
+        "part": "Part 2"
+      },
+      "lc_2027-01-01_6": {
+        "selected": 2,
+        "correct": true,
+        "part": "Part 2"
+      },
+      "lc_2027-01-01_7": {
+        "selected": 1,
+        "correct": true,
+        "part": "Part 2"
+      },
+      "lc_2027-01-01_8": {
+        "selected": 2,
+        "correct": false,
+        "part": "Part 3"
+      },
+      "lc_2027-01-01_9": {
+        "selected": 0,
+        "correct": true,
+        "part": "Part 4"
       }
     },
     "bookmarkedQuestionIds": [],
